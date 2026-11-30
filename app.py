@@ -31,7 +31,7 @@ LANGUAGES = (
     'Telugu', 'Kannada', 'Punjabi', 'Spanish', 'French', 'Japanese',
 )
 QUOTES = (
-    ' मुंबई की हर सुबह समंदर की लहरों की तरह नई उम्मीदें लेकर आती है। सुप्रभात!',
+    'मुंबई की हर सुबह समंदर की लहरों की तरह नई उम्मीदें लेकर आती है। सुप्रभात!',
 
     'लोकल ट्रेन की तरह जीवन भी चलता रहता है, बस अपने सपनों की मंज़िल याद रखिए।',
 
@@ -43,11 +43,11 @@ QUOTES = (
 
     'मुंबई की ऊँची इमारतों की तरह अपने सपनों को भी नई ऊँचाइयों तक पहुँचने दीजिए।',
 
-    'सुबह की पहली किरण जब समंदर को छूती है, तो हर अधूरा सपना फिर से जाग उठता है।',
+    'सुबह की पहली किरण जब समंदर को छूती है, तो हर अधूरा सपना फिर से जाग उठता है।'
 
-    'मुंबई की बारिश हो या ज़िंदगी की मुश्किलें, मुस्कुराकर आगे बढ़ने का अपना ही आनंद है। सुप्रभात!',
+    'मुंबई की बारिश हो या ज़िंदगी की मुश्किलें, मुस्कुराकर आगे बढ़ने का अपना ही आनंद है। सुप्रभात!'
 
-    'सिद्धिविनायक के आशीर्वाद से आपके जीवन की हर सुबह सुख, शांति और समृद्धि लेकर आए।',
+    'सिद्धिविनायक के आशीर्वाद से आपके जीवन की हर सुबह सुख, शांति और समृद्धि लेकर आए।'
 
     'सपनों के इस शहर में हर नई सुबह एक खाली पन्ना है, जिस पर आप अपनी सफलता की कहानी लिख सकते हैं।'
 )
@@ -200,8 +200,8 @@ def index():
     page['inputs'] = inputs
     results = page['results']
 
-    # After a successful web run, store its inputs and yield the feedback panel after the final prompt.
-    # The CLI continues to read the shared generation pipeline without needing a browser session.
+    # Use the completed web run to prepare feedback and yield its panel after the final prompt.
+    # The shared pipeline still supplies generation stages to the CLI.
     def updates():
         for stage, value in pipeline_stages(inputs):
             if stage == 'trace':

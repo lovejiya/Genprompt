@@ -91,10 +91,13 @@ def redis(*command):
     return service(url, os.environ['UPSTASH_REDIS_REST_TOKEN'], 'Feedback storage', json=command).get('result')
 
 
-def configured():
-    return all(os.getenv(key) for key in (
+def configured(*, log_missing=False):
+    missing = [key for key in (
         'VIBZEE_SESSION_SECRET', 'UPSTASH_REDIS_REST_URL', 'UPSTASH_REDIS_REST_TOKEN', 'GROQ_API_KEY',
-    ))
+    ) if not os.getenv(key)]
+    if missing and log_missing:
+        current_app.logger.warning('Feedback settings missing: %s', ', '.join(missing))
+    return not missing
 
 
 def can_publish():
@@ -106,7 +109,7 @@ def can_publish():
 # Save the original result and the exact Gemini scene inputs under a browser-owned run ID.
 # The result panel can still render if Redis is missing or unavailable.
 def start_run(inputs, results):
-    if not configured():
+    if not configured(log_missing=True):
         return {'error': 'Feedback is currently unavailable.'}
     run_id = uuid4()
     menu, schema = generator.build_scene_request(inputs, results['context'], results['shortlist'])
@@ -295,7 +298,7 @@ def publish(key, original, run):
 # transcription takes a short audio upload, and approval takes the last displayed revision number.
 @routes.post('/<uuid:run_id>/<any(retry,transcribe,approve,status):action>')
 def feedback_action(run_id, action):
-    if not configured():
+    if not configured(log_missing=True):
         raise FeedbackError('Feedback is currently unavailable.')
     scheme = 'https' if os.getenv('VERCEL') else request.scheme
     if request.headers.get('Origin') != f'{scheme}://{request.host}':
