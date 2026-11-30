@@ -100,10 +100,13 @@ def configured(*, log_missing=False):
     return not missing
 
 
-def can_publish():
-    return bool(os.getenv('VIBZEE_GITHUB_TOKEN')) and (
-        BRANCH != 'main' or not os.getenv('VERCEL') or os.getenv('VERCEL_ENV') == 'production'
-    )
+# Check the deployment and GitHub credential, returning the reason approval is unavailable.
+def publishing_blocker():
+    if BRANCH == 'main' and os.getenv('VERCEL') and os.getenv('VERCEL_ENV') != 'production':
+        return 'Open the production site to approve prompt changes.'
+    if not os.getenv('VIBZEE_GITHUB_TOKEN'):
+        return 'Approval is unavailable because the GitHub publishing token is missing.'
+    return ''
 
 
 # Save the original result and the exact Gemini scene inputs under a browser-owned run ID.
@@ -122,7 +125,7 @@ def start_run(inputs, results):
         redis('SET', PREFIX + 'run:' + run_id.hex, json.dumps(run, ensure_ascii=False), 'EX', LIFETIME)
     except FeedbackError as exc:
         return {'error': str(exc)}
-    return {'id': str(run_id), 'can_publish': can_publish()}
+    return {'id': str(run_id), 'publishing_blocker': publishing_blocker()}
 
 
 @lru_cache(maxsize=1)
@@ -342,8 +345,8 @@ def feedback_action(run_id, action):
     if not isinstance(data, dict) or type(data.get('revision')) is not int or data['revision'] != run['revision']:
         raise FeedbackError('This draft changed in another request. Please try again.', 409)
     if action == 'approve':
-        if not can_publish():
-            raise FeedbackError('Publishing is not configured.')
+        if blocker := publishing_blocker():
+            raise FeedbackError(blocker)
         if run['guidance'] == run['base']:
             raise FeedbackError('Add feedback and preview a changed prompt before approving.', 400)
         return publish(key, original, run), 200, headers

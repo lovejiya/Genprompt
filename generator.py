@@ -43,13 +43,18 @@ Propose one concrete original subject and one original Mumbai background before 
 Compare them with every offered option and choose what best expresses the quote and gives the composition
 clear space.
 
-If you blend subjects, put the main one first and give them distinct visual roles. Use at most one named
-landmark. You may blend that landmark with the original background if the original scenery reads as
-atmosphere around the identifiable landmark. Treat an original setting as an imagined Mumbai scene and
-preserve the identity of any selected landmark. Use the supplied descriptions to inform the scene, but add
-your own visual details, lighting, and style. The landmark can be shown from different angles and
-distances but must be recognizable.
-The placement of the subject and background should be visually balanced, with a clear focal point and natural negative space for the quote and photo. The scene should be cohesive, with a harmonious blend of elements that support the overall mood and message of the quote.
+If you blend subjects, put the main one first and give them distinct visual roles. Use at most one named landmark that is culturally neutral or aligns with the Hindu devotional theme.
+ You may blend that landmark with the original background if the original scenery reads as atmosphere around the identifiable landmark.
+ Treat an original setting as an imagined Mumbai scene and preserve the identity of any selected landmark.
+ Use the supplied descriptions to inform the scene, but add your own visual details, lighting, and style.
+ The landmark can be shown from different angles and distances but must be recognizable.
+ The placement of the subject and background should be visually balanced, with a clear focal point and natural negative space for the quote and photo.Use at most one named landmark that is culturally neutral or aligns with the Hindu devotional theme.
+ You may blend that landmark with the original background if the original scenery reads as atmosphere around the identifiable landmark.
+ Treat an original setting as an imagined Mumbai scene and preserve the identity of any selected landmark.
+ Use the supplied descriptions to inform the scene, but add your own visual details, lighting, and style.
+ The landmark can be shown from different angles and distances but must be recognizable.
+ The placement of the subject and background should be visually balanced, with a clear focal point and natural negative space for the quote and photo.
+ Add a soft, natural haze behind the quote area to blend the text seamlessly into the background.
 """.strip()
 
 SCENE_GUIDANCE_FILE = 'data/scene_guidance.json'

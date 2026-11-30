@@ -123,7 +123,8 @@
     {% if results.feedback.error %}
       <p class="muted">{{ results.feedback.error }}</p>
     {% else %}
-      <form class="feedback-form" method="post" data-run="{{ results.feedback.id }}" data-revision="0">
+      <form class="feedback-form" method="post" data-run="{{ results.feedback.id }}" data-revision="0"
+            data-can-publish="{{ 'false' if results.feedback.publishing_blocker else 'true' }}">
         <div class="shortlist-grid">
           {% for field, question in [('removals', 'What should be removed or avoided in the image?'),
                                      ('additions', 'What should be added to the image?')] %}
@@ -147,12 +148,12 @@
           </details>
         </div>
         <div class="prompt-actions">
-          <button type="submit" data-revise>Retry</button>
-          {% if results.feedback.can_publish %}
-            <button type="button" data-action="approve" hidden>Approve</button>
-          {% endif %}
+          <button type="submit" data-revise>Send feedback</button>
+          <button type="submit" data-regenerate>Retry draft</button>
+          <button type="button" data-action="approve" aria-describedby="approval-hint" disabled>Approve</button>
           <button type="button" data-action="status" hidden>Check deployment</button>
         </div>
+        <p class="muted" id="approval-hint">{{ results.feedback.publishing_blocker or 'Send feedback and review a changed draft to enable approval.' }}</p>
         <p role="status" data-feedback-status></p>
         <a data-commit hidden>View GitHub commit</a>
       </form>
@@ -328,6 +329,7 @@
           link.hidden = false;
           panel.querySelector('[data-action="approve"]').hidden = true;
           panel.querySelector('[data-revise]').hidden = true;
+          panel.querySelector('[data-regenerate]').hidden = true;
         }
         message.textContent = result.state === 'live' ? 'Live' : 'Awaiting deployment';
         check.hidden = result.state === 'live';
@@ -345,13 +347,18 @@
         const panel = event.target.closest('.feedback-form');
         if (!panel) return;
         event.preventDefault();
-        const button = panel.querySelector('[data-revise]');
+        const button = event.submitter || panel.querySelector('[data-revise]');
         if (button.disabled || button.hidden) return;
-        const controls = [...panel.querySelectorAll('button, textarea')];
+        const controls = [...panel.querySelectorAll('button:enabled, textarea:enabled')];
         const message = panel.querySelector('[data-feedback-status]');
-        const fields = Object.fromEntries(new FormData(panel));
+        const regenerate = button.hasAttribute('data-regenerate');
+        const fields = regenerate ? {} : Object.fromEntries(new FormData(panel));
+        if (!regenerate && !fields.removals.trim() && !fields.additions.trim()) {
+          message.textContent = 'Enter feedback in either box first.';
+          return;
+        }
         controls.forEach(control => control.disabled = true);
-        message.textContent = 'Revising prompt…';
+        message.textContent = regenerate ? 'Rerunning draft…' : 'Sending feedback…';
         try {
           const result = await feedbackRequest(panel, 'retry', {...fields, revision: Number(panel.dataset.revision)});
           panel.dataset.revision = result.revision;
@@ -359,14 +366,15 @@
           panel.querySelector('[data-diff]').textContent = result.diff;
           panel.querySelector('[data-preview]').hidden = false;
           panel.querySelector('[data-changes]').hidden = !result.diff;
-          const approve = panel.querySelector('[data-action="approve"]');
-          if (approve) approve.hidden = !result.diff;
-          panel.reset();
-          message.textContent = 'Revised prompt ready.';
+          if (!regenerate) panel.reset();
+          message.textContent = 'Draft saved for this session.';
         } catch (error) {
           message.textContent = error.message;
         } finally {
           controls.forEach(control => control.disabled = false);
+          const canApprove = panel.dataset.canPublish === 'true' && !panel.querySelector('[data-changes]').hidden;
+          panel.querySelector('[data-action="approve"]').disabled = !canApprove;
+          panel.querySelector('#approval-hint').hidden = canApprove;
         }
       });
 
@@ -393,7 +401,7 @@
           panel.querySelector('[data-changes]').open = true;
           if (!window.confirm('Publish these instruction changes for everyone?')) return;
         }
-        const controls = [...panel.querySelectorAll('button')];
+        const controls = [...panel.querySelectorAll('button:enabled')];
         controls.forEach(control => control.disabled = true);
         try {
           if (button.dataset.record) {
