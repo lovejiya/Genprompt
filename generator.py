@@ -41,9 +41,9 @@ TRANSLATION_INSTRUCTIONS = (
 BASE_SCENE_GUIDANCE = """
 Propose one concrete original subject and one original Mumbai background before selecting the final scene.
 Compare them with every offered option and choose what best expresses the quote and gives the composition
-clear space.
+clear space. Use at most one named landmark that is culturally neutral or aligns with the devotional and cultural theme. Eg: If the main candidate is a diety or culturally signficant then the landmark must be culturally supporting or neutral, if hindu god then hindu temple or culturally neutral landmark, if muslim god then mosque or culturally neutral landmark, if christian god then church or culturally neutral landmark.
 
-If you blend subjects, put the main one first and give them distinct visual roles. Use at most one named landmark that is culturally neutral or aligns with the Hindu devotional theme.
+If you blend subjects, put the main one first and give them distinct visual roles. 
  You may blend that landmark with the original background if the original scenery reads as atmosphere around the identifiable landmark.
  Treat an original setting as an imagined Mumbai scene and preserve the identity of any selected landmark.
  Use the supplied descriptions to inform the scene, but add your own visual details, lighting, and style.
