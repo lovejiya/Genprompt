@@ -6,7 +6,7 @@ DEITY_DATA = Path(__file__).resolve().parent / 'data' / 'daily_deities.json'
 WEEKDAYS = ('monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday')
 
 
-# Use the selected date's weekday to retrieve the eligible Hindu deity records in file order.
+# Selected date -> weekday entry in daily_deities.json -> weekday and Hindu deity options in file order
 def get_daily_deities(selected_date):
     weekday = WEEKDAYS[selected_date.weekday()]
     try:

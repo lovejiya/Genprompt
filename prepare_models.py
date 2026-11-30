@@ -9,7 +9,7 @@ MODEL_URL = 'https://huggingface.co/SamLowe/roberta-base-go_emotions-onnx/resolv
 ASSETS = ('config.json', 'tokenizer.json', 'onnx/model_quantized.onnx')
 
 
-# Fetch the pinned tokenizer, labels, and quantized weights into the runtime model folder.
+# Pinned model asset list -> download missing files and stage them -> usable local GoEmotions files
 # Download into a temporary file and replace the target only after the full transfer succeeds.
 def prepare_models():
     MODEL_DIR.mkdir(parents=True, exist_ok=True)

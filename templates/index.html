@@ -126,12 +126,16 @@
       <form class="feedback-form" method="post" data-run="{{ results.feedback.id }}" data-revision="0"
             data-can-publish="{{ 'false' if results.feedback.publishing_blocker else 'true' }}">
         <div class="shortlist-grid">
-          {% for field, question in [('removals', 'What should be removed or avoided in the image?'),
-                                     ('additions', 'What should be added to the image?')] %}
+          {% for field, label, help in [
+            ('content', 'Content creation changes', 'What should change about the scene, subjects, lighting, or style?'),
+            ('guardrails', 'Guardrail changes', 'What new rule should future images follow? Existing rules are kept.')
+          ] %}
             <div>
-              <label for="feedback-{{ field }}">{{ question }}</label>
-              <textarea id="feedback-{{ field }}" name="{{ field }}" maxlength="1000" rows="3"></textarea>
-              <button type="button" data-record="{{ field }}" aria-label="Record {{ field }}">Record</button>
+              <label for="feedback-{{ field }}">{{ label }}</label>
+              <p class="muted" id="feedback-help-{{ field }}">{{ help }}</p>
+              <textarea id="feedback-{{ field }}" name="{{ field }}" maxlength="1000" rows="3"
+                        aria-describedby="feedback-help-{{ field }}"></textarea>
+              <button type="button" data-record="{{ field }}" aria-label="Record {{ label|lower }}">Record</button>
             </div>
           {% endfor %}
         </div>
@@ -353,7 +357,7 @@
         const message = panel.querySelector('[data-feedback-status]');
         const regenerate = button.hasAttribute('data-regenerate');
         const fields = regenerate ? {} : Object.fromEntries(new FormData(panel));
-        if (!regenerate && !fields.removals.trim() && !fields.additions.trim()) {
+        if (!regenerate && !fields.content.trim() && !fields.guardrails.trim()) {
           message.textContent = 'Enter feedback in either box first.';
           return;
         }

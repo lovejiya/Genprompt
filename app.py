@@ -57,8 +57,7 @@ LIGHTING_PERIODS = (
 )
 
 
-# Read the same form fields from either interface, validate the location, language, date,
-# and time, then return normalized inputs with the matching lighting period.
+# Web or CLI form values -> Mumbai, language, date and time checks -> normalized inputs and lighting period
 def parse_inputs(fields):
     quote = fields.get('custom_quote', '').strip() or fields.get('preset_quote', '').strip()
     if not quote:
@@ -81,18 +80,20 @@ def parse_inputs(fields):
     }
 
 
-# Run translation, quote analysis, landmark ranking, weekday lookup, and prompt composition.
+# Normalized inputs -> quote analysis, local lookups and Gemini -> staged results and final prompt
 # Yield trace inputs and outputs for the CLI and five result stages for the browser.
 # Attach a failure to its stage so both interfaces keep all earlier results on screen.
 def pipeline_stages(inputs):
     stage = 'context'
     try:
+        # Quote and language -> English pass-through or Gemini translation -> English quote
         yield 'trace', ('Translation', 'Input', {'quote': inputs['quote'], 'language': inputs['language']})
         english = generator.translate_quote_to_english(inputs['quote'], inputs['language'])
         yield 'trace', ('Translation', 'Output', {
             'english_quote': english, 'used_gemini': inputs['language'] != 'English',
         })
 
+        # English quote -> spaCy and GoEmotions -> direct keywords and emotion scores
         yield 'trace', ('spaCy keyword extraction', 'Input', english)
         direct_keywords = context.extract_keywords(english)
         yield 'trace', ('spaCy keyword extraction', 'Output', direct_keywords)
@@ -101,6 +102,7 @@ def pipeline_stages(inputs):
         emotions = context.detect_emotions(english)
         yield 'trace', ('GoEmotions classification', 'Output', emotions)
 
+        # Direct keywords -> ConceptNet relation lookup -> expanded keywords and evidence
         yield 'trace', ('ConceptNet expansion', 'Input', direct_keywords)
         expansions, graph_status = context.expand_keywords(direct_keywords)
         keywords = list(dict.fromkeys(direct_keywords + [edge['keyword'] for edge in expansions]))
@@ -114,6 +116,7 @@ def pipeline_stages(inputs):
         yield 'context', quote_context
 
         stage = 'shortlist'
+        # Time of day, keywords and emotions -> Mumbai landmark_db.json and scoring -> top 3 landmarks
         ranking_inputs = {
             'time_of_day': inputs['time_of_day'],
             'keywords': direct_keywords, 'expansions': expansions, 'emotions': emotions,
@@ -125,6 +128,7 @@ def pipeline_stages(inputs):
             'top_three_ids': [item['id'] for item in shortlist['landmarks']], 'ranked': ranked,
         })
 
+        # Date and devotional mode -> daily_deities.json weekday lookup -> deity options
         yield 'trace', ('Weekday deities', 'Input', inputs['date'])
         weekday, deities = (
             get_daily_deities(date.fromisoformat(inputs['date'])) if inputs['devotional'] else (None, [])
@@ -134,6 +138,7 @@ def pipeline_stages(inputs):
         yield 'shortlist', shortlist
 
         stage = 'gemini'
+        # Quote context and shortlist -> scene instructions, layout choices and Gemini -> validated scene
         menu, schema = generator.build_scene_request(inputs, quote_context, shortlist)
         instructions = generator.scene_instructions(inputs)
         yield 'trace', ('Gemini scene composition', 'Input', {
@@ -153,6 +158,7 @@ def pipeline_stages(inputs):
         }
 
         stage = 'layout'
+        # Gemini's validated layout ID -> layout table -> quote, photo and focus positions
         layout_id = scene['selected_layout_id']
         layout = {'id': layout_id, **generator.LAYOUTS[layout_id], 'reasoning': scene['reasoning']}
         yield 'trace', ('Layout selection', 'Input', {'available_ids': list(generator.LAYOUTS), 'selected_id': layout_id})
@@ -160,6 +166,7 @@ def pipeline_stages(inputs):
         yield 'layout', layout
 
         stage = 'final'
+        # Scene, layout and original quote -> fixed photo and image instructions -> final prompt
         yield 'trace', ('Final prompt', 'Input', {
             'scene': scene['full_prompt'], 'layout': layout_id, 'original_quote': inputs['quote'],
         })
@@ -171,8 +178,7 @@ def pipeline_stages(inputs):
         yield 'error', {'stage': stage, 'message': 'Something went wrong while generating the prompt. Please retry.', 'status': 500}
 
 
-# Show the prompt form or run the pipeline for a submission. Use the same template for the
-# full-page response and for individual stage updates sent as newline-delimited JSON.
+# Browser request -> prompt form, shared pipeline and templates -> HTML page or streamed updates
 @app.route('/', methods=['GET', 'POST'])
 def index():
     now = datetime.now(INDIA_TIMEZONE)
@@ -200,8 +206,7 @@ def index():
     page['inputs'] = inputs
     results = page['results']
 
-    # Use the completed web run to prepare feedback and yield its panel after the final prompt.
-    # The shared pipeline still supplies generation stages to the CLI.
+    # Validated form inputs -> shared pipeline and feedback setup -> browser stages
     def updates():
         for stage, value in pipeline_stages(inputs):
             if stage == 'trace':
@@ -211,7 +216,7 @@ def index():
                 yield 'feedback', feedback.start_run(inputs, results)
 
     if streaming:
-        # Render only completed panels and emit the first error as a final stream event.
+        # Browser stages -> template rendering and JSON encoding -> one update per line
         def stream():
             yield '{"stage":"start"}\n'
             for stage, value in updates():

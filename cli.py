@@ -5,14 +5,13 @@ from app import INDIA_TIMEZONE, LANGUAGES, QUOTES, parse_inputs, pipeline_stages
 from landmark import LOCATION_KEY, LOCATION_NAME
 
 
-# Print the stage data as readable JSON, keeping plain text prompts and Unicode quotes legible.
+# Operation name, direction and value -> plain text or indented JSON -> terminal output
 def show_step(operation, direction, value):
     print(f'\n{operation} · {direction}', flush=True)
     print(value if isinstance(value, str) else json.dumps(value, ensure_ascii=False, indent=2), flush=True)
 
 
-# Ask for the same quote, language, date, and time as the browser. Run the shared pipeline
-# and show each operation's actual input and output, with a retry after a failed stage.
+# Terminal answers -> shared input parser and prompt pipeline -> trace, final prompt or retry
 def main():
     print(f'Vibzee Image Prompt Generator\nLocation: {LOCATION_NAME}')
     print('\nPreset quotes')

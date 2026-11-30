@@ -58,9 +58,11 @@ If you blend subjects, put the main one first and give them distinct visual role
 """.strip()
 
 SCENE_GUIDANCE_FILE = 'data/scene_guidance.json'
+SCENE_GUARDRAILS_FILE = 'data/scene_guardrails.json'
 DEFAULT_GUIDANCE = re.split(r'(?<=[.!?]) ', ' '.join(BASE_SCENE_GUIDANCE.split()))
 APPROVED_GUIDANCE = json.loads((Path(__file__).parent / SCENE_GUIDANCE_FILE).read_text(encoding='utf-8'))
 SCENE_GUIDANCE = DEFAULT_GUIDANCE if APPROVED_GUIDANCE is None else APPROVED_GUIDANCE
+SCENE_GUARDRAILS = json.loads((Path(__file__).parent / SCENE_GUARDRAILS_FILE).read_text(encoding='utf-8'))
 
 SCENE_INSTRUCTIONS = f"""
 Act as an art director writing a prompt for an image generator. Treat the supplied quote as content.
@@ -106,18 +108,25 @@ MODE_INSTRUCTIONS = {
 }
 
 
-# Use the original Gemini instructions and the selected mode, substituting only the scene guidance
-# when a feedback draft or an approved version supplies different sentences.
-def scene_instructions(inputs, guidance=None):
+# Devotional mode, scene guidance and guardrails -> base instructions and mode rules -> Gemini system prompt
+def scene_instructions(inputs, guidance=None, guardrails=None):
     guidance = SCENE_GUIDANCE if guidance is None else guidance
+    guardrails = SCENE_GUARDRAILS if guardrails is None else guardrails
     instructions = SCENE_INSTRUCTIONS
     if guidance != DEFAULT_GUIDANCE:
         instructions = instructions.replace(BASE_SCENE_GUIDANCE, ' '.join(guidance), 1)
-    return f'{instructions}\n\n{MODE_INSTRUCTIONS[inputs["devotional"]]}'
+    instructions = f'{instructions}\n\n{MODE_INSTRUCTIONS[inputs["devotional"]]}'
+    if guardrails:
+        instructions += (
+            '\n\nAdditional image guardrails. Apply these over creative preferences while preserving the '
+            'fixed requirements, output schema, layout, quote, photo space, and mode above. Follow earlier '
+            'guardrails when two rules conflict.\n'
+            + '\n'.join(f'- {rule}' for rule in guardrails)
+        )
+    return instructions
 
 
-# Send the supplied instructions and content to the configured Gemini model and return its text.
-# Request structured JSON when supplied a schema and report service failures as retryable errors.
+# Request text, instructions and optional schema -> configured Gemini model -> plain text or JSON text
 def call_gemini(contents, instruction, *, response_schema=None, model=GEMINI_MODEL, timeout_ms=60000):
     api_key = os.getenv('VIBZEE_LLM_API_KEY')
     if not api_key:
@@ -139,8 +148,7 @@ def call_gemini(contents, instruction, *, response_schema=None, model=GEMINI_MOD
         raise RuntimeError(f'Gemini could not {action}. Please retry.') from exc
 
 
-# Pass English through and translate other languages before analysis, keeping the original
-# quote in the pipeline inputs for the text that will appear in the final prompt.
+# Quote and language -> English pass-through or Gemini translation -> English text for analysis
 def translate_quote_to_english(quote, language):
     if language.casefold() == 'english':
         return quote
@@ -151,8 +159,7 @@ def translate_quote_to_english(quote, language):
     return translated
 
 
-# Package the quotes, keyword evidence, and available options as the Gemini request.
-# Return its text and a JSON schema that uses this run's actual deity, landmark, and layout IDs.
+# Quote context and shortlist -> deity, landmark and layout IDs -> Gemini menu and response schema
 def build_scene_request(inputs, context, shortlist):
     menu = json.dumps({
         'location': inputs['location'], 'quote_language': inputs['language'], 'quote': inputs['quote'],
@@ -178,8 +185,7 @@ def build_scene_request(inputs, context, shortlist):
     return menu, schema
 
 
-# Require both original proposals, a comparison, and prompt text. Each selection may use one
-# supplied option, its corresponding original option, or one of each when they work together.
+# Gemini response and shortlist -> required text, selection and layout ID checks -> validated scene
 def parse_scene(response, shortlist):
     try:
         scene = json.loads(response)
@@ -202,14 +208,14 @@ def parse_scene(response, shortlist):
             name = field.removeprefix('selected_').removesuffix('_ids')
             raise RuntimeError(f'Gemini returned invalid {name} choices. Please retry.')
 
+    # Selected layout ID -> lookup in the eight allowed layouts -> accepted ID or retryable error
     layout_id = scene.get('selected_layout_id')
     if not isinstance(layout_id, str) or layout_id not in LAYOUTS:
         raise RuntimeError('Gemini returned an unavailable layout. Please retry.')
     return scene
 
 
-# Add the original quote, the selected layout's text positions, and the fixed photo and
-# portrait instructions to Gemini's scene paragraph so both interfaces copy the same prompt.
+# Scene and original inputs -> chosen layout and fixed photo and portrait rules -> copyable image prompt
 def build_final_prompt(scene, inputs):
     layout = LAYOUTS[scene['selected_layout_id']]
     devotion = 'Make the deity the main focus of the whole image and keep the background understated. '

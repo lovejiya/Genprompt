@@ -3,22 +3,22 @@ import os
 from functools import cache
 from pathlib import Path
 from time import monotonic
-from urllib.parse import quote, unquote, urlsplit
+from urllib.parse import unquote
 
 import requests
 
 
 MODEL_DIR = Path(__file__).resolve().parent / 'models' / 'go_emotions'
-CONCEPTNET_API = 'https://api.conceptnet.io'
+CONCEPTNET_API = 'https://gateway.pipeworx.io/v1/tools/conceptnet_lookup'
 CONCEPTNET_RELATIONS = {'Synonym', 'SimilarTo', 'RelatedTo', 'HasProperty', 'SymbolOf', 'IsA', 'AtLocation'}
 
 
-# Convert a graph label, spaCy phrase, or landmark tag to the same matching form.
+# Keyword text -> case folding and whitespace cleanup -> normalized match key
 def normalize_keyword(text):
     return ' '.join(text.casefold().replace('_', ' ').split())
 
 
-# Load and reuse the English parser for noun chunks, entities, and token lemmas.
+# Installed spaCy English model -> cached loading -> parser for entities, phrases and lemmas
 @cache
 def _english_nlp():
     try:
@@ -29,8 +29,7 @@ def _english_nlp():
         raise RuntimeError('The spaCy English model is unavailable. Install the project requirements.') from exc
 
 
-# Preserve named entities and useful noun phrases, then add content words and their lemmas.
-# Retain surface forms such as "woods" when the lemma has a different graph entry.
+# English quote -> spaCy entities, noun phrases, words and lemmas -> unique normalized keywords
 def extract_keywords(english_quote):
     doc = _english_nlp()(english_quote)
     terms = [entity.text for entity in doc.ents]
@@ -45,8 +44,7 @@ def extract_keywords(english_quote):
     return list(dict.fromkeys(normalize_keyword(term) for term in terms))
 
 
-# Load the quantized classifier, its tokenizer, and the label order from the model config.
-# Reuse them across requests and bound tokenizer input to the model's context length.
+# Local GoEmotions files -> cached loading and token limit -> tokenizer, model session and labels
 @cache
 def _emotion_model():
     try:
@@ -66,8 +64,7 @@ def _emotion_model():
         raise RuntimeError('The GoEmotions model could not load. Prepare the project model files.') from exc
 
 
-# Encode the whole English quote, run the classifier, and apply sigmoid independently
-# to each label so several emotions can be relevant to the same quote.
+# English quote -> GoEmotions tokenizer, classifier and sigmoid -> confidence score per emotion
 def detect_emotions(english_quote):
     tokenizer, session, labels = _emotion_model()
     try:
@@ -87,39 +84,40 @@ def detect_emotions(english_quote):
         raise RuntimeError('Emotion analysis failed. Please retry.') from exc
 
 
-# Follow ConceptNet pages for each extracted term and record the other English endpoint
-# of each relevant edge. Keep the seed and direction so the CLI can explain the match.
-# On a timeout or service error, return the edges collected so far with a partial status.
+# Direct keywords -> Pipeworx ConceptNet lookup and English relation filters -> expansion evidence and status
+# Return the matches collected so far if a lookup times out, fails, or reaches the quota.
 def expand_keywords(keywords):
     edges = {}
     if not keywords:
         return [], 'No terms to expand'
 
-    service = os.getenv('VIBZEE_CONCEPTNET_API_URL', CONCEPTNET_API).rstrip('/')
+    api_key = os.getenv('PIPEWORX_API_KEY', '').strip()
+    page_size = 100
     deadline = monotonic() + 12
     try:
         with requests.Session() as session:
             session.headers.update({'Accept': 'application/json', 'User-Agent': 'Vibzee/2.0'})
+            if api_key:
+                session.headers['Authorization'] = f'Bearer {api_key}'
             for seed in keywords:
-                term = seed.replace(' ', '_')
-                node = f'/c/en/{term}'
-                page = f"/c/en/{quote(term, safe='')}?limit=100"
-                visited = set()
-                while page and page not in visited:
+                node = f"/c/en/{seed.replace(' ', '_')}"
+                offset = 0
+                while True:
                     remaining = deadline - monotonic()
                     if remaining <= 0:
                         raise TimeoutError
 
-                    visited.add(page)
-                    address = urlsplit(page)
-                    path = f'{service}/{address.path.lstrip("/")}'
-                    response = session.get(f'{path}?{address.query}', timeout=min(3, remaining))
+                    response = session.post(
+                        CONCEPTNET_API,
+                        json={'term': seed, 'lang': 'en', 'limit': page_size, 'offset': offset},
+                        timeout=min(3, remaining),
+                    )
                     if response.status_code == 404:
                         break
                     response.raise_for_status()
-                    result = response.json()
+                    page = response.json()['edges']
 
-                    for edge in result['edges']:
+                    for edge in page:
                         relation = edge['rel']['label']
                         start = edge['start']
                         end = edge['end']
@@ -137,12 +135,17 @@ def expand_keywords(keywords):
                         if keyword and keyword != seed:
                             evidence = {
                                 'keyword': keyword, 'seed': seed, 'relation': relation,
-                                'start': start['label'], 'end': end['label'], 'source': edge.get('@id', ''),
+                                'start': start['label'], 'end': end['label'],
+                                'source': edge.get('@id') or edge.get('dataset', ''),
                             }
                             edges[(seed, keyword, relation, evidence['start'], evidence['end'])] = evidence
 
-                    page = (result.get('view') or {}).get('nextPage')
-    except (requests.RequestException, TimeoutError, KeyError, TypeError, ValueError, AttributeError):
-        status = 'ConceptNet partial results' if edges else 'ConceptNet unavailable; using extracted keywords'
-        return list(edges.values()), status
-    return list(edges.values()), 'ConceptNet lookup complete'
+                    if len(page) < page_size:
+                        break
+                    offset += len(page)
+    except (requests.RequestException, TimeoutError, KeyError, TypeError, ValueError, AttributeError) as exc:
+        limited = getattr(getattr(exc, 'response', None), 'status_code', None) == 429
+        reason = 'Pipeworx rate limit reached' if limited else 'Hosted ConceptNet lookup interrupted'
+        fallback = 'using partial results' if edges else 'using extracted keywords'
+        return list(edges.values()), f'{reason}; {fallback}'
+    return list(edges.values()), 'Hosted ConceptNet lookup complete'
