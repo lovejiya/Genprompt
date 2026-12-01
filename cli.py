@@ -33,6 +33,7 @@ def main():
         'time': input(f'Time in IST [{default_time}]: ').strip() or default_time,
     }
     fields['devotional'] = 'on' if input('Devotional? [y/N]: ').strip().lower() == 'y' else ''
+    fields['solid_color_background'] = 'on' if input('Solid-color background? [y/N]: ').strip().lower() == 'y' else ''
     while True:
         show_step('Parse run inputs', 'Input', fields)
         try:
@@ -51,10 +52,16 @@ def main():
             if stage == 'trace':
                 show_step(*value)
             elif stage == 'gemini':
-                show_step('Validated scene choices', 'Output', {
-                    'subjects': value['chosen_subjects'], 'backgrounds': value['chosen_backgrounds'],
-                    'reasoning': value['reasoning'],
-                })
+                if inputs['solid_color_background']:
+                    show_step('Validated scene choices', 'Output', {
+                        'subject': value['chosen_subject'], 'background_color': value['background_color'],
+                        'reasoning': value['reasoning'],
+                    })
+                else:
+                    show_step('Validated scene choices', 'Output', {
+                        'subjects': value['chosen_subjects'], 'backgrounds': value['chosen_backgrounds'],
+                        'reasoning': value['reasoning'],
+                    })
             elif stage == 'final':
                 show_step('Final prompt', 'Output', value)
                 return 0

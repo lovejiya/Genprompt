@@ -83,6 +83,7 @@ def parse_inputs(fields):
         'quote': quote, 'language': language, 'location_key': LOCATION_KEY, 'location': LOCATION_NAME,
         'date': selected.date().isoformat(), 'time': selected.strftime('%H:%M'),
         'devotional': fields.get('devotional') == 'on',
+        'solid_color_background': fields.get('solid_color_background') == 'on',
         'time_of_day': next(label for cutoff, label in LIGHTING_PERIODS if selected.hour < cutoff),
     }
 
@@ -130,17 +131,20 @@ def pipeline_stages(inputs, checkpoint=None):
         yield 'context', quote_context
 
         stage = 'shortlist'
-        # Time of day, keywords and emotions -> Mumbai landmark_db.json and scoring -> top 3 landmarks
-        ranking_inputs = {
-            'time_of_day': inputs['time_of_day'],
-            'keywords': direct_keywords, 'expansions': expansions, 'emotions': emotions,
-        }
-        yield 'trace', ('Mumbai landmark ranking', 'Input', ranking_inputs)
-        ranked = rank_landmarks(**ranking_inputs)
-        shortlist = {'landmarks': ranked[:3]}
-        yield 'trace', ('Mumbai landmark ranking', 'Output', {
-            'top_three_ids': [item['id'] for item in shortlist['landmarks']], 'ranked': ranked,
-        })
+        solid_color = inputs.get('solid_color_background', False)
+        shortlist = {'landmarks': []}
+        if not solid_color:
+            # Load and rank Mumbai landmarks only for scenic backgrounds.
+            ranking_inputs = {
+                'time_of_day': inputs['time_of_day'],
+                'keywords': direct_keywords, 'expansions': expansions, 'emotions': emotions,
+            }
+            yield 'trace', ('Mumbai landmark ranking', 'Input', ranking_inputs)
+            ranked = rank_landmarks(**ranking_inputs)
+            shortlist['landmarks'] = ranked[:3]
+            yield 'trace', ('Mumbai landmark ranking', 'Output', {
+                'top_three_ids': [item['id'] for item in shortlist['landmarks']], 'ranked': ranked,
+            })
 
         # Date and devotional mode -> daily_deities.json weekday lookup -> deity options
         yield 'trace', ('Weekday deities', 'Input', inputs['date'])
@@ -161,15 +165,18 @@ def pipeline_stages(inputs, checkpoint=None):
         })
         response = generator.call_gemini(menu, instructions, response_schema=schema)
         yield 'trace', ('Gemini scene composition', 'Output', response)
-        scene = generator.parse_scene(response, shortlist)
-        subject_names = {item['id']: item['name'] for item in deities}
-        background_names = {item['id']: item['name'] for item in shortlist['landmarks']}
-        subject_names['original_subject'] = scene['original_subject']
-        background_names['original_background'] = scene['original_background']
-        yield 'gemini', {
-            **scene, 'chosen_subjects': [subject_names[item] for item in scene['selected_subject_ids']],
-            'chosen_backgrounds': [background_names[item] for item in scene['selected_background_ids']],
-        }
+        scene = generator.parse_scene(response, shortlist, solid_color=solid_color)
+        if solid_color:
+            yield 'gemini', scene
+        else:
+            subject_names = {item['id']: item['name'] for item in deities}
+            background_names = {item['id']: item['name'] for item in shortlist['landmarks']}
+            subject_names['original_subject'] = scene['original_subject']
+            background_names['original_background'] = scene['original_background']
+            yield 'gemini', {
+                **scene, 'chosen_subjects': [subject_names[item] for item in scene['selected_subject_ids']],
+                'chosen_backgrounds': [background_names[item] for item in scene['selected_background_ids']],
+            }
 
         stage = 'layout'
         # Gemini's validated layout ID -> layout table -> quote, photo and focus positions
@@ -182,7 +189,8 @@ def pipeline_stages(inputs, checkpoint=None):
         stage = 'final'
         # Scene, layout and original quote -> fixed photo and image instructions -> final prompt
         yield 'trace', ('Final prompt', 'Input', {
-            'scene': scene['full_prompt'], 'layout': layout_id, 'original_quote': inputs['quote'],
+            'scene': scene['chosen_subject'] if solid_color else scene['full_prompt'],
+            'layout': layout_id, 'original_quote': inputs['quote'],
         })
         yield 'final', generator.build_final_prompt(scene, inputs)
     except RuntimeError as exc:
@@ -199,6 +207,7 @@ def index():
     form = {
         'location_key': LOCATION_KEY, 'preset_quote': QUOTES[0], 'custom_quote': QUOTES[0],
         'language': 'Hindi', 'date': now.date().isoformat(), 'time': now.strftime('%H:%M'), 'devotional': '',
+        'solid_color_background': '',
     }
     page = {'form': form, 'quotes': QUOTES, 'languages': LANGUAGES, 'stages': STAGES, 'results': {}}
     if request.method == 'GET':
@@ -224,7 +233,9 @@ def index():
                 )
                 if saved_inputs is None:
                     raise ValueError('This attempt expired. Select Generate prompt to start again.')
-                if json.loads(saved_inputs) != inputs:
+                saved_inputs = json.loads(saved_inputs)
+                saved_inputs.setdefault('solid_color_background', False)
+                if saved_inputs != inputs:
                     raise ValueError('The inputs changed. Select Generate prompt to start a new attempt.')
                 checkpoint = {
                     name: json.loads(value)
@@ -283,7 +294,7 @@ def index():
                 results[stage] = value
                 event = {'stage': stage, 'html': render_template('index.html', fragment=stage, **page)}
                 if stage == 'gemini':
-                    event['selected'] = [value['selected_subject_ids'], value['selected_background_ids']]
+                    event['selected'] = [value['selected_subject_ids'], value.get('selected_background_ids', [])]
                 yield json.dumps(event, ensure_ascii=False) + '\n'
 
         return Response(stream_with_context(stream()), mimetype=STREAM_TYPE, headers={'Cache-Control': 'no-store'})

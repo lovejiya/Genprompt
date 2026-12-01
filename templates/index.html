@@ -55,6 +55,9 @@
   {% elif stage == 'shortlist' %}
     {% set shortlist = results.shortlist %}
     <div class="shortlist-grid">
+      {% if inputs.solid_color_background %}
+        <p class="muted">Landmark ranking skipped for a solid-color background.</p>
+      {% else %}
       <div class="group">
         <h3>Top three landmarks</h3>
         <table aria-label="Ranked landmarks">
@@ -81,6 +84,7 @@
           {% endfor %}
         </details>
       </div>
+      {% endif %}
       {% if shortlist.deities %}
         <div class="group">
           <h3>{{ shortlist.weekday|capitalize }} deity options</h3>
@@ -97,15 +101,21 @@
     </div>
 
   {% elif stage == 'gemini' %}
-    {{ facts([
-      ('Chosen subjects', scene.chosen_subjects|join(' · ')),
-      ('Chosen backgrounds', scene.chosen_backgrounds|join(' · '))
-    ]) }}
+    {% if inputs.solid_color_background %}
+      {{ facts([('Chosen subject', scene.chosen_subject), ('Background color', scene.background_color)]) }}
+    {% else %}
+      {{ facts([
+        ('Chosen subjects', scene.chosen_subjects|join(' · ')),
+        ('Chosen backgrounds', scene.chosen_backgrounds|join(' · '))
+      ]) }}
+    {% endif %}
     <blockquote>{{ scene.reasoning }}</blockquote>
-    <details>
-      <summary>Gemini’s original proposals</summary>
-      {{ facts([('Subject', scene.original_subject), ('Background', scene.original_background)]) }}
-    </details>
+    {% if not inputs.solid_color_background %}
+      <details>
+        <summary>Gemini’s original proposals</summary>
+        {{ facts([('Subject', scene.original_subject), ('Background', scene.original_background)]) }}
+      </details>
+    {% endif %}
     <details><summary>View response JSON</summary><pre>{{ scene|tojson(indent=2) }}</pre></details>
 
   {% elif stage == 'layout' %}
@@ -574,6 +584,7 @@
         <label>Time <input type="time" name="time" value="{{ form.time }}"></label>
         {{ select_field('language', 'Quote language', languages, form.language) }}
         <label class="check"><input type="checkbox" name="devotional"{% if form.devotional %} checked{% endif %}> Devotional</label>
+        <label class="check"><input type="checkbox" name="solid_color_background"{% if form.solid_color_background %} checked{% endif %}> Solid-color background</label>
       </div>
       <div class="quote-grid">
         {{ select_field('preset_quote', 'Preset quote', quotes, form.preset_quote) }}

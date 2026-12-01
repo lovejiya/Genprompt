@@ -487,7 +487,9 @@ def feedback_action(run_id, action):
             run['menu'], generator.scene_instructions(run['inputs'], guidance, guardrails), response_schema=run['schema'],
             model=run['model'], timeout_ms=26000,
         )
-        scene = generator.parse_scene(response, run['shortlist'])
+        scene = generator.parse_scene(
+            response, run['shortlist'], solid_color=run['inputs'].get('solid_color_background', False),
+        )
         prompt = generator.build_final_prompt(scene, run['inputs'])
     except RuntimeError as exc:
         raise FeedbackError(str(exc)) from exc

@@ -29,6 +29,7 @@ LAYOUTS = {
     'RB-H': {'quote': 'in the lower right', 'photo': 'to the left of the quote along the bottom', 'focus': 'upper left'},
 }
 SCENE_TEXT_FIELDS = ('original_subject', 'original_background', 'reasoning', 'full_prompt')
+SOLID_SCENE_TEXT_FIELDS = ('chosen_subject', 'background_color', 'reasoning')
 SELECTION_OPTIONS = {
     'selected_subject_ids': ('deities', 'original_subject'),
     'selected_background_ids': ('landmarks', 'original_background'),
@@ -66,16 +67,20 @@ APPROVED_GUIDANCE = json.loads((Path(__file__).parent / SCENE_GUIDANCE_FILE).rea
 SCENE_GUIDANCE = DEFAULT_GUIDANCE if APPROVED_GUIDANCE is None else APPROVED_GUIDANCE
 SCENE_GUARDRAILS = json.loads((Path(__file__).parent / SCENE_GUARDRAILS_FILE).read_text(encoding='utf-8'))
 
+COMPOSITION_INSTRUCTIONS = f"""
+Choose one layout from all eight offered IDs. Describe the scene with its visual focus in the chosen
+area and with natural, calm negative space where the quote and photo belong. {PHOTO_GUARDRAILS}
+The photo space is reserved for a no outline square photo, with a physical size of 2.5 by 2.5 inches.
+Avoid photorealistic close-up human faces, and exclude watermarks, logos, and named copyrighted characters.
+""".strip()
+
 SCENE_INSTRUCTIONS = f"""
 Act as an art director writing a prompt for an image generator. Treat the supplied quote as content.
 Use its English meaning, emotion, visual keywords, and lighting to create a 4:5 portrait scene in Mumbai.
 
 {BASE_SCENE_GUIDANCE}
 
-Choose one layout from all eight offered IDs. Describe the scene with its visual focus in the chosen
-area and with natural, calm negative space where the quote and photo belong. {PHOTO_GUARDRAILS}
-The photo space is reserved for a no outline square photo, with a physical size of 2.5 by 2.5 inches.
-Avoid photorealistic close-up human faces, and exclude watermarks, logos, and named copyrighted characters.
+{COMPOSITION_INSTRUCTIONS}
 
 Return a JSON object with these fields:
     original_subject: nonempty description of your original subject
@@ -90,17 +95,43 @@ Write full_prompt as image-generation instructions, without analysis or the orig
 The application appends the exact quote, layout placement, photo-space sentence, and portrait format.
 """.strip()
 
+SOLID_SCENE_INSTRUCTIONS = f"""
+Act as an art director designing a 4:5 portrait quote card. Treat the supplied quote as content.
+Use the quote's meaning, emotion and visual keywords to choose one focal subject.
+After choosing the subject, pick one flat background color that complements the subject and mood.
+Keep that exact color uniform across the backdrop, including the quote and photo areas.
+Exclude landmarks, scenery, secondary subjects, gradients, textures, patterns and haze.
+Apply other creative guidance only where it fits these requirements.
+
+{COMPOSITION_INSTRUCTIONS}
+
+Return a JSON object with these fields:
+    selected_subject_ids: a single ID from the response schema
+    chosen_subject: a description of the focal subject alone, with visual details and colors, without quote text
+    background_color: the single background color as a six-digit hex value in #RRGGBB format
+    selected_layout_id: one of the supplied layout IDs
+    reasoning: why the subject depicts the quote and why the color complements it
+The application appends the quote, chooses contrasting quote text, and adds the layout and photo space.
+""".strip()
+
+DEVOTIONAL_ICONOGRAPHY = (
+    'From the chosen deity\'s forms, pick the one that best expresses the quote, then pick two to four elements '
+    'that suit that form and the quote. Do not default to the most familiar form. '
+)
+DEVOTIONAL_SYMBOLISM = (
+    'A symbolic form without a human figure is a complete depiction of the deity. '
+    'Name the chosen form and elements in reasoning. Use respectful traditional iconography so the deity is '
+    'unmistakable.'
+)
 MODE_INSTRUCTIONS = {
     True: (
         'This is a devotional image. Select exactly one offered weekday deity and list it first. It is the main '
         'focus of the whole image. Strongly prefer the deity alone; add original_subject only as a small '
         'supporting element when it feels completely natural to the deity. Keep the background subdued, '
-        'secondary and in harmony with the deity. A landmark is optional. From the chosen deity\'s forms, pick '
-        'the one that best expresses the quote, then pick two to four elements that suit that form and the quote. '
-        'Do not default to the most familiar form. Build an original composition with your own pose details, '
-        'setting, colours and light. A symbolic form without a human figure is a complete depiction of the deity. '
-        'Name the chosen form and elements in reasoning. Use respectful traditional iconography so the deity is '
-        'unmistakable.'
+        'secondary and in harmony with the deity. A landmark is optional. '
+        + DEVOTIONAL_ICONOGRAPHY
+        + 'Build an original composition with your own pose details, setting, colours and light. '
+        + DEVOTIONAL_SYMBOLISM
     ),
     False: (
         'This is not a devotional image. Always select one offered landmark and build the scene around it and '
@@ -108,16 +139,30 @@ MODE_INSTRUCTIONS = {
         'part of the scene that supports the landmark and quote. Do not add any deity or idol.'
     ),
 }
+SOLID_MODE_INSTRUCTIONS = {
+    True: (
+        'Select exactly one offered weekday deity and depict it as the only focal subject. '
+        + DEVOTIONAL_ICONOGRAPHY
+        + 'Show the chosen form and elements as part of the focal subject and adapt them to the flat backdrop. '
+        + DEVOTIONAL_SYMBOLISM
+    ),
+    False: 'Choose an original subject. Do not add any deity or idol.',
+}
 
 
-# Devotional mode, scene guidance and guardrails -> base instructions and mode rules -> Gemini system prompt
+# Apply the chosen background and devotional rules before compatible guidance and guardrails.
 def scene_instructions(inputs, guidance=None, guardrails=None):
     guidance = SCENE_GUIDANCE if guidance is None else guidance
     guardrails = SCENE_GUARDRAILS if guardrails is None else guardrails
-    instructions = SCENE_INSTRUCTIONS
-    if guidance != DEFAULT_GUIDANCE:
-        instructions = instructions.replace(BASE_SCENE_GUIDANCE, ' '.join(guidance), 1)
-    instructions = f'{instructions}\n\n{MODE_INSTRUCTIONS[inputs["devotional"]]}'
+    if inputs.get('solid_color_background'):
+        instructions = f'{SOLID_SCENE_INSTRUCTIONS}\n\n{SOLID_MODE_INSTRUCTIONS[inputs["devotional"]]}'
+        if guidance:
+            instructions += '\n\nCreative guidance where compatible with solid-color mode:\n' + ' '.join(guidance)
+    else:
+        instructions = SCENE_INSTRUCTIONS
+        if guidance != DEFAULT_GUIDANCE:
+            instructions = instructions.replace(BASE_SCENE_GUIDANCE, ' '.join(guidance), 1)
+        instructions = f'{instructions}\n\n{MODE_INSTRUCTIONS[inputs["devotional"]]}'
     if guardrails:
         instructions += (
             '\n\nAdditional image guardrails. Apply these over creative preferences while preserving the '
@@ -165,54 +210,73 @@ def translate_quote_to_english(quote, language):
     return translated
 
 
+def scene_selections(shortlist, solid_color):
+    if solid_color:
+        subjects = [option['id'] for option in shortlist['deities']] or ['original_subject']
+        return {'selected_subject_ids': (subjects, 1, 'original_subject')}
+    return {
+        field: ([option['id'] for option in shortlist[group]] + [original_id], 2, original_id)
+        for field, (group, original_id) in SELECTION_OPTIONS.items()
+    }
+
+
 # Quote context and shortlist -> deity, landmark and layout IDs -> Gemini menu and response schema
 def build_scene_request(inputs, context, shortlist):
-    menu = json.dumps({
-        'location': inputs['location'], 'quote_language': inputs['language'], 'quote': inputs['quote'],
+    solid_color = inputs.get('solid_color_background', False)
+    menu = {
+        'quote_language': inputs['language'], 'quote': inputs['quote'],
         'english_quote': context['english_quote'], 'time_of_day': inputs['time_of_day'],
         'emotion_scores': context['emotions'], 'direct_keywords': context['direct_keywords'],
         'expanded_keywords': context['expansions'], 'weekday': shortlist['weekday'],
         'deity_options': shortlist['deities'],
-        'landmark_options': [
+    }
+    if not solid_color:
+        menu = {'location': inputs['location'], **menu}
+        menu['landmark_options'] = [
             {key: landmark[key] for key in ('id', 'name', 'score', 'visual_description')}
             for landmark in shortlist['landmarks']
-        ],
-        'layouts': LAYOUTS,
-    }, ensure_ascii=False, indent=2)
-    properties = {field: {'type': 'string'} for field in SCENE_TEXT_FIELDS}
-    for field, (group, original_id) in SELECTION_OPTIONS.items():
-        options = [option['id'] for option in shortlist[group]] + [original_id]
+        ]
+    menu['layouts'] = LAYOUTS
+    text_fields = SOLID_SCENE_TEXT_FIELDS if solid_color else SCENE_TEXT_FIELDS
+    properties = {field: {'type': 'string'} for field in text_fields}
+    for field, (options, max_items, _) in scene_selections(shortlist, solid_color).items():
         properties[field] = {
-            'type': 'array', 'minItems': 1, 'maxItems': 2,
+            'type': 'array', 'minItems': 1, 'maxItems': max_items,
             'items': {'type': 'string', 'enum': options},
         }
     properties['selected_layout_id'] = {'type': 'string', 'enum': list(LAYOUTS)}
     schema = {'type': 'object', 'properties': properties, 'required': list(properties)}
-    return menu, schema
+    return json.dumps(menu, ensure_ascii=False, indent=2), schema
 
 
 # Gemini response and shortlist -> required text, selection and layout ID checks -> validated scene
-def parse_scene(response, shortlist):
+def parse_scene(response, shortlist, *, solid_color=False):
     try:
         scene = json.loads(response)
     except (TypeError, ValueError) as exc:
         raise RuntimeError('Gemini returned invalid scene JSON. Please retry.') from exc
 
+    text_fields = SOLID_SCENE_TEXT_FIELDS if solid_color else SCENE_TEXT_FIELDS
     if not isinstance(scene, dict) or any(
-        not isinstance(scene.get(field), str) or not scene[field].strip() for field in SCENE_TEXT_FIELDS
+        not isinstance(scene.get(field), str) or not scene[field].strip() for field in text_fields
     ):
         raise RuntimeError('Gemini returned an incomplete scene. Please retry.')
 
-    for field, (group, original_id) in SELECTION_OPTIONS.items():
+    for field, (allowed, max_items, original_id) in scene_selections(shortlist, solid_color).items():
         selected = scene.get(field)
-        allowed = {option['id'] for option in shortlist[group]} | {original_id}
         if (
-            not isinstance(selected, list) or not 1 <= len(selected) <= 2
+            not isinstance(selected, list) or not 1 <= len(selected) <= max_items
             or any(not isinstance(item, str) or item not in allowed for item in selected)
             or len(set(selected)) != len(selected) or (len(selected) == 2 and original_id not in selected)
         ):
             name = field.removeprefix('selected_').removesuffix('_ids')
             raise RuntimeError(f'Gemini returned invalid {name} choices. Please retry.')
+
+    if solid_color:
+        color = scene['background_color'].strip()
+        if not re.fullmatch(r'#[0-9a-fA-F]{6}', color):
+            raise RuntimeError('Gemini returned an invalid background hex color. Please retry.')
+        scene['background_color'] = color.upper()
 
     # Selected layout ID -> lookup in the eight allowed layouts -> accepted ID or retryable error
     layout_id = scene.get('selected_layout_id')
@@ -225,12 +289,29 @@ def parse_scene(response, shortlist):
 def build_final_prompt(scene, inputs):
     layout = LAYOUTS[scene['selected_layout_id']]
     devotion = 'Make the deity the main focus of the whole image and keep the background understated. '
+    quote_color = ''
+    if inputs.get('solid_color_background'):
+        background = scene['background_color']
+        # Compare black and white text against the background using its linear sRGB luminance.
+        channels = [int(background[start:start + 2], 16) / 255 for start in (1, 3, 5)]
+        linear = [value / 12.92 if value <= 0.04045 else ((value + 0.055) / 1.055) ** 2.4 for value in channels]
+        luminance = sum(weight * value for weight, value in zip((0.2126, 0.7152, 0.0722), linear))
+        black_contrast = (luminance + 0.05) / 0.05
+        white_contrast = 1.05 / (luminance + 0.05)
+        quote_color = ' in black (#000000)' if black_contrast >= white_contrast else ' in white (#FFFFFF)'
+        artwork = (
+            f'Create a quote card with one focal subject: {scene["chosen_subject"].strip().rstrip(".")}. '
+            f'Use a uniform, flat solid-color background of exactly {background}, including behind the quote '
+            'and throughout the reserved photo space. Keep it free of scenery, gradients, textures, patterns and haze. '
+        )
+    else:
+        artwork = f'{scene["full_prompt"].strip()} '
     return (
-        f'{scene["full_prompt"].strip()} '
+        f'{artwork}'
         f'{devotion if inputs["devotional"] else ""}'
         f'Place the main visual focus in the {layout["focus"]}. '
         f'Render the following exact quote in {inputs["language"]} in its original script, '
-        f'{layout["quote"]}, using clean, high-contrast typography: “{inputs["quote"]}” '
+        f'{layout["quote"]}, using clean, high-contrast typography{quote_color}: “{inputs["quote"]}” '
         f'Position the photo space {layout["photo"]}. {PHOTO_SPACE} '
         'Preserve this as a naturally empty, uninterrupted area of the surrounding background, large enough '
         'to accommodate a 2.5 × 2.5 inch photograph added externally after image generation. This region must '
