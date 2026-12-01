@@ -45,8 +45,9 @@ def main():
             fields['language'] = fields['language'].title()
     show_step('Parse run inputs', 'Output', inputs)
 
+    checkpoint = {}
     while True:
-        for stage, value in pipeline_stages(inputs):
+        for stage, value in pipeline_stages(inputs, checkpoint):
             if stage == 'trace':
                 show_step(*value)
             elif stage == 'gemini':

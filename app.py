@@ -1,7 +1,7 @@
 import json
 import os
 from datetime import date, datetime, timedelta, timezone
-from uuid import uuid4
+from uuid import UUID, uuid4
 
 from flask import Flask, Response, render_template, request, session, stream_with_context
 
@@ -12,7 +12,7 @@ from daily_god import get_daily_deities
 from landmark import LOCATION_KEY, LOCATION_NAME, rank_landmarks
 
 
-app = Flask(__name__)
+app = Flask(__name__, static_folder='public/assets', static_url_path='/assets')
 app.config.update(
     SECRET_KEY=os.getenv('VIBZEE_SESSION_SECRET') or None,
     SESSION_COOKIE_HTTPONLY=True,
@@ -24,6 +24,11 @@ app.config.update(
 app.register_blueprint(feedback.routes)
 INDIA_TIMEZONE = timezone(timedelta(hours=5, minutes=30), 'IST')
 STREAM_TYPE = 'application/x-ndjson'
+ATTEMPT_LIFETIME = 600
+SAVE_ATTEMPT_STEP = """
+if redis.call('HEXISTS', KEYS[1], 'inputs') == 0 then return 0 end
+return redis.call('HSETNX', KEYS[1], ARGV[1], ARGV[2])
+"""
 STAGES = {
     'context': 'Context', 'shortlist': 'Shortlist', 'gemini': 'Gemini response',
     'layout': 'Layout', 'final': 'Final prompt', 'feedback': 'Feedback',
@@ -85,12 +90,16 @@ def parse_inputs(fields):
 # Normalized inputs -> quote analysis, local lookups and Gemini -> staged results and final prompt
 # Yield trace inputs and outputs for the CLI and five result stages for the browser.
 # Attach a failure to its stage so both interfaces keep all earlier results on screen.
-def pipeline_stages(inputs):
+def pipeline_stages(inputs, checkpoint=None):
+    checkpoint = {} if checkpoint is None else checkpoint
     stage = 'context'
     try:
         # Quote and language -> English pass-through or Gemini translation -> English quote
         yield 'trace', ('Translation', 'Input', {'quote': inputs['quote'], 'language': inputs['language']})
-        english = generator.translate_quote_to_english(inputs['quote'], inputs['language'])
+        if 'english' not in checkpoint:
+            checkpoint['english'] = generator.translate_quote_to_english(inputs['quote'], inputs['language'])
+            yield 'checkpoint', ('english', checkpoint['english'])
+        english = checkpoint['english']
         yield 'trace', ('Translation', 'Output', {
             'english_quote': english, 'used_gemini': inputs['language'] != 'English',
         })
@@ -106,7 +115,10 @@ def pipeline_stages(inputs):
 
         # Direct keywords -> ConceptNet relation lookup -> expanded keywords and evidence
         yield 'trace', ('ConceptNet expansion', 'Input', direct_keywords)
-        expansions, graph_status = context.expand_keywords(direct_keywords)
+        if 'conceptnet' not in checkpoint:
+            checkpoint['conceptnet'] = context.expand_keywords(direct_keywords)
+            yield 'checkpoint', ('conceptnet', checkpoint['conceptnet'])
+        expansions, graph_status = checkpoint['conceptnet']
         keywords = list(dict.fromkeys(direct_keywords + [edge['keyword'] for edge in expansions]))
         yield 'trace', ('ConceptNet expansion', 'Output', {
             'status': graph_status, 'edges': expansions, 'combined_keywords': keywords,
@@ -195,22 +207,65 @@ def index():
     form.update({name: request.form.get(name, value) for name, value in form.items()})
     form['custom_quote'] = request.form.get('custom_quote', '')
     streaming = request.headers.get('Accept') == STREAM_TYPE
+    retry_id = request.form.get('attempt_id', '') if request.form.get('retry') == '1' else ''
+    attempt_id = ''
+    attempt_key = ''
+    checkpoint = {}
     try:
         inputs = parse_inputs(form)
+        if feedback.configured():
+            if not session.get('feedback_owner'):
+                session['feedback_owner'] = uuid4().hex
+            attempt_id = UUID(retry_id).hex if retry_id else uuid4().hex
+            attempt_key = f'{feedback.PREFIX}attempt:{session["feedback_owner"]}:{attempt_id}'
+            if retry_id:
+                saved_inputs, english, conceptnet = feedback.redis(
+                    'HMGET', attempt_key, 'inputs', 'english', 'conceptnet',
+                )
+                if saved_inputs is None:
+                    raise ValueError('This attempt expired. Select Generate prompt to start again.')
+                if json.loads(saved_inputs) != inputs:
+                    raise ValueError('The inputs changed. Select Generate prompt to start a new attempt.')
+                checkpoint = {
+                    name: json.loads(value)
+                    for name, value in (('english', english), ('conceptnet', conceptnet)) if value is not None
+                }
+            else:
+                feedback.redis(
+                    'EVAL', "redis.call('HSET', KEYS[1], 'inputs', ARGV[1]); return redis.call('EXPIRE', KEYS[1], ARGV[2])",
+                    1, attempt_key, json.dumps(inputs, ensure_ascii=False), ATTEMPT_LIFETIME,
+                )
+        elif retry_id:
+            raise ValueError('Retry storage is unavailable. Select Generate prompt to start again.')
+    except feedback.FeedbackError as exc:
+        if retry_id:
+            error = {'stage': 'error', 'message': str(exc)}
+            if streaming:
+                return Response(json.dumps(error, ensure_ascii=False) + '\n', status=503, mimetype=STREAM_TYPE)
+            return render_template('index.html', error=error, attempt_id=retry_id, **page), 503
+        app.logger.warning('Generation checkpoint could not be initialized.')
+        attempt_id = attempt_key = ''
     except ValueError as exc:
         error = {'stage': 'error', 'message': str(exc)}
         if streaming:
             return Response(json.dumps(error, ensure_ascii=False) + '\n', status=400, mimetype=STREAM_TYPE)
         return render_template('index.html', error=error, **page), 400
 
-    if feedback.configured() and not session.get('feedback_owner'):
-        session['feedback_owner'] = uuid4().hex
+    page['attempt_id'] = attempt_id
     page['inputs'] = inputs
     results = page['results']
 
     # Validated form inputs -> shared pipeline and feedback setup -> browser stages
     def updates():
-        for stage, value in pipeline_stages(inputs):
+        for stage, value in pipeline_stages(inputs, checkpoint):
+            if stage == 'checkpoint':
+                if attempt_key:
+                    name, payload = value
+                    try:
+                        feedback.redis('EVAL', SAVE_ATTEMPT_STEP, 1, attempt_key, name, json.dumps(payload, ensure_ascii=False))
+                    except feedback.FeedbackError:
+                        app.logger.warning('Generation checkpoint could not save %s.', name)
+                continue
             if stage == 'trace':
                 continue
             yield stage, value
@@ -220,7 +275,7 @@ def index():
     if streaming:
         # Browser stages -> template rendering and JSON encoding -> one update per line
         def stream():
-            yield '{"stage":"start"}\n'
+            yield json.dumps({'stage': 'start', 'attempt_id': attempt_id}) + '\n'
             for stage, value in updates():
                 if stage == 'error':
                     yield json.dumps({'stage': 'error', 'message': value['message']}, ensure_ascii=False) + '\n'

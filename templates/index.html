@@ -168,6 +168,7 @@
 {%- if fragment is defined -%}
   {{ content(fragment, results, inputs) }}
 {%- else -%}
+{% set stage_labels = {'waiting': 'Waiting', 'active': 'Cooking', 'complete': 'Cooked', 'failed': 'Failed'} %}
 <!doctype html>
 <html lang="en">
 <head>
@@ -229,6 +230,17 @@
     summary { width: fit-content; color: var(--accent); font-weight: 600; cursor: pointer; }
     .run-error { margin-top: .8rem; color: var(--error); }
     #run-status, .stage-status { color: var(--muted); font-size: .86rem; }
+    .stage-status { display: inline-flex; align-items: center; gap: .4rem; }
+    .stage:is([data-state="active"], [data-state="complete"]) .stage-status::before {
+      width: 1.5rem; height: 1.5rem; content: '';
+      background: center / contain no-repeat url('{{ url_for("static", filename="cooked.png") }}');
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .stage[data-state="active"] .stage-status::before {
+        width: 5.35rem;
+        background-image: url('{{ url_for("static", filename="cooking.webp") }}');
+      }
+    }
     .timeline { display: grid; gap: var(--gap); margin: var(--space) 0 0; padding: 0 0 0 var(--rail); list-style: none; }
     .stage { position: relative; padding: var(--gap) clamp(.65rem, 1.55vw, 1rem); }
     .stage:not(:last-child)::before {
@@ -464,17 +476,28 @@
       });
 
       if (!window.fetch || !window.ReadableStream || !window.TextDecoderStream) return;
+      const stageLabels = {{ stage_labels|tojson }};
       function setState(row, state) {
         row.dataset.state = state;
-        row.querySelector('.stage-status').textContent = state[0].toUpperCase() + state.slice(1);
-        if (state === 'active') row.setAttribute('aria-current', 'step');
-        else row.removeAttribute('aria-current');
+        row.querySelector('.stage-status').textContent = stageLabels[state];
+        if (state === 'active') {
+          row.hidden = false;
+          row.setAttribute('aria-current', 'step');
+        } else {
+          row.removeAttribute('aria-current');
+        }
       }
 
       form.addEventListener('submit', async (event) => {
         event.preventDefault();
         if (generate.disabled) return;
         const body = new URLSearchParams(new FormData(form));
+        if (event.submitter === retry) {
+          body.set('retry', '1');
+        } else {
+          form.elements.attempt_id.value = '';
+          body.delete('attempt_id');
+        }
         generate.disabled = retry.disabled = true;
         if (recording?.state === 'recording') recording.stop();
         runError.hidden = true;
@@ -485,7 +508,7 @@
         });
         let active = rows[0];
         setState(active, 'active');
-        status.textContent = 'Running · Context';
+        status.textContent = `${stageLabels.active} · ${active.querySelector('h2').textContent}`;
 
         let reader;
         let pending = '';
@@ -502,11 +525,13 @@
             for (const line of lines) {
               if (!line) continue;
               const update = JSON.parse(line);
-              if (update.stage === 'start') continue;
+              if (update.stage === 'start') {
+                form.elements.attempt_id.value = update.attempt_id;
+                continue;
+              }
               if (update.stage === 'error') throw new Error(update.message);
               if (update.stage !== active.id) throw new Error(interrupted);
               active.querySelector('.stage-content').innerHTML = update.html;
-              active.hidden = false;
               if (update.selected) {
                 for (const badge of timeline.querySelectorAll('[data-choice]')) {
                   const ids = update.selected[badge.dataset.choice];
@@ -517,10 +542,10 @@
               active = active.nextElementSibling;
               if (!active) break;
               setState(active, 'active');
-              status.textContent = `Running · ${active.querySelector('h2').textContent}`;
+              status.textContent = `${stageLabels.active} · ${active.querySelector('h2').textContent}`;
             }
           }
-          status.textContent = 'Complete';
+          status.textContent = stageLabels.complete;
         } catch (error) {
           if (active) setState(active, 'failed');
           status.textContent = 'Run failed';
@@ -538,10 +563,11 @@
   <main>
     <header class="masthead">
       <h1><strong>Vibzee</strong> <span>Prompt Generator</span></h1>
-      <p id="run-status" role="status">{{ 'Run failed' if error else 'Complete' if results else 'Ready' }}</p>
+      <p id="run-status" role="status">{{ 'Run failed' if error else stage_labels.complete if results else 'Ready' }}</p>
     </header>
 
     <form id="prompt-form" class="panel" method="post" action="/">
+      <input type="hidden" name="attempt_id" value="{{ attempt_id|default('') }}">
       <div class="form-grid">
         {{ select_field('location_key', 'Location', [('mumbai', 'Mumbai')], form.location_key) }}
         <label>Date <input type="date" name="date" value="{{ form.date }}"></label>
@@ -556,7 +582,7 @@
       </div>
       <div class="run-error" id="run-error"{% if not error %} hidden{% endif %}>
         <span id="error-message" role="alert">{{ error.message if error else '' }}</span>
-        <button id="retry" type="submit">Retry</button>
+        <button id="retry" type="submit" name="retry" value="1">Retry</button>
       </div>
     </form>
 
@@ -565,7 +591,7 @@
         {% set state = 'complete' if stage in results else 'failed' if error and stage == error.stage else 'waiting' %}
         <li class="panel stage" id="{{ stage }}" data-state="{{ state }}"{% if stage == 'feedback' and stage not in results %} hidden{% endif %}>
           <span class="marker" aria-hidden="true"></span>
-          <div class="stage-heading"><h2>{{ title }}</h2><span class="stage-status">{{ state|capitalize }}</span></div>
+          <div class="stage-heading"><h2>{{ title }}</h2><span class="stage-status">{{ stage_labels[state] }}</span></div>
           <div class="stage-content">{{ content(stage, results, inputs) if stage in results else '' }}</div>
         </li>
       {% endfor %}
