@@ -41,6 +41,7 @@ TRANSLATION_INSTRUCTIONS = (
 
 BASE_SCENE_GUIDANCE = """
 Propose one concrete original subject and one original Mumbai background before selecting the final scene.
+If the quote contains a specific visual location or subject, prioritize that location or subject over suggested options and ensure the Gemini proposal includes it in the detailed understanding.
 Compare them with every offered option and choose what best expresses the quote and gives the composition
 clear space. Use at most one named landmark that is culturally neutral or aligns with the devotional and cultural theme. Eg: If the main candidate is a diety or culturally signficant then the landmark must be culturally supporting or neutral, if hindu god then hindu temple or culturally neutral landmark, if muslim god then mosque or culturally neutral landmark, if christian god then church or culturally neutral landmark.
 

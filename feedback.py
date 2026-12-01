@@ -17,7 +17,7 @@ import generator
 
 routes = Blueprint('feedback', __name__, url_prefix='/api/feedback')
 BRANCH = os.getenv('VIBZEE_GITHUB_BRANCH') or 'main'
-REPOSITORY = 'lovejiya/vibzee'
+REPOSITORY = 'lovejiya/Genprompt'
 PREFIX = f'vibzee:feedback:{{{BRANCH}}}:'
 LIFETIME = 86400
 FEEDBACK_LIFETIME = 30 * 86400
@@ -292,6 +292,7 @@ def publication_status(run):
 
 # Reviewed draft and saved snapshot -> Redis lock, branch checks and GitHub commit -> publication status
 # GitHub compares the branch head, and the saved publish ID identifies a commit after a lost response.
+# The branch ID from GitHub identifies the commit target even when the repository has been renamed.
 def publish(key, original, run):
     if run.get('approval', {}).get('commit'):
         return publication_status(run)
@@ -302,21 +303,30 @@ def publish(key, original, run):
     if not redis('SET', lock_key, token, 'NX', 'EX', 60):
         raise FeedbackError('Another approval is publishing. Please try again shortly.', 409)
     try:
-        head = github("""
-            query($branch: String!, $content: String!, $guardrails: String!) {
-              repository(owner: "lovejiya", name: "vibzee") {
-                ref(qualifiedName: $branch) { target { ... on Commit {
-                  oid
-                  content: file(path: $content) { object { ... on Blob { text } } }
-                  guardrails: file(path: $guardrails) { object { ... on Blob { text } } }
-                  contentHistory: history(first: 10, path: $content) { nodes { oid messageHeadline } }
-                  guardrailHistory: history(first: 10, path: $guardrails) { nodes { oid messageHeadline } }
-                } } }
+        owner, repository = REPOSITORY.split('/', 1)
+        result = github("""
+            query($owner: String!, $repository: String!, $branch: String!, $content: String!, $guardrails: String!) {
+              repository(owner: $owner, name: $repository) {
+                ref(qualifiedName: $branch) {
+                  id
+                  target { ... on Commit {
+                    oid
+                    content: file(path: $content) { object { ... on Blob { text } } }
+                    guardrails: file(path: $guardrails) { object { ... on Blob { text } } }
+                    contentHistory: history(first: 10, path: $content) { nodes { oid messageHeadline } }
+                    guardrailHistory: history(first: 10, path: $guardrails) { nodes { oid messageHeadline } }
+                  } }
+                }
               }
             }
-        """, {'branch': f'refs/heads/{BRANCH}', 'content': paths[0], 'guardrails': paths[1]})
+        """, {
+            'owner': owner, 'repository': repository, 'branch': f'refs/heads/{BRANCH}',
+            'content': paths[0], 'guardrails': paths[1],
+        })
         try:
-            head = head['repository']['ref']['target']
+            branch = result['repository']['ref']
+            head = branch['target']
+            branch_id = branch['id']
             content = json.loads(head['content']['object']['text'])
             guardrails = json.loads(head['guardrails']['object']['text']) if head['guardrails'] else []
             remote = (generator.DEFAULT_GUIDANCE if content is None else content, guardrails)
@@ -347,7 +357,7 @@ def publish(key, original, run):
                   createCommitOnBranch(input: $input) { commit { oid } }
                 }
             """, {'input': {
-                'branch': {'repositoryNameWithOwner': REPOSITORY, 'branchName': BRANCH},
+                'branch': {'id': branch_id},
                 'expectedHeadOid': head['oid'], 'message': {'headline': title},
                 'fileChanges': {'additions': changes},
             }})
