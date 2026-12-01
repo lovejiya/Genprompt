@@ -104,6 +104,11 @@ Exclude landmarks, scenery, secondary subjects, gradients, textures, patterns an
 Apply other creative guidance only where it fits these requirements.
 
 {COMPOSITION_INSTRUCTIONS}
+Choose the available layout that leaves the largest continuous area for the subject.
+Treat the layout's focus position as an anchor from which the subject extends toward the center.
+Scale the subject to fill roughly 90% of the area available after reserving space for the full readable quote
+and the adjacent 2.5 × 2.5 inch photo square. Frame it close enough to span most of the available height or
+width, depending on its shape. Keep the subject's defining features intact and both reserved areas clear.
 
 Return a JSON object with these fields:
     selected_subject_ids: a single ID from the response schema
@@ -289,6 +294,7 @@ def parse_scene(response, shortlist, *, solid_color=False):
 def build_final_prompt(scene, inputs):
     layout = LAYOUTS[scene['selected_layout_id']]
     devotion = 'Make the deity the main focus of the whole image and keep the background understated. '
+    focus = f'Place the main visual focus in the {layout["focus"]}. '
     quote_color = ''
     if inputs.get('solid_color_background'):
         background = scene['background_color']
@@ -299,6 +305,11 @@ def build_final_prompt(scene, inputs):
         black_contrast = (luminance + 0.05) / 0.05
         white_contrast = 1.05 / (luminance + 0.05)
         quote_color = ' in black (#000000)' if black_contrast >= white_contrast else ' in white (#FFFFFF)'
+        focus = (
+            f'Anchor the subject toward the {layout["focus"]} and extend it toward the center. '
+            'Frame the subject large enough to fill most of the space around the quote and photo square, '
+            'keeping both areas clear and the subject’s defining features intact. '
+        )
         artwork = (
             f'Create a quote card with one focal subject: {scene["chosen_subject"].strip().rstrip(".")}. '
             f'Use a uniform, flat solid-color background of exactly {background}, including behind the quote '
@@ -309,7 +320,7 @@ def build_final_prompt(scene, inputs):
     return (
         f'{artwork}'
         f'{devotion if inputs["devotional"] else ""}'
-        f'Place the main visual focus in the {layout["focus"]}. '
+        f'{focus}'
         f'Render the following exact quote in {inputs["language"]} in its original script, '
         f'{layout["quote"]}, using clean, high-contrast typography{quote_color}: “{inputs["quote"]}” '
         f'Position the photo space {layout["photo"]}. {PHOTO_SPACE} '
