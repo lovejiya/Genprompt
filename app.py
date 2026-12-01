@@ -17,7 +17,9 @@ app.config.update(
     SECRET_KEY=os.getenv('VIBZEE_SESSION_SECRET') or None,
     SESSION_COOKIE_HTTPONLY=True,
     SESSION_COOKIE_SAMESITE='Lax',
+    #vercel start#
     SESSION_COOKIE_SECURE=bool(os.getenv('VERCEL')),
+    #vercel end#
 )
 app.register_blueprint(feedback.routes)
 INDIA_TIMEZONE = timezone(timedelta(hours=5, minutes=30), 'IST')

@@ -4,9 +4,11 @@ __pycache__/
 .DS_Store
 data/cache/
 logs/*.log
+#vercel start#
 .vercel/
-data/recent_runs.json
 .vercel
+#vercel end#
+data/recent_runs.json
 past/data/cache/
 past/data/recent_runs.json
 past/logs/*.log

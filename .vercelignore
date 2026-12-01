@@ -1,5 +1,7 @@
+#vercel start#
 past/
 .env*
 .venv/
 models/
 __pycache__/
+#vercel end#

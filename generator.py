@@ -1,4 +1,5 @@
 import json
+import logging
 import os
 import re
 from pathlib import Path
@@ -145,6 +146,10 @@ def call_gemini(contents, instruction, *, response_schema=None, model=GEMINI_MOD
             return (response.text or '').strip()
     except Exception as exc:
         action = 'compose the scene' if response_schema else 'translate the quote'
+        logging.getLogger(__name__).warning(
+            'Gemini could not %s (model=%s, error=%s, code=%s).',
+            action, model, type(exc).__name__, getattr(exc, 'code', None),
+        )
         raise RuntimeError(f'Gemini could not {action}. Please retry.') from exc
 
 

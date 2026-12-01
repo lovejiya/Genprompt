@@ -10,7 +10,7 @@ from uuid import uuid4
 
 import requests
 import spacy
-from flask import Blueprint, current_app, request, session
+from flask import Blueprint, current_app, g, request, session
 
 import generator
 
@@ -20,6 +20,7 @@ BRANCH = os.getenv('VIBZEE_GITHUB_BRANCH') or 'main'
 REPOSITORY = 'lovejiya/vibzee'
 PREFIX = f'vibzee:feedback:{{{BRANCH}}}:'
 LIFETIME = 86400
+FEEDBACK_LIFETIME = 30 * 86400
 TEXT_LIMIT = 1000
 AUDIO_LIMIT = 2_000_000
 AUDIO_TYPES = {'audio/webm': 'webm', 'audio/mp4': 'm4a', 'audio/ogg': 'ogg'}
@@ -82,7 +83,10 @@ class FeedbackError(Exception):
 # FeedbackError -> Flask error handler -> JSON error, HTTP status and no-cache header
 @routes.errorhandler(FeedbackError)
 def feedback_error(error):
-    return {'error': str(error)}, error.status, {'Cache-Control': 'no-store'}
+    message = str(error)
+    if g.get('feedback_saved'):
+        message = f'Feedback saved. {message}'
+    return {'error': message}, error.status, {'Cache-Control': 'no-store'}
 
 
 # Service URL, token and payload -> authenticated POST and response checks -> JSON or feedback error
@@ -109,7 +113,7 @@ def redis(*command):
 # Feedback settings and optional logging flag -> environment checks -> readiness flag
 def configured(*, log_missing=False):
     missing = [key for key in (
-        'VIBZEE_SESSION_SECRET', 'UPSTASH_REDIS_REST_URL', 'UPSTASH_REDIS_REST_TOKEN', 'GROQ_API_KEY',
+        'VIBZEE_SESSION_SECRET', 'UPSTASH_REDIS_REST_URL', 'UPSTASH_REDIS_REST_TOKEN',
     ) if not os.getenv(key)]
     if missing and log_missing:
         current_app.logger.warning('Feedback settings missing: %s', ', '.join(missing))
@@ -118,8 +122,10 @@ def configured(*, log_missing=False):
 
 # Deployment, branch and GitHub token -> approval checks -> blocker message or empty string
 def publishing_blocker():
+    #vercel start#
     if BRANCH == 'main' and os.getenv('VERCEL') and os.getenv('VERCEL_ENV') != 'production':
         return 'Open the production site to approve prompt changes.'
+    #vercel end#
     if not os.getenv('VIBZEE_GITHUB_TOKEN'):
         return 'Approval is unavailable because the GitHub publishing token is missing.'
     return ''
@@ -365,7 +371,9 @@ def publish(key, original, run):
 def feedback_action(run_id, action):
     if not configured(log_missing=True):
         raise FeedbackError('Feedback is currently unavailable.')
+    #vercel start#
     scheme = 'https' if os.getenv('VERCEL') else request.scheme
+    #vercel end#
     if request.headers.get('Origin') != f'{scheme}://{request.host}':
         raise FeedbackError('Open feedback directly on Vibzee and try again.', 403)
     owner = session.get('feedback_owner')
@@ -380,7 +388,9 @@ def feedback_action(run_id, action):
     if action == 'status':
         return publication_status(run), 200, headers
 
+    #vercel start#
     ip = request.headers.get('X-Forwarded-For', '') if os.getenv('VERCEL') else request.remote_addr or ''
+    #vercel end#
     ip_key = sha256((current_app.secret_key + ip).encode()).hexdigest()
     if not redis('EVAL', RATE_LIMIT, 2, f'{PREFIX}{action}:session:{owner}', f'{PREFIX}{action}:ip:{ip_key}', 15, 60):
         raise FeedbackError('Too many feedback requests. Please try again later.', 429)
@@ -429,6 +439,13 @@ def feedback_action(run_id, action):
         )
     guidance, guardrails = draft
     if content_notes or guardrail_notes:
+        # Save the submitted notes before either model call so failures leave a record.
+        submission_key = f'{PREFIX}submission:{run_id.hex}:{uuid4().hex}'
+        submission = {'submitted_at': int(time()), 'revision': run['revision'], **fields}
+        if redis('SET', submission_key, json.dumps(submission, ensure_ascii=False), 'EX', FEEDBACK_LIFETIME) != 'OK':
+            raise FeedbackError('Feedback could not be saved. Please try again.')
+        g.feedback_saved = True
+
         # Keep the combined limit at five sentences and let the two independent requests run together.
         content_limit, guardrail_limit = (3, 2) if content_notes and guardrail_notes else (5, 5)
         with ThreadPoolExecutor(max_workers=2) as executor:

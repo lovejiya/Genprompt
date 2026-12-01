@@ -139,7 +139,7 @@
             </div>
           {% endfor %}
         </div>
-        <p class="muted">Vibzee keeps draft inputs and results for up to 24 hours. Groq transcribes recordings.</p>
+        <p class="muted">Vibzee keeps drafts for up to 24 hours and submitted feedback for 30 days. Groq transcribes recordings.</p>
         <div data-preview hidden>
           <div class="shortlist-grid">
             <div><h3>Original prompt</h3><pre>{{ results.final }}</pre></div>
@@ -371,7 +371,7 @@
           panel.querySelector('[data-preview]').hidden = false;
           panel.querySelector('[data-changes]').hidden = !result.diff;
           if (!regenerate) panel.reset();
-          message.textContent = 'Draft saved for this session.';
+          message.textContent = regenerate ? 'Draft saved for this session.' : 'Feedback saved. Revised prompt ready.';
         } catch (error) {
           message.textContent = error.message;
         } finally {
