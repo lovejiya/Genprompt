@@ -4,6 +4,7 @@ from pathlib import Path
 
 import requests
 
+from daily_god import WEEKDAYS
 from landmark import LOCATIONS
 
 
@@ -13,11 +14,17 @@ RITUAL_DATA = Path(__file__).resolve().parent / 'data' / 'varanasi_rituals.json'
 def get_matching_rituals(selected_date, selected_time, landmarks):
     landmark_ids = {landmark['id'] for landmark in landmarks}
     catalog = json.loads(RITUAL_DATA.read_text(encoding='utf-8'))
-    candidates = [entry for entry in catalog['rituals'] if entry['landmark_id'] in landmark_ids]
+    selected = datetime.fromisoformat(f'{selected_date}T{selected_time}')
+    weekday = WEEKDAYS[selected.weekday()]
+    candidates = [
+        entry for entry in catalog['rituals']
+        if entry['landmark_id'] in landmark_ids
+        and selected_date >= entry.get('valid_from', selected_date)
+        and weekday in entry.get('weekdays', WEEKDAYS)
+    ]
     if not candidates:
         return []
 
-    selected = datetime.fromisoformat(f'{selected_date}T{selected_time}')
     solar = {}
     if any('solar_event' in entry for entry in candidates):
         latitude, longitude = LOCATIONS['varanasi']['coordinates']

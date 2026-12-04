@@ -2,9 +2,9 @@
   "meta": {
     "version": "2.0",
     "city": "varanasi",
-    "total": 104,
+    "total": 172,
     "format": "goemotions_sparse",
-    "note": "Emotions use GoEmotions 27+neutral labels. Only non-zero scores listed. time_of_day scores 0.0-1.0 indicate suitability."
+    "note": "Emotions use GoEmotions 27+neutral labels. Only non-zero scores are listed. Time-of-day scores from 0 to 1 express editorial scene suitability. The catalog covers all 84 traditional riverfront register entries."
   },
   "landmarks": [
     {
@@ -1326,414 +1326,486 @@
       "id": "assi_ghat",
       "name": "Assi Ghat",
       "type": "ghat",
-      "location": "South end of the main west-bank ghat sequence",
-      "visual_description": "Broad steps and a forecourt meet the Ganga near Assi. Dawn brings music, worship and movement around the stage, while later activity extends into the inland tea streets.",
+      "location": "Assi, at the southern end of the traditional west-bank sequence",
+      "visual_description": "Broad stone steps open into a riverfront plaza with boat landings and a performance platform. The Subah-e-Banaras dawn programme brings conch, Vedic recitation, music and yoga to the river. Assi is one of the five principal river pilgrimage stops.",
       "time_of_day": {
-        "morning": 0.95,
-        "afternoon": 0.48,
+        "morning": 0.99,
+        "afternoon": 0.53,
         "evening": 0.86,
-        "night": 0.3
+        "night": 0.34
       },
       "emotions": {
+        "gratitude": 0.91,
         "joy": 0.88,
-        "relief": 0.89,
-        "admiration": 0.86
+        "relief": 0.85,
+        "admiration": 0.84
       },
       "keywords": [
         "assi_ghat",
+        "assi",
         "subah_e_banaras",
-        "dawn_music",
-        "ghat_steps",
-        "open_forecourt",
-        "yoga_by_the_river",
-        "boat_landing"
+        "dawn_aarti",
+        "yoga",
+        "vedic_chants",
+        "boat_landing",
+        "panchatirthi",
+        "riverfront_plaza"
       ]
     },
     {
       "id": "dashashwamedh_ghat",
       "name": "Dashashwamedh Ghat",
       "type": "ghat",
-      "location": "River end of Dashashwamedh Road, below Godowlia",
-      "visual_description": "Wide stone stairs focus movement from the old city onto the water. Evening lamp platforms and the boats offshore create several vantage points for the daily aarti.",
+      "location": "River end of Dashashwamedh Road below Godowlia",
+      "visual_description": "The central landing opens wide to the Ganga. At sunrise the organizer conducts a Vedic yajna, and after sunset the evening Ganga Aarti brings tiered brass lamps and reflected firelight to the platforms. It is one of the five principal river pilgrimage stops.",
       "time_of_day": {
-        "morning": 0.4,
-        "afternoon": 0.33,
+        "morning": 0.93,
+        "afternoon": 0.56,
         "evening": 0.99,
-        "night": 0.68
+        "night": 0.71
       },
       "emotions": {
-        "admiration": 0.95,
-        "gratitude": 0.88,
-        "excitement": 0.88
+        "admiration": 0.96,
+        "gratitude": 0.92,
+        "excitement": 0.92,
+        "joy": 0.78
       },
       "keywords": [
         "dashashwamedh_ghat",
-        "ganga_aarti",
-        "ritual_platforms",
-        "brass_lamps",
-        "boat_audience",
+        "dashashwamedh",
         "godowlia",
-        "ghat_steps"
+        "ganga_aarti",
+        "vedic_yajna",
+        "brass_lamps",
+        "sunset",
+        "conch",
+        "panchatirthi",
+        "ceremonial_platforms",
+        "dashashvamedha_ghat"
       ]
     },
     {
       "id": "rajendra_prasad_ghat",
       "name": "Rajendra Prasad Ghat",
       "type": "ghat",
-      "location": "Immediately north of Dashashwamedh Ghat",
-      "visual_description": "The landing adjoins the main aarti precinct and is used as a meeting point for river and city outings. Open steps give clear views across the channel.",
+      "location": "North of Dashashwamedh, on the Godowlia river approach",
+      "visual_description": "The broad landing was formerly Ghoda Ghat, associated with horses and river transport. A later stage and the approach from Godowlia define the foreground. The steps offer a view toward the central ceremony; the neighboring organizer location at Dashashwamedh remains a separate landmark.",
       "time_of_day": {
-        "morning": 0.4,
-        "afternoon": 0.33,
-        "evening": 0.99,
-        "night": 0.68
+        "morning": 0.83,
+        "afternoon": 0.65,
+        "evening": 0.92,
+        "night": 0.51
       },
       "emotions": {
-        "curiosity": 0.85,
-        "admiration": 0.85,
-        "excitement": 0.75
+        "curiosity": 0.87,
+        "admiration": 0.87,
+        "excitement": 0.85,
+        "pride": 0.75
       },
       "keywords": [
         "rajendra_prasad_ghat",
-        "ganga_aarti",
-        "boat_pickup",
-        "waterfront_meeting_point",
-        "ghat_steps"
+        "rajendra_prasad",
+        "ghoda_ghat",
+        "horse_trade",
+        "river_transport",
+        "godowlia",
+        "performance_stage",
+        "ceremony_viewpoint"
       ]
     },
     {
       "id": "tulsi_ghat",
       "name": "Tulsi Ghat",
       "type": "ghat",
-      "location": "North of Assi Ghat, near Bhadaini",
-      "visual_description": "Steps and terraces rise through a quieter stretch of the riverfront associated with Tulsidas. The upper edge connects to the local akhara and neighbourhood lanes.",
+      "location": "Tulsi–Bhadaini waterfront, between Rivan and Bhadaini",
+      "visual_description": "Stone steps lead up to the Tulsidas memorial and the adjoining akhara. Local tradition connects Tulsidas and a small Hanuman shrine to this stretch. The annual Nag Nathaiya performance uses the river for the Krishna and Kaliya episode during Kartik.",
       "time_of_day": {
-        "morning": 0.95,
-        "afternoon": 0.48,
-        "evening": 0.86,
-        "night": 0.3
+        "morning": 0.92,
+        "afternoon": 0.65,
+        "evening": 0.82,
+        "night": 0.29
       },
       "emotions": {
-        "admiration": 0.9,
-        "curiosity": 0.88,
-        "gratitude": 0.76
+        "admiration": 0.87,
+        "curiosity": 0.93,
+        "gratitude": 0.83,
+        "excitement": 0.74
       },
       "keywords": [
         "tulsi_ghat",
+        "tulsi",
         "tulsidas",
-        "bhadaini",
+        "ramcharitmanas",
         "akhara",
-        "ghat_steps",
-        "neighbourhood_riverfront"
+        "hanuman_shrine",
+        "nag_nathaiya",
+        "kaliya",
+        "krishna_lila",
+        "kadamba"
       ]
     },
     {
       "id": "bhadaini_ghat",
       "name": "Bhadaini Ghat",
       "type": "ghat",
-      "location": "Bhadaini stretch near the southern ghats",
-      "visual_description": "Stone steps and retaining walls meet the river below the neighbourhood. The terrace and water infrastructure help distinguish this stretch of the waterfront.",
+      "location": "Bhadaini waterfront, between Tulsi and Janaki",
+      "visual_description": "The historic Jalakal waterworks dominates this stretch, with pumping infrastructure and a brick river-facing incline above the steps. Its older sacred geography connects it to the Lolark area, while Lolark Kund sits uphill as a separate landmark.",
       "time_of_day": {
-        "morning": 0.98,
-        "afternoon": 0.33,
-        "evening": 0.55,
+        "morning": 0.9,
+        "afternoon": 0.64,
+        "evening": 0.63,
         "night": 0.14
       },
       "emotions": {
-        "curiosity": 0.83,
-        "admiration": 0.76,
-        "relief": 0.72
+        "curiosity": 0.91,
+        "admiration": 0.74,
+        "relief": 0.67
       },
       "keywords": [
+        "bhadaini_ghat",
         "bhadaini",
-        "river_infrastructure",
-        "stone_retaining_wall",
-        "southern_ghats",
-        "ghat_steps"
+        "jalakal",
+        "waterworks",
+        "pumping_station",
+        "brick_incline",
+        "municipal_heritage",
+        "lolark_vicinity"
       ]
     },
     {
       "id": "shivala_ghat",
       "name": "Shivala Ghat",
       "type": "ghat",
-      "location": "Below the Shivala neighbourhood",
-      "visual_description": "Large retaining walls and tall river-facing buildings frame the steps. The approach rises quickly into the residential fabric above the bank.",
+      "location": "Below Shivala, between Mahanirvani and Gularia",
+      "visual_description": "The steps sit beneath a former royal riverfront that once covered several of today’s named ghats. The nearby palace and Shiva-temple association of the Nepalese ruler Sanjay Vikram Shah and the Brahmendra Math reflect the quarter’s different strands of patronage.",
       "time_of_day": {
-        "morning": 0.95,
-        "afternoon": 0.48,
-        "evening": 0.86,
-        "night": 0.3
+        "morning": 0.89,
+        "afternoon": 0.75,
+        "evening": 0.76,
+        "night": 0.21
       },
       "emotions": {
-        "admiration": 0.87,
-        "curiosity": 0.85,
-        "relief": 0.67
+        "admiration": 0.9,
+        "curiosity": 0.89,
+        "pride": 0.74,
+        "relief": 0.72
       },
       "keywords": [
         "shivala_ghat",
-        "riverfront_masonry",
-        "tall_facades",
-        "terraced_steps",
-        "residential_waterfront"
+        "shivala",
+        "sanjay_vikram_shah",
+        "nepalese_palace",
+        "brahmendra_math",
+        "shiva_temple",
+        "royal_waterfront",
+        "riverfront_steps"
       ]
     },
     {
       "id": "chet_singh_ghat_fort",
       "name": "Chet Singh Ghat and Fort Frontage",
       "type": "ghat_precinct",
-      "location": "Shivala waterfront, south of the central ghats",
-      "visual_description": "The riverside fort presents a strong wall and projecting balconies above the landing. Its fortified look stands out against the neighbouring steps.",
+      "location": "Shivala waterfront, between Panchkota and Niranjani",
+      "visual_description": "Fortified terraces, a monumental stair gateway and octagonal domed pavilions rise out of the river steps. The palace-fort is associated with the 1781 conflict between Chet Singh and the forces of Warren Hastings. Its fortification is legible in a wide view from the bank or river.",
       "time_of_day": {
-        "morning": 0.87,
-        "afternoon": 0.9,
-        "evening": 0.64,
-        "night": 0.19
+        "morning": 0.9,
+        "afternoon": 0.86,
+        "evening": 0.72,
+        "night": 0.22
       },
       "emotions": {
-        "admiration": 0.91,
-        "curiosity": 0.9,
-        "pride": 0.72
+        "admiration": 0.94,
+        "curiosity": 0.91,
+        "pride": 0.77,
+        "surprise": 0.73
       },
       "keywords": [
+        "chet_singh_ghat_and_fort_frontage",
         "chet_singh",
+        "cheta_singh",
+        "1781_uprising",
+        "warren_hastings",
+        "fortress",
+        "fort_gateway",
+        "octagonal_pavilion",
+        "domed_terrace",
         "shivala",
-        "fort_frontage",
-        "river_palace",
-        "projecting_balconies",
-        "stone_bastion"
+        "chet_singh_ghat"
       ]
     },
     {
       "id": "harishchandra_ghat",
       "name": "Harishchandra Ghat",
       "type": "ghat",
-      "location": "Between Kedar and Shivala on the west bank",
-      "visual_description": "A working cremation and remembrance space faces the river. The built steps and neighbouring streets connect everyday movement to a place of private grief.",
+      "location": "Between Karnataka and Lali, southern-central riverfront",
+      "visual_description": "A working cremation ground serves families attending last rites, with river-facing steps beside wood and electric cremation facilities. It is also called Adi Manikarnika in local religious tradition. A respectful scene can use the embankment and the river without depicting mourners or remains.",
       "time_of_day": {
-        "morning": 0.76,
-        "afternoon": 0.68,
-        "evening": 0.79,
-        "night": 0.32
+        "morning": 0.83,
+        "afternoon": 0.69,
+        "evening": 0.76,
+        "night": 0.37
       },
       "emotions": {
+        "grief": 0.96,
         "sadness": 0.9,
-        "caring": 0.85,
-        "grief": 0.77
+        "caring": 0.88,
+        "gratitude": 0.63
       },
       "keywords": [
         "harishchandra_ghat",
-        "cremation_ground",
-        "remembrance",
-        "funerary_work",
-        "riverfront_ritual",
-        "privacy"
+        "harishchandra",
+        "cremation",
+        "last_rites",
+        "adi_manikarnika",
+        "electric_crematorium",
+        "funerary_heritage",
+        "quiet_river_view",
+        "harish_chandra_ghat"
       ]
     },
     {
       "id": "kedar_ghat",
       "name": "Kedar Ghat and Temple Approach",
       "type": "ghat",
-      "location": "Bengali Tola–Kedar waterfront",
-      "visual_description": "Striped temple colours and steep stairs distinguish a compact riverfront stretch. The approach connects river bathing and the upper neighbourhood lanes.",
+      "location": "Kedar and the Bengali Tola side of the riverfront",
+      "visual_description": "A long flight of stone steps rises past Gauri Kund toward the Kedareshwar temple. The stepped route connects bathing at the Ganga with carrying water uphill for worship. The red-and-white temple frontage makes a distinct skyline above the water.",
       "time_of_day": {
-        "morning": 0.98,
-        "afternoon": 0.33,
-        "evening": 0.55,
-        "night": 0.14
+        "morning": 0.96,
+        "afternoon": 0.7,
+        "evening": 0.76,
+        "night": 0.23
       },
       "emotions": {
+        "gratitude": 0.92,
         "admiration": 0.91,
-        "gratitude": 0.85,
-        "curiosity": 0.8
+        "curiosity": 0.83,
+        "relief": 0.78
       },
       "keywords": [
-        "kedar_ghat",
+        "kedar_ghat_and_temple_approach",
+        "kedar",
         "kedareshwar",
-        "striped_temple",
+        "gauri_kund",
+        "brass_water_pot",
+        "shiva_pilgrimage",
+        "temple_stripes",
         "steep_steps",
-        "pilgrimage_bathing",
-        "bengali_tola"
+        "bengali_tola",
+        "kedar_ghat"
       ]
     },
     {
       "id": "darbhanga_ghat",
       "name": "Darbhanga Ghat",
       "type": "ghat",
-      "location": "Adjacent to Munshi Ghat, central Varanasi riverfront",
-      "visual_description": "A tall palace frontage rises above steps at the waterline. Balconies and projections read as a continuous façade when viewed from the river.",
+      "location": "Between Rana Mahal and Munshi",
+      "visual_description": "The Chunar sandstone frontage and deep porches of the former Darbhanga estate rise well above the Ganga. BrajRama Palace occupies the developed building today. The ghat’s vertical facade and river steps are the scene anchor, while Munshi is a neighboring stretch with a shared estate history.",
       "time_of_day": {
-        "morning": 0.87,
-        "afternoon": 0.9,
-        "evening": 0.64,
-        "night": 0.19
+        "morning": 0.92,
+        "afternoon": 0.87,
+        "evening": 0.78,
+        "night": 0.27
       },
       "emotions": {
-        "admiration": 0.94,
+        "admiration": 0.96,
         "curiosity": 0.86,
-        "surprise": 0.74
+        "surprise": 0.78,
+        "pride": 0.75
       },
       "keywords": [
         "darbhanga_ghat",
-        "river_palace",
-        "stone_facade",
-        "balconies",
-        "central_ghats",
-        "waterfront_architecture"
+        "darbhanga",
+        "brajrama_palace",
+        "chunar_sandstone",
+        "deep_porches",
+        "palace_columns",
+        "river_facade",
+        "estate_heritage"
       ]
     },
     {
       "id": "man_mandir_ghat",
       "name": "Man Mandir Ghat",
       "type": "ghat",
-      "location": "Immediately north of the Dashashwamedh precinct",
-      "visual_description": "The steps sit below the palace that carries the roof observatory. River-level views bring together carved frontage, stairs and passing boats.",
+      "location": "Between Rajendra Prasad and Tripura Bhairavi",
+      "visual_description": "The palace of Man Singh rises above the steps with carved windows and projecting stone balconies. Jai Singh’s large masonry astronomical instruments are on the roof, giving this stretch a clear astronomy and architecture association. A low river view keeps the ghat foreground distinctive.",
       "time_of_day": {
-        "morning": 0.87,
-        "afternoon": 0.9,
-        "evening": 0.64,
+        "morning": 0.92,
+        "afternoon": 0.88,
+        "evening": 0.72,
         "night": 0.19
       },
       "emotions": {
-        "admiration": 0.91,
-        "curiosity": 0.86
+        "admiration": 0.95,
+        "curiosity": 0.96,
+        "surprise": 0.77,
+        "pride": 0.77
       },
       "keywords": [
         "man_mandir_ghat",
-        "man_mahal",
-        "river_palace",
-        "carved_facade",
-        "boat_view",
-        "stone_steps"
+        "man_mandir",
+        "mana_mandir",
+        "man_singh",
+        "jai_singh",
+        "observatory",
+        "stone_astronomy",
+        "carved_windows",
+        "rajput_palace",
+        "river_balcony"
       ]
     },
     {
       "id": "lalita_ghat",
       "name": "Lalita Ghat",
       "type": "ghat",
-      "location": "Below Nepali Temple and near the Kashi Vishwanath river approach",
-      "visual_description": "The stepped landing sits beneath heritage buildings and the Nepali temple approach. Pilgrimage movement has a different scale near the broader Ganga Dwar entrance.",
+      "location": "Between Nepali and Bauli, below the Vishwanath river approach",
+      "visual_description": "Shrine niches and a staircase rise below the Nepali Mandir and the Lalita Gauri area. A small Ganga-on-makara image is documented in the embankment. The river approach also helps orient the site relative to the redeveloped Vishwanath precinct.",
       "time_of_day": {
-        "morning": 0.88,
-        "afternoon": 0.65,
-        "evening": 0.85,
-        "night": 0.35
+        "morning": 0.9,
+        "afternoon": 0.77,
+        "evening": 0.79,
+        "night": 0.27
       },
       "emotions": {
-        "curiosity": 0.89,
-        "admiration": 0.88,
-        "gratitude": 0.78
+        "curiosity": 0.93,
+        "admiration": 0.91,
+        "gratitude": 0.87,
+        "relief": 0.73
       },
       "keywords": [
         "lalita_ghat",
+        "lalita",
+        "lalita_gauri",
+        "ganga_makara",
+        "embankment_niche",
         "nepali_temple",
-        "ganga_dwar",
-        "boat_landing",
-        "temple_approach",
-        "old_city_transitions"
+        "river_approach",
+        "vishwanath_dham",
+        "stone_stairs"
       ]
     },
     {
       "id": "manikarnika_ghat",
       "name": "Manikarnika Ghat",
       "type": "ghat",
-      "location": "Old-city waterfront, north of Lalita Ghat",
-      "visual_description": "The long-used cremation precinct sits against a steep built riverfront. Timber, steps and processions are part of everyday funerary work and mourning.",
+      "location": "Old-city riverfront south of Bajirao and Scindia",
+      "visual_description": "The river steps adjoin a working cremation ground, Manikarnika Kund and the Vishnu footprints. The site is one of the traditional five river pilgrimage stops and is central to Kashi’s beliefs about liberation. A respectful view can frame the kund, masonry and river; 2026 reporting documents work affecting parts of the site.",
       "time_of_day": {
-        "morning": 0.76,
-        "afternoon": 0.68,
-        "evening": 0.79,
-        "night": 0.32
+        "morning": 0.83,
+        "afternoon": 0.71,
+        "evening": 0.77,
+        "night": 0.39
       },
       "emotions": {
-        "grief": 0.95,
-        "sadness": 0.92,
-        "caring": 0.85
+        "grief": 0.97,
+        "sadness": 0.93,
+        "caring": 0.88,
+        "gratitude": 0.73,
+        "curiosity": 0.78
       },
       "keywords": [
         "manikarnika_ghat",
-        "funerary_work",
-        "cremation_ground",
-        "remembrance",
-        "ritual_privacy",
-        "working_riverfront"
+        "manikarnika",
+        "cremation",
+        "moksha",
+        "last_rites",
+        "manikarnika_kund",
+        "chakrapushkarini",
+        "vishnu_footprints",
+        "tarakeshwar",
+        "panchatirthi"
       ]
     },
     {
       "id": "scindia_ghat",
       "name": "Scindia Ghat",
       "type": "ghat",
-      "location": "Immediately north of Manikarnika",
-      "visual_description": "A partially submerged shrine is visible when river conditions allow. Steps and tall stone walls make the relationship between masonry and changing water level clear.",
+      "location": "Between Bajirao and Sankatha, beside the Manikarnika reach",
+      "visual_description": "High steps and upper shrines rise above a river bend with the leaning Ratneshwar Mahadev temple at the water’s edge. The temple can be partly submerged when the Ganga is high. Upper-lane shrine traditions include Atmavireshwar, while the steps themselves offer a distinct water-level view.",
       "time_of_day": {
-        "morning": 0.76,
-        "afternoon": 0.68,
-        "evening": 0.79,
-        "night": 0.32
+        "morning": 0.94,
+        "afternoon": 0.78,
+        "evening": 0.77,
+        "night": 0.21
       },
       "emotions": {
-        "curiosity": 0.93,
-        "admiration": 0.86,
-        "surprise": 0.78
+        "curiosity": 0.96,
+        "surprise": 0.9,
+        "admiration": 0.9,
+        "gratitude": 0.72
       },
       "keywords": [
         "scindia_ghat",
-        "submerged_shrine",
-        "waterline",
-        "river_level",
-        "stone_steps",
-        "monsoon_variation"
+        "scindia",
+        "scindhia",
+        "sindhia",
+        "ratneshwar_mahadev",
+        "leaning_temple",
+        "submerged_temple",
+        "atmavireshwar",
+        "baijabai",
+        "stone_steps"
       ]
     },
     {
       "id": "panchganga_ghat",
       "name": "Panchganga Ghat",
       "type": "ghat",
-      "location": "Below Alamgir Mosque, northern ghats",
-      "visual_description": "Broad flights of old stone steps rise to one of the most distinctive skylines on the northern riverfront. The mosque above and small riverside shrines give the view layers.",
+      "location": "Northern old-city frontage below the Alamgir Mosque and Bindu Madhav area",
+      "visual_description": "Broad stone stairs and small river-facing shrine chambers rise below the skyline of the Alamgir Mosque. The name invokes a traditional five-river meeting, with the Ganga visible. The site is one of the five principal river pilgrimage stops and has longstanding bhakti associations.",
       "time_of_day": {
         "morning": 0.95,
-        "afternoon": 0.48,
-        "evening": 0.86,
-        "night": 0.3
+        "afternoon": 0.75,
+        "evening": 0.82,
+        "night": 0.27
       },
       "emotions": {
-        "admiration": 0.92,
-        "curiosity": 0.89,
-        "gratitude": 0.75
+        "gratitude": 0.94,
+        "admiration": 0.93,
+        "curiosity": 0.92,
+        "relief": 0.76
       },
       "keywords": [
         "panchganga_ghat",
+        "panchganga",
         "alamgir_mosque",
-        "northern_ghats",
-        "stone_stairs",
-        "pilgrimage_riverfront",
-        "terraced_architecture"
+        "bindu_madhav",
+        "panchatirthi",
+        "five_rivers",
+        "ramananda",
+        "stone_turrets",
+        "river_shrine_chambers"
       ]
     },
     {
       "id": "rajghat",
       "name": "Rajghat Riverfront",
       "type": "ghat",
-      "location": "Northern Varanasi near Malviya Bridge",
-      "visual_description": "The riverfront opens near the road–rail crossing and the northern edge of the old city. Bridge spans, water and a less enclosed skyline change the character of the bank.",
+      "location": "Northern riverfront by Malviya Bridge, between Prahlad and Adi Keshav",
+      "visual_description": "An old ferry and settlement site now reads against the road-and-rail spans of Malviya Bridge, formerly the Dufferin Bridge. Excavations in the wider Rajghat area illuminate early Banaras. The bridge, steps and higher ground distinguish this ghat from Raja Ghat in the central stretch.",
       "time_of_day": {
-        "morning": 0.95,
-        "afternoon": 0.48,
-        "evening": 0.86,
-        "night": 0.3
+        "morning": 0.92,
+        "afternoon": 0.78,
+        "evening": 0.83,
+        "night": 0.29
       },
       "emotions": {
-        "curiosity": 0.91,
-        "admiration": 0.85,
-        "relief": 0.72
+        "curiosity": 0.94,
+        "admiration": 0.88,
+        "pride": 0.79,
+        "relief": 0.73
       },
       "keywords": [
+        "rajghat_riverfront",
         "rajghat",
         "malviya_bridge",
-        "north_waterfront",
-        "river_crossing",
-        "open_horizon",
-        "birdwatching"
+        "dufferin_bridge",
+        "old_ferry",
+        "early_settlement",
+        "archaeology",
+        "rail_bridge",
+        "river_trade",
+        "raj_ghat"
       ]
     },
     {
@@ -2711,6 +2783,1997 @@
         "vishnu_temple",
         "northern_pilgrimage",
         "river_junction"
+      ]
+    },
+    {
+      "id": "ganga_mahal_assi_ghat",
+      "name": "Ganga Mahal Ghat I (Assi)",
+      "type": "ghat",
+      "location": "South riverfront, between Assi and Rivan",
+      "visual_description": "A palace frontage marks the first Ganga Mahal north of Assi. Stone steps separate it from the Assi plaza, and Rajput and local design details read clearly from the river. Its palace scale contrasts with the open steps just to the south.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.79,
+        "evening": 0.69,
+        "night": 0.18
+      },
+      "emotions": {
+        "admiration": 0.89,
+        "curiosity": 0.85,
+        "pride": 0.66
+      },
+      "keywords": [
+        "ganga_mahal_ghat_i",
+        "ganga_mahal_assi",
+        "assi_palace",
+        "rajput_facade",
+        "palace_frontage",
+        "stone_stairway",
+        "architecture",
+        "river_view",
+        "ganga_mahal_ghat",
+        "ganga_mahal"
+      ]
+    },
+    {
+      "id": "rivan_ghat",
+      "name": "Rivan (Rewa) Ghat",
+      "type": "ghat",
+      "location": "South riverfront, between Ganga Mahal I and Tulsi",
+      "visual_description": "A royal insignia identifies the Rewa palace gate above the steps. Pillared porches and a separate auxiliary building distinguish the frontage. The later use of the property as student accommodation links the old estate to Banaras’s music and performing-arts education.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.8,
+        "evening": 0.68,
+        "night": 0.17
+      },
+      "emotions": {
+        "admiration": 0.86,
+        "curiosity": 0.89,
+        "pride": 0.65
+      },
+      "keywords": [
+        "rivan",
+        "rewa",
+        "royal_insignia",
+        "rewa_palace",
+        "pillared_porch",
+        "performing_arts",
+        "stone_gate",
+        "banaras_hindu_university",
+        "rewa_ghat"
+      ]
+    },
+    {
+      "id": "janaki_ghat",
+      "name": "Janaki (Janki) Ghat",
+      "type": "ghat",
+      "location": "Southern waterfront, between Bhadaini and Mata Anandamayi",
+      "visual_description": "A quieter stone landing leads toward the shrine commemorating Janaki, another name for Sita. The ghat reflects the patronage of the Maharani of Sursand, who rebuilt this stretch in the nineteenth century. The small-scale frontage suits a devotional scene with the river still visible.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.66,
+        "evening": 0.68,
+        "night": 0.15
+      },
+      "emotions": {
+        "gratitude": 0.84,
+        "relief": 0.78,
+        "curiosity": 0.78,
+        "admiration": 0.75
+      },
+      "keywords": [
+        "janaki",
+        "janki",
+        "sita",
+        "sursand",
+        "maharani_kunwar",
+        "small_shrine",
+        "quiet_steps",
+        "nagamber_ghat"
+      ]
+    },
+    {
+      "id": "mata_anandamayi_ghat",
+      "name": "Mata Anandamayi Ghat",
+      "type": "ghat",
+      "location": "Southern riverfront, between Janaki and Vaccharaja",
+      "visual_description": "The Anandamayi ashram and the Kanyapith above the steps give this frontage its identity. The ashram complex includes devotional spaces associated with Annapurna and Shiva and a hall for yajna. Seen from below, the institutions make a layered backdrop to the river landing.",
+      "time_of_day": {
+        "morning": 0.86,
+        "afternoon": 0.69,
+        "evening": 0.67,
+        "night": 0.16
+      },
+      "emotions": {
+        "gratitude": 0.85,
+        "relief": 0.81,
+        "admiration": 0.79,
+        "curiosity": 0.77
+      },
+      "keywords": [
+        "mata_anandamayi_ghat",
+        "anandamayi",
+        "ashram",
+        "kanyapith",
+        "akrur",
+        "annapurna",
+        "yajna_hall",
+        "residential_school",
+        "anandamayi_ghat"
+      ]
+    },
+    {
+      "id": "vaccharaja_ghat",
+      "name": "Vaccharaja (Bachraj) Ghat",
+      "type": "ghat",
+      "location": "Southern riverfront, between Mata Anandamayi and Jain Ghat",
+      "visual_description": "Between the tall buildings and the river, the steps widen into platforms with small Shiva and Ganesha shrines. A local Ganga shrine represents the river goddess on a crocodile-like makara. The platforms offer a way to distinguish this ghat from the adjoining Jain landing.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.68,
+        "evening": 0.67,
+        "night": 0.17
+      },
+      "emotions": {
+        "curiosity": 0.87,
+        "gratitude": 0.82,
+        "admiration": 0.81
+      },
+      "keywords": [
+        "vaccharaja",
+        "bachraj",
+        "makara",
+        "ganga_shrine",
+        "ganesha",
+        "shiva",
+        "shrine_platforms",
+        "akrureshvara"
+      ]
+    },
+    {
+      "id": "jain_ghat",
+      "name": "Jain Ghat",
+      "type": "ghat",
+      "location": "Southern riverfront, between Vaccharaja and Nishadraj",
+      "visual_description": "The nineteenth-century Svetambara shrine above the landing honors Suparshvanatha, the seventh Jain Tirthankara. The steps were historically part of Vaccharaja and later acquired a separate name. The Jain temple association gives the river frontage a distinct religious and architectural context.",
+      "time_of_day": {
+        "morning": 0.9,
+        "afternoon": 0.71,
+        "evening": 0.62,
+        "night": 0.14
+      },
+      "emotions": {
+        "gratitude": 0.88,
+        "curiosity": 0.87,
+        "admiration": 0.84,
+        "relief": 0.75
+      },
+      "keywords": [
+        "jain_ghat",
+        "jain",
+        "suparshvanatha",
+        "tirthankara",
+        "svetambara",
+        "jain_pilgrimage",
+        "stone_landing",
+        "temple_approach",
+        "jaina_ghat"
+      ]
+    },
+    {
+      "id": "nishadraj_ghat",
+      "name": "Nishadraj Ghat",
+      "type": "ghat",
+      "location": "Southern boatmen’s stretch, after Jain Ghat near Prabhu",
+      "visual_description": "Stone steps meet a working stretch of the river associated with the Nishad boatmen community. The local shrine commemorates Nishadraj, the boatman king who helps Rama cross in Ramayana tradition. Boats and their gear give a second visual anchor beyond the story.",
+      "time_of_day": {
+        "morning": 0.94,
+        "afternoon": 0.64,
+        "evening": 0.77,
+        "night": 0.22
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "admiration": 0.84,
+        "pride": 0.8,
+        "relief": 0.71
+      },
+      "keywords": [
+        "nishadraj_ghat",
+        "nishadraj",
+        "nishad",
+        "guha",
+        "boatmen",
+        "rowing",
+        "oars",
+        "ramayana_crossing",
+        "moored_boats"
+      ]
+    },
+    {
+      "id": "prabhu_ghat",
+      "name": "Prabhu Ghat",
+      "type": "ghat",
+      "location": "Southern Shivala-area riverfront, close to Nishadraj and Panchkota",
+      "visual_description": "A modest stone landing joins the larger historic waterfront estates. Singh records an early-nineteenth-century association with the merchant Nirmal Kumar. Low platforms and mooring activity give the stretch a domestic scale beneath the larger riverfront buildings.",
+      "time_of_day": {
+        "morning": 0.83,
+        "afternoon": 0.63,
+        "evening": 0.71,
+        "night": 0.15
+      },
+      "emotions": {
+        "curiosity": 0.77,
+        "relief": 0.75,
+        "admiration": 0.72
+      },
+      "keywords": [
+        "prabhu_ghat",
+        "prabhu",
+        "nirmal_kumar",
+        "merchant_patronage",
+        "working_landing",
+        "mooring_ropes",
+        "stone_steps",
+        "shivala_waterfront"
+      ]
+    },
+    {
+      "id": "panchkota_ghat",
+      "name": "Panchkota Ghat",
+      "type": "ghat",
+      "location": "Southern Shivala-area riverfront, near Prabhu and Chet Singh",
+      "visual_description": "A walled palace and garden compound sits above the stone approach. The Panchkota estate of Bengal gave the ghat its name, and the compound has associations with Shiva and Kali shrines. The retaining wall and palace silhouette are the useful river-view features.",
+      "time_of_day": {
+        "morning": 0.84,
+        "afternoon": 0.81,
+        "evening": 0.67,
+        "night": 0.16
+      },
+      "emotions": {
+        "admiration": 0.88,
+        "curiosity": 0.87,
+        "pride": 0.72
+      },
+      "keywords": [
+        "panchkota_ghat",
+        "panchkota",
+        "panchakot",
+        "bengal_estate",
+        "palace_wall",
+        "garden_compound",
+        "shiva_shrine",
+        "kali_shrine",
+        "stone_stairs"
+      ]
+    },
+    {
+      "id": "niranjani_ghat",
+      "name": "Niranjani Ghat",
+      "type": "ghat",
+      "location": "Shivala estate stretch, between Chet Singh and Mahanirvani",
+      "visual_description": "Above the landing is the Niranjani Akhara, a Dashanami ascetic institution established on part of the old Chet Singh estate. Its compound includes a Karttikeya shrine and memorial footprints. The low steps below the monastery favor a restrained scene with the river and built frontage both visible.",
+      "time_of_day": {
+        "morning": 0.86,
+        "afternoon": 0.69,
+        "evening": 0.65,
+        "night": 0.15
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "admiration": 0.84,
+        "gratitude": 0.78,
+        "relief": 0.7
+      },
+      "keywords": [
+        "niranjani_ghat",
+        "niranjani",
+        "akhara",
+        "dashanami",
+        "karttikeya",
+        "skanda",
+        "ascetic_monastery",
+        "guru_footprints",
+        "chet_singh_estate"
+      ]
+    },
+    {
+      "id": "mahanirvani_ghat",
+      "name": "Mahanirvani Ghat",
+      "type": "ghat",
+      "location": "Shivala estate stretch, between Niranjani and Shivala",
+      "visual_description": "This riverfront belongs to the Mahanirvani akhara context on a former section of the Chet Singh estate. Singh records four small shrines within the monastic compound associated with Nepalese royal patronage. The framing is monastic stonework and a quieter reach beneath the estate frontage.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.65,
+        "evening": 0.66,
+        "night": 0.15
+      },
+      "emotions": {
+        "curiosity": 0.87,
+        "admiration": 0.84,
+        "relief": 0.78,
+        "gratitude": 0.74
+      },
+      "keywords": [
+        "mahanirvani_ghat",
+        "mahanirvani",
+        "mahanirvani_akhara",
+        "dashanami",
+        "naga_ascetics",
+        "nepalese_patronage",
+        "monastic_steps",
+        "shivala_estate"
+      ]
+    },
+    {
+      "id": "gularia_ghat",
+      "name": "Gularia Ghat",
+      "type": "ghat",
+      "location": "Southern riverfront between Shivala and Dandi",
+      "visual_description": "The name honors a large gular, or cluster fig, recorded above the steps. The small frontage was once part of the Dandi stretch and has a traditional wrestling-ground association. Tree canopy, subdued masonry and the short landing are the distinguishing scene cues.",
+      "time_of_day": {
+        "morning": 0.86,
+        "afternoon": 0.65,
+        "evening": 0.73,
+        "night": 0.15
+      },
+      "emotions": {
+        "relief": 0.85,
+        "curiosity": 0.81,
+        "admiration": 0.74
+      },
+      "keywords": [
+        "gularia_ghat",
+        "gularia",
+        "gular",
+        "cluster_fig",
+        "fig_canopy",
+        "wrestling_akhara",
+        "quiet_landing",
+        "merchant_patronage"
+      ]
+    },
+    {
+      "id": "dandi_ghat",
+      "name": "Dandi Ghat",
+      "type": "ghat",
+      "location": "Southern riverfront, between Gularia and Hanuman",
+      "visual_description": "Stone steps sit beneath a monastery associated with the Dandi order of staff-bearing ascetics. Its lineage connects with Dwarka’s Sharada Pitha. The river-facing masonry and the monastic approach give the ghat its individual character.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.66,
+        "evening": 0.68,
+        "night": 0.16
+      },
+      "emotions": {
+        "curiosity": 0.86,
+        "gratitude": 0.81,
+        "relief": 0.78,
+        "admiration": 0.74
+      },
+      "keywords": [
+        "dandi_ghat",
+        "dandi",
+        "dandi_ascetics",
+        "monastic_staff",
+        "sharada_pitha",
+        "dwarka",
+        "monastery_approach",
+        "ochre_heritage"
+      ]
+    },
+    {
+      "id": "hanuman_ghat",
+      "name": "Hanuman Ghat",
+      "type": "ghat",
+      "location": "Southern riverfront, between Dandi and Prachin Hanuman",
+      "visual_description": "The upper lanes link a Hanuman shrine, the Juna Akhara vicinity and the historic Rameshvara name. The river steps lead into a quarter with a strong South Indian pilgrim presence. Temple thresholds and a stepped stone approach distinguish the frontage from the open ghat plazas.",
+      "time_of_day": {
+        "morning": 0.92,
+        "afternoon": 0.71,
+        "evening": 0.74,
+        "night": 0.18
+      },
+      "emotions": {
+        "gratitude": 0.9,
+        "admiration": 0.85,
+        "curiosity": 0.87,
+        "relief": 0.72
+      },
+      "keywords": [
+        "hanuman_ghat",
+        "hanuman",
+        "juna_akhara",
+        "rameshvara",
+        "navagraha",
+        "south_indian_pilgrims",
+        "temple_threshold",
+        "stone_stairs"
+      ]
+    },
+    {
+      "id": "prachin_hanuman_ghat",
+      "name": "Prachin Hanuman Ghat",
+      "type": "ghat",
+      "location": "Older Hanuman stretch, between Hanuman and Karnataka",
+      "visual_description": "This adjoining reach, built up alongside Hanuman Ghat, is associated with Vallabhacharya and the temple landscape of the Rama family lingas. Stone shrine niches and the transition from river steps into the older religious quarter suit a quieter heritage scene.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.7,
+        "evening": 0.65,
+        "night": 0.15
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "gratitude": 0.84,
+        "admiration": 0.83,
+        "relief": 0.71
+      },
+      "keywords": [
+        "prachin_hanuman_ghat",
+        "prachin_hanuman",
+        "old_hanuman",
+        "vallabhacharya",
+        "krishna_bhakti",
+        "ramayana_lingas",
+        "shrine_niche",
+        "pilgrim_lane"
+      ]
+    },
+    {
+      "id": "karnataka_ghat",
+      "name": "Karnataka (Mysore) Ghat",
+      "type": "ghat",
+      "location": "Southern riverfront, between Prachin Hanuman and Harishchandra",
+      "visual_description": "The former Mysore estate developed this section beside Hanuman Ghat and established a pilgrim rest house. A stone lane marks the transition, and a bank-side niche is associated with Ruru Bhairava, one of Kashi’s eight guardian Bhairavas.",
+      "time_of_day": {
+        "morning": 0.89,
+        "afternoon": 0.73,
+        "evening": 0.66,
+        "night": 0.16
+      },
+      "emotions": {
+        "curiosity": 0.89,
+        "gratitude": 0.82,
+        "admiration": 0.79,
+        "relief": 0.7
+      },
+      "keywords": [
+        "karnataka",
+        "mysore",
+        "dharmashala",
+        "ruru_bhairava",
+        "ashta_bhairava",
+        "south_indian_pilgrims",
+        "stone_niche",
+        "mysore_ghat"
+      ]
+    },
+    {
+      "id": "lali_ghat",
+      "name": "Lali (Lalli) Ghat",
+      "type": "ghat",
+      "location": "Between Harishchandra and Vijayanagaram",
+      "visual_description": "Small shrine niches break up this stepped frontage associated with Lali Baba and the Gudaradas Akhara. The study records images of Jyestha Vinayaka and Mahalakshmi in a larger niche near the bank. Washing has also been documented along this side of the waterfront.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.68,
+        "evening": 0.67,
+        "night": 0.16
+      },
+      "emotions": {
+        "curiosity": 0.85,
+        "gratitude": 0.79,
+        "admiration": 0.77,
+        "relief": 0.72
+      },
+      "keywords": [
+        "lali",
+        "lalli",
+        "lali_baba",
+        "gudaradas_akhara",
+        "jyestha_vinayaka",
+        "mahalakshmi",
+        "shrine_niches",
+        "washing_steps"
+      ]
+    },
+    {
+      "id": "vijayanagaram_ghat",
+      "name": "Vijayanagaram Ghat",
+      "type": "ghat",
+      "location": "Below the Kedar neighborhood, between Lali and Kedar",
+      "visual_description": "A South Indian-style palatial building above the steps gives this reach its name. The Vijayanagaram estate developed it from part of Kedar Ghat, and the building later became associated with Swami Karpatri’s ashram. The facade creates a distinct silhouette against the steep riverfront.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.83,
+        "evening": 0.68,
+        "night": 0.17
+      },
+      "emotions": {
+        "admiration": 0.9,
+        "curiosity": 0.88,
+        "pride": 0.69,
+        "relief": 0.69
+      },
+      "keywords": [
+        "vijayanagaram_ghat",
+        "vijayanagaram",
+        "south_indian_architecture",
+        "karpatri",
+        "ashram",
+        "palace_facade",
+        "kedar_frontage",
+        "estate_patronage"
+      ]
+    },
+    {
+      "id": "chauki_ghat",
+      "name": "Chauki (Chowki) Ghat",
+      "type": "ghat",
+      "location": "Between Kedar and Kshemeshwar, central-south riverfront",
+      "visual_description": "A sacred fig shades stone naga carvings at the top of the steps. The historic cluster also includes the Rukmangadeshwar shrine vicinity. The tree platform and serpentine reliefs make the upper approach as distinctive as the river landing.",
+      "time_of_day": {
+        "morning": 0.91,
+        "afternoon": 0.75,
+        "evening": 0.7,
+        "night": 0.16
+      },
+      "emotions": {
+        "curiosity": 0.93,
+        "gratitude": 0.84,
+        "admiration": 0.82,
+        "surprise": 0.73
+      },
+      "keywords": [
+        "chauki",
+        "chowki",
+        "naga_carvings",
+        "serpent_shrine",
+        "peepal_tree",
+        "rukmangeshvara",
+        "nag_panchami",
+        "tree_platform"
+      ]
+    },
+    {
+      "id": "kshemeshwar_ghat",
+      "name": "Kshemeshwar (Someshwar) Ghat",
+      "type": "ghat",
+      "location": "Between Chauki and Manasarovar, near Bengali Tola",
+      "visual_description": "The Kshemeshwar and Kshemaka shrines sit up the old stone route. The historic record also calls this waterfront Nala Ghat and gives Someshwar as a variant. Small shrines and a monastery-side approach suit an intimate scene along the steps.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.66,
+        "night": 0.15
+      },
+      "emotions": {
+        "curiosity": 0.88,
+        "gratitude": 0.82,
+        "relief": 0.75,
+        "admiration": 0.76
+      },
+      "keywords": [
+        "kshemeshwar",
+        "kshemeshvara",
+        "kshemaka",
+        "nala_ghat",
+        "kumaraswami_math",
+        "bengali_tola",
+        "shiva_shrine",
+        "stone_approach",
+        "someshwar_ghat"
+      ]
+    },
+    {
+      "id": "manasarovar_ghat",
+      "name": "Manasarovar Ghat",
+      "type": "ghat",
+      "location": "Between Kshemeshwar and Narada",
+      "visual_description": "The old name refers to a sacred pool built inland under Man Singh of Amber. Its successor well lies in the Andhra ashram area, so the riverfront scene centers on the steps and lanes leading to the historic water site. The name invokes the Himalayan lake through local pilgrimage tradition.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.71,
+        "evening": 0.66,
+        "night": 0.15
+      },
+      "emotions": {
+        "curiosity": 0.91,
+        "gratitude": 0.84,
+        "relief": 0.79,
+        "admiration": 0.76
+      },
+      "keywords": [
+        "manasarovar_ghat",
+        "manasarovar",
+        "manasarovara",
+        "man_singh",
+        "amber",
+        "andhra_ashram",
+        "manasarovar_kupa",
+        "sacred_well",
+        "himalayan_namesake"
+      ]
+    },
+    {
+      "id": "narada_ghat",
+      "name": "Narada Ghat",
+      "type": "ghat",
+      "location": "Between Manasarovar and Raja Ghat near Kedar",
+      "visual_description": "The river steps approach the Dattatreya Math and the Naradeshwar shrine district, linked in tradition to the sage Narada. A large sacred fig and fragments of older images are recorded near the upper approach. The shrine and monastery distinction gives this quiet frontage a strong heritage cue.",
+      "time_of_day": {
+        "morning": 0.89,
+        "afternoon": 0.72,
+        "evening": 0.68,
+        "night": 0.16
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "gratitude": 0.86,
+        "relief": 0.78,
+        "admiration": 0.79
+      },
+      "keywords": [
+        "narada_ghat",
+        "narada",
+        "naradeshwar",
+        "dattatreya_math",
+        "kuvai",
+        "peepal_tree",
+        "shrine_fragments",
+        "monastery_steps"
+      ]
+    },
+    {
+      "id": "raja_ghat_amrit_rao",
+      "name": "Raja Ghat (Amrit Rao Ghat)",
+      "type": "ghat",
+      "location": "Central-south riverfront between Narada and Khori",
+      "visual_description": "A broad stairway divides the river-facing palace side from the Annapurna Math. Amrit Rao reshaped the frontage and endowed nearby temples. Red stone and the geometry of a courtyard refectory give the compound its architectural identity.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.84,
+        "evening": 0.71,
+        "night": 0.2
+      },
+      "emotions": {
+        "admiration": 0.92,
+        "curiosity": 0.9,
+        "pride": 0.77,
+        "gratitude": 0.75
+      },
+      "keywords": [
+        "raja_ghat",
+        "amrit_rao",
+        "peshwa",
+        "annapurna_math",
+        "red_stone",
+        "refectory",
+        "palace_stairway",
+        "prabhasa_tirtha",
+        "amrit_rao_ghat"
+      ]
+    },
+    {
+      "id": "khori_ghat",
+      "name": "Khori Ghat",
+      "type": "ghat",
+      "location": "Between Raja (Amrit Rao) and Pandey, central-south riverfront",
+      "visual_description": "A small cluster of temple roofs sits over a compact stone landing built up under Kavindra Narayan Singh. Khori has also been called Ganga Mahal in historical accounts. The clustered shrine tops rather than a grand river plaza distinguish the frontage.",
+      "time_of_day": {
+        "morning": 0.86,
+        "afternoon": 0.77,
+        "evening": 0.67,
+        "night": 0.15
+      },
+      "emotions": {
+        "curiosity": 0.88,
+        "admiration": 0.84,
+        "relief": 0.73,
+        "gratitude": 0.75
+      },
+      "keywords": [
+        "khori_ghat",
+        "khori",
+        "kavindra_narayan",
+        "temple_cluster",
+        "old_ganga_mahal",
+        "small_landing",
+        "shrine_roofs",
+        "stone_steps",
+        "khori_ganga_mahal"
+      ]
+    },
+    {
+      "id": "pandey_ghat",
+      "name": "Pandey (Babua Pande) Ghat",
+      "type": "ghat",
+      "location": "Between Khori and Sarveshwar",
+      "visual_description": "The Babua Pande akhara anchors the river-facing neighborhood. The steps are also documented as a place for washing clothes, with a small temple approach above. Repeated stone platforms and work at the river edge suit an everyday Banaras scene.",
+      "time_of_day": {
+        "morning": 0.92,
+        "afternoon": 0.68,
+        "evening": 0.74,
+        "night": 0.17
+      },
+      "emotions": {
+        "curiosity": 0.89,
+        "admiration": 0.81,
+        "pride": 0.76,
+        "relief": 0.73
+      },
+      "keywords": [
+        "pandey",
+        "babua_pande",
+        "akhara",
+        "wrestling",
+        "dhobi",
+        "laundry_steps",
+        "washermen",
+        "prabhasa_tirtha"
+      ]
+    },
+    {
+      "id": "sarveshwar_ghat",
+      "name": "Sarveshwar Ghat",
+      "type": "ghat",
+      "location": "Between Pandey and Digpatia",
+      "visual_description": "The steps take their name from the Sarveshwar Shiva shrine, with Ganga Keshava Tirtha recorded off this stretch of river. Mathura Pandey is associated with developing the masonry. The low landing and close-packed upper lanes give it a different scale from the adjacent palaces.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.7,
+        "evening": 0.67,
+        "night": 0.16
+      },
+      "emotions": {
+        "gratitude": 0.85,
+        "curiosity": 0.84,
+        "admiration": 0.79,
+        "relief": 0.76
+      },
+      "keywords": [
+        "sarveshwar_ghat",
+        "sarveshwar",
+        "sarveshvara",
+        "mathura_pandey",
+        "ganga_keshava_tirtha",
+        "shiva_shrine",
+        "compact_landing",
+        "stone_masonry"
+      ]
+    },
+    {
+      "id": "digpatia_ghat",
+      "name": "Digpatia Ghat",
+      "type": "ghat",
+      "location": "Between Sarveshwar and Chausatthi",
+      "visual_description": "The former Digpatia estate palace presents a Bengal-influenced facade with projecting porches above the lower steps. It later became associated with the Sitaram Omkardas ashram. The outlined porch bays give a reliable visual cue for this part of the waterfront.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.85,
+        "evening": 0.66,
+        "night": 0.17
+      },
+      "emotions": {
+        "admiration": 0.92,
+        "curiosity": 0.88,
+        "pride": 0.73
+      },
+      "keywords": [
+        "digpatia_ghat",
+        "digpatia",
+        "digapatiya",
+        "bengal_palace",
+        "projecting_porch",
+        "sitaram_omkardas_ashram",
+        "palace_bays",
+        "stone_facade"
+      ]
+    },
+    {
+      "id": "chausatthi_ghat",
+      "name": "Chausatthi Ghat",
+      "type": "ghat",
+      "location": "Between Digpatia and Rana Mahal",
+      "visual_description": "The steps rise toward the Chausatthi Devi shrine district, named for the sixty-four Yoginis of local sacred geography. Small carved niches on the climb supply visual detail. The shrine tradition and the proximity of Rana Mahal give the upper approach historical depth.",
+      "time_of_day": {
+        "morning": 0.91,
+        "afternoon": 0.72,
+        "evening": 0.77,
+        "night": 0.2
+      },
+      "emotions": {
+        "curiosity": 0.94,
+        "gratitude": 0.89,
+        "admiration": 0.86,
+        "surprise": 0.7
+      },
+      "keywords": [
+        "chausatthi_ghat",
+        "chausatthi",
+        "chausatti",
+        "causatthi",
+        "sixty_four_yoginis",
+        "chausatthi_devi",
+        "mayuri",
+        "stone_niches",
+        "shakta_pilgrimage"
+      ]
+    },
+    {
+      "id": "rana_mahal_ghat",
+      "name": "Rana Mahal Ghat",
+      "type": "ghat",
+      "location": "Between Chausatthi and Darbhanga",
+      "visual_description": "The Udaipur-linked palace frontage has river-facing porches, stone lattice windows, and landings that interrupt the long staircase. Small shrine niches punctuate the upper steps. The Rajput-style facade is the best anchor for distinguishing it from the nearby Chunar sandstone palace.",
+      "time_of_day": {
+        "morning": 0.9,
+        "afternoon": 0.85,
+        "evening": 0.72,
+        "night": 0.19
+      },
+      "emotions": {
+        "admiration": 0.94,
+        "curiosity": 0.88,
+        "pride": 0.75
+      },
+      "keywords": [
+        "rana_mahal_ghat",
+        "rana_mahal",
+        "udaipur",
+        "rana_jagatsingh",
+        "stone_jali",
+        "river_porches",
+        "stepped_landings",
+        "rajput_palace",
+        "shiva_niches"
+      ]
+    },
+    {
+      "id": "munshi_ghat",
+      "name": "Munshi Ghat",
+      "type": "ghat",
+      "location": "Between Darbhanga and Ahilyabai",
+      "visual_description": "The northern portion of the shared palace frontage commemorates Sridhara Narayana Munshi, associated with its early development. Narrower stairs and the adjoining palace edge make a useful separate composition from the taller central Darbhanga facade.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.82,
+        "evening": 0.74,
+        "night": 0.22
+      },
+      "emotions": {
+        "admiration": 0.9,
+        "curiosity": 0.88,
+        "pride": 0.72,
+        "relief": 0.69
+      },
+      "keywords": [
+        "munshi_ghat",
+        "munshi",
+        "sridhar_narayan_munshi",
+        "palace_edge",
+        "narrow_stairs",
+        "estate_frontage",
+        "shared_masonry",
+        "chunar_stone"
+      ]
+    },
+    {
+      "id": "ahilyabai_ghat",
+      "name": "Ahilyabai Ghat",
+      "type": "ghat",
+      "location": "Between Munshi and the central Sheetla Ghat",
+      "visual_description": "Ahilyabai Holkar rebuilt the older Kevalagiri frontage. From the river, the Indore estate reads as a long residential and palace ensemble with domed temple elements and a stepped ascent. The older lane and gateways give context to the more prominent waterside facade.",
+      "time_of_day": {
+        "morning": 0.89,
+        "afternoon": 0.85,
+        "evening": 0.72,
+        "night": 0.2
+      },
+      "emotions": {
+        "admiration": 0.93,
+        "pride": 0.85,
+        "curiosity": 0.88,
+        "gratitude": 0.76
+      },
+      "keywords": [
+        "ahilyabai_ghat",
+        "ahilyabai",
+        "holkar",
+        "indore_estate",
+        "kevalagiri",
+        "domed_temple",
+        "palace_gateway",
+        "brahmapuri",
+        "riverfront_facade"
+      ]
+    },
+    {
+      "id": "sheetla_ghat_dashashwamedh",
+      "name": "Sheetla Ghat (Dashashwamedh precinct)",
+      "type": "ghat",
+      "location": "Between Ahilyabai and Dashashwamedh, central waterfront",
+      "visual_description": "The stone approach reaches an unusually flat-roofed Sheetla shrine beside the Dashashwamedh stretch. Heritage research records local family vows connected with garlanding the river. The shrine approach and nearby busy boat landings give this ghat its own scene identity.",
+      "time_of_day": {
+        "morning": 0.92,
+        "afternoon": 0.67,
+        "evening": 0.86,
+        "night": 0.29
+      },
+      "emotions": {
+        "gratitude": 0.92,
+        "admiration": 0.85,
+        "curiosity": 0.87,
+        "excitement": 0.7
+      },
+      "keywords": [
+        "sheetla_ghat",
+        "sheetla",
+        "shitala",
+        "flat_roof_shrine",
+        "river_garland_vow",
+        "ar_par_ki_mala",
+        "devotional_offering",
+        "dashashwamedh_precinct",
+        "shitala_ghat"
+      ]
+    },
+    {
+      "id": "prayag_ghat",
+      "name": "Prayag Ghat",
+      "type": "ghat",
+      "location": "A small intervening landing within the Dashashwamedh stretch",
+      "visual_description": "A compact temple porch rises from the steps between larger sections of Dashashwamedh. The historical Prayageshwar association invokes the confluence at Prayag in local sacred geography. The narrower landing and river-view porch give the adjacent bustle a clear foreground.",
+      "time_of_day": {
+        "morning": 0.89,
+        "afternoon": 0.66,
+        "evening": 0.78,
+        "night": 0.2
+      },
+      "emotions": {
+        "gratitude": 0.88,
+        "curiosity": 0.89,
+        "admiration": 0.81,
+        "relief": 0.72
+      },
+      "keywords": [
+        "prayag_ghat",
+        "prayag",
+        "prayageshwar",
+        "prayaga_tirtha",
+        "triveni_symbolism",
+        "temple_porch",
+        "small_stairway",
+        "dashashwamedh_precinct"
+      ]
+    },
+    {
+      "id": "tripura_bhairavi_ghat",
+      "name": "Tripura Bhairavi Ghat",
+      "type": "ghat",
+      "location": "Between Man Mandir and Mir, central old-city riverfront",
+      "visual_description": "The steep approach leads into a shrine district named for Tripura Bhairavi, with the Adi Varahi association in its southern portion. Stone fragments and a sacred fig are documented above the steps. Narrow stairs and shrine thresholds give the scene a close, vertical scale.",
+      "time_of_day": {
+        "morning": 0.89,
+        "afternoon": 0.7,
+        "evening": 0.72,
+        "night": 0.18
+      },
+      "emotions": {
+        "curiosity": 0.93,
+        "gratitude": 0.88,
+        "admiration": 0.81,
+        "nervousness": 0.64
+      },
+      "keywords": [
+        "tripura_bhairavi_ghat",
+        "tripura_bhairavi",
+        "adi_varahi",
+        "varahi",
+        "vriddhaditya",
+        "peepal_tree",
+        "shrine_fragments",
+        "steep_approach",
+        "shakta"
+      ]
+    },
+    {
+      "id": "mir_ghat",
+      "name": "Mir Ghat",
+      "type": "ghat",
+      "location": "Between Tripura Bhairavi and the central Phuta/Naya landing",
+      "visual_description": "The ghat opens onto steep old-city lanes leading toward Vishalakshi and the Dharmakup shrine cluster. Its name recalls Mir Rustam Ali, who developed an older riverfront section. The canopy and shrines along the climb are better visual cues than a generic river panorama.",
+      "time_of_day": {
+        "morning": 0.91,
+        "afternoon": 0.73,
+        "evening": 0.74,
+        "night": 0.2
+      },
+      "emotions": {
+        "gratitude": 0.91,
+        "curiosity": 0.94,
+        "admiration": 0.88,
+        "relief": 0.7
+      },
+      "keywords": [
+        "mir_ghat",
+        "mir",
+        "meer_ghat",
+        "mir_rustam_ali",
+        "vishalakshi",
+        "dharmakup",
+        "shakti_peeth",
+        "pilgrim_lanes",
+        "steep_steps"
+      ]
+    },
+    {
+      "id": "phuta_naya_ghat_mir",
+      "name": "Phuta/Naya Ghat (Mir stretch)",
+      "type": "ghat",
+      "location": "Between Mir and Nepali Ghat, central old-city riverfront",
+      "visual_description": "A short stone landing represents the older Yajneshwar site in the heritage account. Its masonry was developed under Swami Maheshvarananda. The river steps and crowded upper frontage make it a quiet transitional scene between better-known neighboring ghats.",
+      "time_of_day": {
+        "morning": 0.82,
+        "afternoon": 0.7,
+        "evening": 0.65,
+        "night": 0.14
+      },
+      "emotions": {
+        "curiosity": 0.87,
+        "relief": 0.73,
+        "admiration": 0.76
+      },
+      "keywords": [
+        "phuta_ghat",
+        "phuta_naya_mir",
+        "yajneshvara",
+        "maheshvarananda",
+        "central_old_city",
+        "stone_landing",
+        "mir_nepali_stretch",
+        "phuta_naya_ghat",
+        "mir_stretch"
+      ]
+    },
+    {
+      "id": "nepali_ghat",
+      "name": "Nepali Ghat",
+      "type": "ghat",
+      "location": "Below the Nepali Mandir, between central Phuta/Naya and Lalita",
+      "visual_description": "Stone stairs climb toward the Nepali-style timber pagoda of Samrajeshwar Pashupatinath, its wide roof eaves visible from the river. The landing is historically intertwined with Lalita. Here the foreground is the approach below the temple rather than the interior courtyard.",
+      "time_of_day": {
+        "morning": 0.89,
+        "afternoon": 0.81,
+        "evening": 0.73,
+        "night": 0.19
+      },
+      "emotions": {
+        "admiration": 0.94,
+        "curiosity": 0.91,
+        "gratitude": 0.81,
+        "surprise": 0.74
+      },
+      "keywords": [
+        "nepali_ghat",
+        "timber_pagoda",
+        "pashupatinath",
+        "samrajeshwar",
+        "projecting_eaves",
+        "temple_steps",
+        "nepalese_patronage"
+      ]
+    },
+    {
+      "id": "bauli_ghat",
+      "name": "Bauli (Umaraogiri/Amroha) Ghat",
+      "type": "ghat",
+      "location": "Between Lalita and the historic Jalasen section",
+      "visual_description": "Broad steps sit below a dense row of riverfront buildings with terraces and balconies. Bauli, Umaraogiri and Amroha are names for this one register location. It is identified in the heritage account with the earlier Rajarajeshwari frontage and merchant patronage.",
+      "time_of_day": {
+        "morning": 0.84,
+        "afternoon": 0.76,
+        "evening": 0.71,
+        "night": 0.17
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "admiration": 0.83,
+        "relief": 0.74
+      },
+      "keywords": [
+        "bauli",
+        "umaraogiri",
+        "amroha",
+        "rajarajeshwari",
+        "merchant_patronage",
+        "broad_stone_steps",
+        "riverfront_balconies"
+      ]
+    },
+    {
+      "id": "jalasen_ghat",
+      "name": "Jalasen (Jalashayi) Ghat — historic site",
+      "type": "historical_ghat",
+      "location": "Historic frontage between Bauli and Khirki, within the Gangadwar area of Vishwanath Dham",
+      "visual_description": "The historical accounts place Jalasen beside the cremation complex and connect it to riverside funerary preparation and firewood landings. Its former frontage now belongs to the consolidated Gangadwar river approach. For a present-day scene, depict the newer broad approach in place of the lost stair segment.",
+      "time_of_day": {
+        "morning": 0.68,
+        "afternoon": 0.63,
+        "evening": 0.54,
+        "night": 0.13
+      },
+      "emotions": {
+        "curiosity": 0.89,
+        "grief": 0.75,
+        "sadness": 0.69,
+        "admiration": 0.62
+      },
+      "keywords": [
+        "jalasen",
+        "jalashayi",
+        "mokshadvareshvara",
+        "gangadwar",
+        "historic_frontage",
+        "firewood_landing",
+        "funerary_history",
+        "vishwanath_corridor",
+        "jalasen_ghat",
+        "jalashayi_ghat"
+      ]
+    },
+    {
+      "id": "khirki_ghat_historic",
+      "name": "Khirki Ghat — historic site",
+      "type": "historical_ghat",
+      "location": "Historic opening between Jalasen and Manikarnika, now in the Gangadwar approach",
+      "visual_description": "Khirki, meaning window, was historically associated with a built viewing opening near the funeral area. Research documents its consolidation with Jalasen during the corridor redevelopment. The modern visual setting is Gangadwar’s open stone access rather than a surviving viewing structure.",
+      "time_of_day": {
+        "morning": 0.67,
+        "afternoon": 0.63,
+        "evening": 0.52,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "grief": 0.72,
+        "sadness": 0.65,
+        "admiration": 0.64
+      },
+      "keywords": [
+        "khirki_ghat",
+        "khirki",
+        "khiraki",
+        "window_ghat",
+        "gangadwar",
+        "historic_viewing_opening",
+        "vishwanath_corridor",
+        "manikarnika_edge"
+      ]
+    },
+    {
+      "id": "bajirao_ghat",
+      "name": "Bajirao Ghat",
+      "type": "ghat",
+      "location": "Between Manikarnika and Scindia",
+      "visual_description": "Bajirao Peshwa’s palace project is associated with this reach, and older accounts describe a subsided, unfinished facade. The stone landing and masonry edge make a study in riverfront engineering history. The leaning temple in the wider Bajirao–Scindia stretch has its own viewpoint from Scindia.",
+      "time_of_day": {
+        "morning": 0.86,
+        "afternoon": 0.74,
+        "evening": 0.68,
+        "night": 0.17
+      },
+      "emotions": {
+        "curiosity": 0.93,
+        "admiration": 0.87,
+        "surprise": 0.83,
+        "pride": 0.69
+      },
+      "keywords": [
+        "bajirao_ghat",
+        "bajirao",
+        "baji_rao",
+        "peshwa",
+        "unfinished_palace",
+        "subsided_masonry",
+        "dattatreya",
+        "scindia_edge",
+        "riverfront_engineering"
+      ]
+    },
+    {
+      "id": "sankatha_ghat",
+      "name": "Sankatha Ghat",
+      "type": "ghat",
+      "location": "Between Scindia and Ganga Mahal II",
+      "visual_description": "High stairs rise into the Sankatha Devi shrine neighborhood, where the goddess has a silver-masked image. The older Yameshwar name survives in the associated Shiva shrine and sacred river geography. The vertical stair run and upper shrine district provide the visual anchor.",
+      "time_of_day": {
+        "morning": 0.9,
+        "afternoon": 0.73,
+        "evening": 0.7,
+        "night": 0.18
+      },
+      "emotions": {
+        "gratitude": 0.91,
+        "curiosity": 0.91,
+        "admiration": 0.85,
+        "relief": 0.71
+      },
+      "keywords": [
+        "sankatha_ghat",
+        "sankatha",
+        "sankata_devi",
+        "silver_mask",
+        "yameshwar",
+        "shri_yantra",
+        "high_stairs",
+        "shrine_lanes",
+        "yama_dvitiya"
+      ]
+    },
+    {
+      "id": "ganga_mahal_sankatha_ghat",
+      "name": "Ganga Mahal Ghat II (Sankatha)",
+      "type": "ghat",
+      "location": "Between Sankatha and Bhonsala, central-north riverfront",
+      "visual_description": "The later Gwalior palace looks over the river through projecting octagonal porches. Formerly part of the Sankatha frontage, it has stone-slab entrances rising from the river side and a Radha-Krishna shrine association in the compound. The corner porches distinguish it from the southern Ganga Mahal.",
+      "time_of_day": {
+        "morning": 0.89,
+        "afternoon": 0.84,
+        "evening": 0.73,
+        "night": 0.2
+      },
+      "emotions": {
+        "admiration": 0.94,
+        "curiosity": 0.89,
+        "pride": 0.75,
+        "gratitude": 0.7
+      },
+      "keywords": [
+        "ganga_mahal_ghat_ii",
+        "ganga_mahal_sankatha",
+        "gwalior_palace",
+        "jiyajirao_scindia",
+        "octagonal_porch",
+        "slab_passages",
+        "radha_krishna",
+        "yameshwar_frontage",
+        "ganga_mahal"
+      ]
+    },
+    {
+      "id": "bhonsala_ghat",
+      "name": "Bhonsala (Bhonshala) Ghat",
+      "type": "ghat",
+      "location": "Between Ganga Mahal II and the Agnishwar/Naya stretch",
+      "visual_description": "The Nagpur Bhonsala estate developed this stone-staired riverfront with a palace and a Lakshmi Narayan temple. Detailed carvings, small figures on the temple spire, and naga motifs in the documentation support a façade-focused scene. The old Nageshwar name links it to nearby shrine traditions.",
+      "time_of_day": {
+        "morning": 0.9,
+        "afternoon": 0.85,
+        "evening": 0.72,
+        "night": 0.2
+      },
+      "emotions": {
+        "admiration": 0.93,
+        "curiosity": 0.91,
+        "pride": 0.79,
+        "gratitude": 0.77
+      },
+      "keywords": [
+        "bhonsala",
+        "bhonshala",
+        "nagpur",
+        "maratha_palace",
+        "lakshmi_narayan",
+        "naga_carvings",
+        "nageshwar",
+        "temple_spire"
+      ]
+    },
+    {
+      "id": "naya_ghat_agnishwar",
+      "name": "Naya Ghat (Agnishwar)",
+      "type": "ghat",
+      "location": "Between Bhonsala and Ganesha on the Patni Tola stretch",
+      "visual_description": "This central Naya takes its older name from Agnishwar and the Agni Tirtha. Heritage accounts associate it with the beginning and ending of the Ashtayatana pilgrimage. The plain stone landing gains specificity from the rising lane toward the old shrine district.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.7,
+        "evening": 0.68,
+        "night": 0.16
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "gratitude": 0.82,
+        "admiration": 0.77,
+        "relief": 0.73
+      },
+      "keywords": [
+        "agnishwar_ghat",
+        "naya_agnishwar",
+        "agnishwara",
+        "agni_tirtha",
+        "ashtayatana_yatra",
+        "patni_tola",
+        "stone_landing",
+        "pilgrimage_start",
+        "agnishwar_shrine"
+      ]
+    },
+    {
+      "id": "ganesha_ghat",
+      "name": "Ganesha (Ganesh) Ghat",
+      "type": "ghat",
+      "location": "Between the Agnishwar/Naya frontage and Mehta",
+      "visual_description": "The landing takes its name from the Ganesha temple above the river. Nagesha Vinayaka and the Ikshvaku river tirtha are linked to this stretch in the heritage account. The ordinary morning bathing context gives the small platforms a devotional rhythm distinct from major ceremony stages.",
+      "time_of_day": {
+        "morning": 0.94,
+        "afternoon": 0.69,
+        "evening": 0.69,
+        "night": 0.19
+      },
+      "emotions": {
+        "gratitude": 0.91,
+        "curiosity": 0.87,
+        "admiration": 0.84,
+        "relief": 0.77
+      },
+      "keywords": [
+        "ganesha",
+        "ganesh",
+        "vighneshwar",
+        "nagesha_vinayaka",
+        "ikshvaku_tirtha",
+        "morning_bathing",
+        "ganesha_temple"
+      ]
+    },
+    {
+      "id": "mehta_ghat",
+      "name": "Mehta Ghat",
+      "type": "ghat",
+      "location": "Between Ganesha and Rama Ghat",
+      "visual_description": "Mehta’s twentieth-century civic patronage is associated with a hospital above this former part of Rama Ghat. Sanskrit education at the Sangaveda Vidyalaya is another landmark association. The landing combines everyday service and learning buildings with the stepped Ganga edge.",
+      "time_of_day": {
+        "morning": 0.86,
+        "afternoon": 0.76,
+        "evening": 0.67,
+        "night": 0.15
+      },
+      "emotions": {
+        "curiosity": 0.88,
+        "admiration": 0.82,
+        "caring": 0.81,
+        "pride": 0.7
+      },
+      "keywords": [
+        "mehta_ghat",
+        "mehta",
+        "mehta_hospital",
+        "sangaveda_vidyalaya",
+        "sanskrit_school",
+        "public_service",
+        "river_steps",
+        "rama_ghat_extension"
+      ]
+    },
+    {
+      "id": "rama_ghat",
+      "name": "Rama (Ram) Ghat",
+      "type": "ghat",
+      "location": "Between Mehta and Jatar",
+      "visual_description": "The stone steps reach a shrine neighborhood tied to Rama, the Rama Panchayatana temple and the Vira Rameshwar association. The neighboring Maharashtrian devotional traditions include Khandoba. The approach is a layered shrine district rather than a ceremony platform.",
+      "time_of_day": {
+        "morning": 0.92,
+        "afternoon": 0.71,
+        "evening": 0.75,
+        "night": 0.19
+      },
+      "emotions": {
+        "gratitude": 0.92,
+        "curiosity": 0.88,
+        "admiration": 0.85,
+        "relief": 0.73
+      },
+      "keywords": [
+        "rama",
+        "rama_ghat",
+        "ram_ghat",
+        "rama_panchayatana",
+        "vira_rameshwar",
+        "khandoba",
+        "rama_navami",
+        "maharashtrian_heritage",
+        "temple_approach"
+      ]
+    },
+    {
+      "id": "jatar_ghat",
+      "name": "Jatar (Jatara) Ghat",
+      "type": "ghat",
+      "location": "Between Rama and Raja Gwalior",
+      "visual_description": "The riverfront is associated with Balaji Chimadaji Jatar and Gwalior estate patronage. Above the steps the Lakshmi Narayan temple is known in the heritage record for colored glass in its windows. The palace wall and glasswork supply two scales for a heritage scene.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.84,
+        "evening": 0.68,
+        "night": 0.17
+      },
+      "emotions": {
+        "admiration": 0.91,
+        "curiosity": 0.91,
+        "surprise": 0.76,
+        "pride": 0.72
+      },
+      "keywords": [
+        "jatar",
+        "jatara",
+        "jadau",
+        "balaji_jatar",
+        "gwalior_estate",
+        "lakshmi_narayan",
+        "coloured_glass",
+        "temple_windows"
+      ]
+    },
+    {
+      "id": "raja_gwalior_ghat",
+      "name": "Raja Gwalior Ghat",
+      "type": "ghat",
+      "location": "Between Jatar and Mangala Gauri",
+      "visual_description": "An extension of the Jatar estate frontage is named for the Gwalior ruler Jiyajirao Shinde. Small Shiva-lingam shrines provide the devotional context above the steps. The older estate wall and separate landing are clearer scene anchors than a major gathering.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.76,
+        "evening": 0.65,
+        "night": 0.15
+      },
+      "emotions": {
+        "curiosity": 0.88,
+        "admiration": 0.86,
+        "pride": 0.76,
+        "gratitude": 0.73
+      },
+      "keywords": [
+        "raja_gwalior_ghat",
+        "raja_gwalior",
+        "gwalior",
+        "jiyajirao_shinde",
+        "jatar_extension",
+        "maratha_patronage",
+        "shiva_lingam",
+        "estate_steps"
+      ]
+    },
+    {
+      "id": "mangala_gauri_ghat",
+      "name": "Mangala Gauri (Balaji) Ghat",
+      "type": "ghat",
+      "location": "Between Raja Gwalior and Veni Madhav",
+      "visual_description": "The upper lanes contain Mangala Gauri, Mangala Vinayaka and the Mayukh Aditya shrine tradition. The Balaji name is linked to the historic Peshwa estate building. A scene can use the layered frontage and stairs rather than assigning the neighboring shrines to a single riverside platform.",
+      "time_of_day": {
+        "morning": 0.92,
+        "afternoon": 0.75,
+        "evening": 0.73,
+        "night": 0.19
+      },
+      "emotions": {
+        "gratitude": 0.92,
+        "curiosity": 0.94,
+        "admiration": 0.88,
+        "pride": 0.72
+      },
+      "keywords": [
+        "mangala_gauri",
+        "balaji_ghat",
+        "mayukh_aditya",
+        "mangala_vinayaka",
+        "gabhastishwar",
+        "peshwa_palace",
+        "gauri_yatra"
+      ]
+    },
+    {
+      "id": "veni_madhav_ghat",
+      "name": "Veni Madhav (Bindu Madhav) Ghat",
+      "type": "ghat",
+      "location": "Registered lower stretch adjoining Panchganga",
+      "visual_description": "This historical subreach takes its name from the Bindu Madhav Vishnu tradition of Panchganga. The surviving shrine is uphill in a different building from the historic temple site. Closely stacked steps and the upper roofline frame the river view.",
+      "time_of_day": {
+        "morning": 0.9,
+        "afternoon": 0.71,
+        "evening": 0.71,
+        "night": 0.18
+      },
+      "emotions": {
+        "gratitude": 0.92,
+        "admiration": 0.86,
+        "curiosity": 0.9,
+        "relief": 0.72
+      },
+      "keywords": [
+        "veni_madhav",
+        "venimadhava",
+        "bindu_madhav",
+        "vaishnava_history",
+        "panchganga_lower_reach",
+        "vishnu_shrine",
+        "stone_stairs",
+        "venimadhava_ghat"
+      ]
+    },
+    {
+      "id": "durga_ghat",
+      "name": "Durga Ghat (Brahmacharini)",
+      "type": "ghat",
+      "location": "Between Panchganga and Brahma Ghat, north old city",
+      "visual_description": "The stairs lead up to the Brahmacharini Durga shrine area and the Phadnavis Wada frontage. Heritage accounts link recurring stair landings to Durga’s nine forms. The steep built rhythm sets it apart from Durgakund, which lies inland and much farther south.",
+      "time_of_day": {
+        "morning": 0.92,
+        "afternoon": 0.76,
+        "evening": 0.72,
+        "night": 0.18
+      },
+      "emotions": {
+        "gratitude": 0.92,
+        "admiration": 0.89,
+        "curiosity": 0.89,
+        "pride": 0.73
+      },
+      "keywords": [
+        "durga_ghat",
+        "brahmacharini",
+        "phadnavis_wada",
+        "nine_forms",
+        "stair_landings",
+        "narayana_dikshit",
+        "shakta_pilgrimage"
+      ]
+    },
+    {
+      "id": "brahma_ghat",
+      "name": "Brahma Ghat",
+      "type": "ghat",
+      "location": "Between Durga and Bundi Parakota",
+      "visual_description": "Two staircase approaches have been interpreted through a local numerical symbolism: groups of steps evoke Brahma or the elements associated with Shiva. The Brahmeshwar shrine and Kashi Math add further context to the masonry and broad river view.",
+      "time_of_day": {
+        "morning": 0.89,
+        "afternoon": 0.77,
+        "evening": 0.7,
+        "night": 0.18
+      },
+      "emotions": {
+        "curiosity": 0.93,
+        "gratitude": 0.84,
+        "admiration": 0.87,
+        "surprise": 0.72
+      },
+      "keywords": [
+        "brahma_ghat",
+        "brahma",
+        "brahmeshwar",
+        "stair_symbolism",
+        "kashi_math",
+        "stone_landings",
+        "panchabhuta",
+        "narayana_dikshit"
+      ]
+    },
+    {
+      "id": "bundi_parakota_ghat",
+      "name": "Bundi Parakota Ghat",
+      "type": "ghat",
+      "location": "Between Brahma and Adi Sheetla",
+      "visual_description": "The Bundi estate’s former fortified waterfront leaves a sturdy palace edge above stone steps. The older names Raj Mandir and Adi Vishveshwar appear in the heritage record. Retaining masonry and the profile of the estate tell the visual story more clearly than the upper lanes.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.81,
+        "evening": 0.68,
+        "night": 0.17
+      },
+      "emotions": {
+        "admiration": 0.91,
+        "curiosity": 0.9,
+        "pride": 0.78,
+        "relief": 0.67
+      },
+      "keywords": [
+        "bundi_parakota_ghat",
+        "bundi",
+        "parakota",
+        "parkota",
+        "rao_surjan_hada",
+        "fortified_frontage",
+        "raj_mandir",
+        "palace_remnants",
+        "stone_masonry"
+      ]
+    },
+    {
+      "id": "adi_sheetla_ghat",
+      "name": "Adi Sheetla Ghat",
+      "type": "ghat",
+      "location": "Northern Sheetla site between Bundi Parakota and Lal",
+      "visual_description": "An extension of the Bundi riverfront carries the older Sheetla shrine association. The heritage account records three goddesses at the altar: Narayani, Sheetla and Nageshwari. The compact stair approach and layered shrine setting give it a distinct northern identity.",
+      "time_of_day": {
+        "morning": 0.91,
+        "afternoon": 0.71,
+        "evening": 0.7,
+        "night": 0.17
+      },
+      "emotions": {
+        "gratitude": 0.92,
+        "curiosity": 0.9,
+        "admiration": 0.83,
+        "relief": 0.8
+      },
+      "keywords": [
+        "adi_sheetla_ghat",
+        "adi_sheetla",
+        "adi_shitala",
+        "narayani",
+        "nageshwari",
+        "bundi_estate",
+        "three_goddesses",
+        "shrine_approach",
+        "adi_shitala_ghat"
+      ]
+    },
+    {
+      "id": "lal_ghat",
+      "name": "Lal Ghat",
+      "type": "ghat",
+      "location": "Between Adi Sheetla and Hanumangarhi",
+      "visual_description": "A Vishnupad inscription records Baldeodas Birla’s rebuilding, and the adjacent Gopi Govinda landing and Sanskrit school place the ghat in a broader pilgrim-services district. Stone platforms and upper institutional facades create a layered, domestic riverfront.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.74,
+        "evening": 0.68,
+        "night": 0.16
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "gratitude": 0.87,
+        "pride": 0.76,
+        "admiration": 0.82
+      },
+      "keywords": [
+        "lal_ghat",
+        "lala_ghat",
+        "vishnupad",
+        "baldeodas_birla",
+        "gopi_govinda",
+        "sanskrit_school",
+        "pilgrim_lodging"
+      ]
+    },
+    {
+      "id": "hanumangarhi_ghat",
+      "name": "Hanumangarhi Ghat",
+      "type": "ghat",
+      "location": "Northern waterfront between Lal and Gai",
+      "visual_description": "The northern Hanumangarhi name recalls the Ayodhya shrine through the work of Shyamalal Mahatyagi. The ghat is associated with the Mahatyagi ashram and the nearby Ganga Akhara. Low steps and the ascent toward the ashram are its location cues.",
+      "time_of_day": {
+        "morning": 0.89,
+        "afternoon": 0.71,
+        "evening": 0.69,
+        "night": 0.17
+      },
+      "emotions": {
+        "gratitude": 0.88,
+        "curiosity": 0.88,
+        "admiration": 0.83,
+        "relief": 0.75
+      },
+      "keywords": [
+        "hanumangarhi_ghat",
+        "hanumangarhi",
+        "hanumanagardhi",
+        "shyamalal_mahatyagi",
+        "ayodhya",
+        "mahatyagi_ashram",
+        "ganga_akhara",
+        "hanuman_temple"
+      ]
+    },
+    {
+      "id": "gai_ghat",
+      "name": "Gai (Gaya) Ghat",
+      "type": "ghat",
+      "location": "Between Hanumangarhi and Badri Narayan",
+      "visual_description": "A large bovine sculpture gives the frontage its distinguishing landmark, recalling the older Gopreksha name. Historical images show cattle being watered at this stretch, while Patan Darwaza and the upper shrines connect the site to the old city boundary.",
+      "time_of_day": {
+        "morning": 0.89,
+        "afternoon": 0.75,
+        "evening": 0.7,
+        "night": 0.18
+      },
+      "emotions": {
+        "curiosity": 0.94,
+        "admiration": 0.86,
+        "gratitude": 0.79,
+        "surprise": 0.75
+      },
+      "keywords": [
+        "gai",
+        "gai_ghat",
+        "gaya_ghat",
+        "gopreksha",
+        "bovine_sculpture",
+        "cattle_watering",
+        "patan_darwaza",
+        "old_city_gate"
+      ]
+    },
+    {
+      "id": "badri_narayan_ghat",
+      "name": "Badri Narayan Ghat",
+      "type": "ghat",
+      "location": "Between Gai and Trilochan",
+      "visual_description": "The temple above the steps recalls Himalayan Badrinath in Kashi’s sacred geography. The historical frontage also reflects Gwalior and Nepalese patronage, with the nearby palace later known as Dalmia Bhavan. Steps, upper shrine and palace edge give the site a layered profile.",
+      "time_of_day": {
+        "morning": 0.91,
+        "afternoon": 0.75,
+        "evening": 0.69,
+        "night": 0.17
+      },
+      "emotions": {
+        "gratitude": 0.92,
+        "curiosity": 0.9,
+        "admiration": 0.87,
+        "relief": 0.76
+      },
+      "keywords": [
+        "badri_narayan_ghat",
+        "badri_narayan",
+        "badrinarayan",
+        "badrinath",
+        "nara_narayana",
+        "balabai_shitole",
+        "dalmia_bhavan",
+        "palace_edge",
+        "badrinarayan_ghat"
+      ]
+    },
+    {
+      "id": "trilochan_ghat",
+      "name": "Trilochan (Trilochana) Ghat",
+      "type": "ghat",
+      "location": "Between Badri Narayan and Gola",
+      "visual_description": "Climbing from the river takes the viewer toward the Trilochaneshwar Shiva temple, linked to the name of the three-eyed deity and to early records of sacred bathing. The shrine’s tiered mass and entrance arcade distinguish it from the more utilitarian landings farther north.",
+      "time_of_day": {
+        "morning": 0.94,
+        "afternoon": 0.77,
+        "evening": 0.68,
+        "night": 0.17
+      },
+      "emotions": {
+        "gratitude": 0.94,
+        "admiration": 0.89,
+        "curiosity": 0.91,
+        "relief": 0.74
+      },
+      "keywords": [
+        "trilochan",
+        "trilochaneshwar",
+        "third_eye_shiva",
+        "pilpippala_tirtha",
+        "peshwa_patronage",
+        "temple_arcade",
+        "sacred_bathing",
+        "trilochana_ghat"
+      ]
+    },
+    {
+      "id": "gola_ghat",
+      "name": "Gola Ghat",
+      "type": "ghat",
+      "location": "Between Trilochan and Nandeshwar",
+      "visual_description": "Granaries gave this old ferry landing its name. After the bridge at Rajghat opened, ferry traffic shifted and the landing’s role changed. The stone steps and river work documented here support a trade-history or ordinary riverside scene.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.68,
+        "evening": 0.71,
+        "night": 0.16
+      },
+      "emotions": {
+        "curiosity": 0.91,
+        "admiration": 0.8,
+        "pride": 0.76,
+        "relief": 0.74
+      },
+      "keywords": [
+        "gola_ghat",
+        "gola",
+        "granaries",
+        "grain_trade",
+        "old_ferry",
+        "river_trade",
+        "washermen",
+        "working_steps",
+        "bridge_history"
+      ]
+    },
+    {
+      "id": "nandeshwar_ghat",
+      "name": "Nandeshwar (Nandu) Ghat",
+      "type": "ghat",
+      "location": "Between Gola and Sakka",
+      "visual_description": "Stone steps lead past a platform of small shrines toward Nandishwar’s temple. The heritage account records a nearby akhara and a local craft association with baskets and poles. The low shrine platform and working neighborhood supply distinct visual detail.",
+      "time_of_day": {
+        "morning": 0.89,
+        "afternoon": 0.71,
+        "evening": 0.7,
+        "night": 0.17
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "gratitude": 0.84,
+        "admiration": 0.84,
+        "pride": 0.72
+      },
+      "keywords": [
+        "nandeshwar",
+        "nandu",
+        "nandishwar",
+        "nandishwar_akhara",
+        "shrine_platform",
+        "basket_making",
+        "bhrigu_keshav",
+        "wooden_poles"
+      ]
+    },
+    {
+      "id": "sakka_ghat",
+      "name": "Sakka Ghat",
+      "type": "ghat",
+      "location": "Between Nandeshwar and Telianala",
+      "visual_description": "A practical stone landing sits near the older Pranava Tirtha association and the Haridas Sevashram neighborhood. Heritage surveys record washing activity at this stretch. The low, open steps make a better riverfront anchor than the compact shrines set farther back.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.63,
+        "evening": 0.71,
+        "night": 0.15
+      },
+      "emotions": {
+        "curiosity": 0.82,
+        "relief": 0.8,
+        "admiration": 0.72,
+        "gratitude": 0.69
+      },
+      "keywords": [
+        "sakka_ghat",
+        "sakka",
+        "sukka",
+        "pranava_tirtha",
+        "haridas_sevashram",
+        "balachandreshwar",
+        "washing_steps",
+        "north_waterfront"
+      ]
+    },
+    {
+      "id": "telianala_ghat",
+      "name": "Telianala (Teliyanala) Ghat",
+      "type": "ghat",
+      "location": "Between Sakka and northern Phuta/Naya",
+      "visual_description": "The name preserves the memory of oil pressers and an old drain shown on earlier maps. Newer survey photographs show broad steps beside an ochre-walled residential frontage. Laundry and boats at the edge make practical visual cues, with the older Hiranyagarbha association in the background.",
+      "time_of_day": {
+        "morning": 0.89,
+        "afternoon": 0.69,
+        "evening": 0.75,
+        "night": 0.17
+      },
+      "emotions": {
+        "curiosity": 0.91,
+        "admiration": 0.78,
+        "pride": 0.76,
+        "relief": 0.73
+      },
+      "keywords": [
+        "telianala",
+        "teliyanala",
+        "teli",
+        "oil_pressers",
+        "historical_drain",
+        "hiranyagarbha",
+        "laundry",
+        "ochre_retaining_wall"
+      ]
+    },
+    {
+      "id": "naya_phuta_ghat_north",
+      "name": "Naya/Phuta Ghat (Prahlad stretch)",
+      "type": "ghat",
+      "location": "Between Telianala and Prahlad on the northern waterfront",
+      "visual_description": "The northern Naya remembers the Phuteshwar shrine and Gopratara Tirtha. The historical account links its current name to rebuilding after decline and describes a patron’s mansion uphill. Broad landing steps and the residential frontage ground the scene.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.72,
+        "evening": 0.7,
+        "night": 0.16
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "admiration": 0.83,
+        "gratitude": 0.79,
+        "relief": 0.76
+      },
+      "keywords": [
+        "northern_naya_ghat",
+        "naya_phuta_north",
+        "phuteshwar",
+        "gopratara_tirtha",
+        "reconstructed_ghat",
+        "telianala_prahlad",
+        "residential_frontage",
+        "stone_landing",
+        "naya_phuta_ghat",
+        "prahlad_stretch"
+      ]
+    },
+    {
+      "id": "prahlad_ghat",
+      "name": "Prahlad (Prahalada) Ghat",
+      "type": "ghat",
+      "location": "Between northern Naya and Rajghat",
+      "visual_description": "The broad waterfront has early inscriptional associations and takes its name from the Vishnu devotee Prahlad. The nearby Narasimha shrine and annual lila give the stretch a distinct narrative. A later Nishada landing divides the historic frontage, offering quieter river-level scenes outside festival time.",
+      "time_of_day": {
+        "morning": 0.91,
+        "afternoon": 0.7,
+        "evening": 0.77,
+        "night": 0.21
+      },
+      "emotions": {
+        "gratitude": 0.91,
+        "curiosity": 0.93,
+        "admiration": 0.86,
+        "excitement": 0.73
+      },
+      "keywords": [
+        "prahlad",
+        "prahalada",
+        "narasimha",
+        "narasimha_lila",
+        "prahladeshwar",
+        "gahadavala",
+        "north_riverfront",
+        "vishnu_bhakti"
+      ]
+    },
+    {
+      "id": "adi_keshav_ghat",
+      "name": "Adi Keshav Ghat",
+      "type": "ghat",
+      "location": "Northern end of the traditional sequence, by the Varuna–Ganga confluence",
+      "visual_description": "The landing sits below the Adi Keshav temple district overlooking the meeting of the Varuna and Ganga. The confluence is one of the five principal river pilgrimage stops and is documented in early inscriptions. Seeing the two channels and the high bank together gives this ghat its own scene geometry.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.73,
+        "evening": 0.76,
+        "night": 0.17
+      },
+      "emotions": {
+        "gratitude": 0.95,
+        "admiration": 0.92,
+        "curiosity": 0.91,
+        "relief": 0.84
+      },
+      "keywords": [
+        "adi_keshav_ghat",
+        "adi_keshav",
+        "adi_keshava",
+        "varuna",
+        "confluence",
+        "panchatirthi",
+        "gahadavala",
+        "vishnu_footprints",
+        "sangameshwar",
+        "high_bank",
+        "adi_keshava_ghat"
       ]
     }
   ]

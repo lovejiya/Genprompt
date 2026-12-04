@@ -1,7 +1,7 @@
 {
   "timezone": "Asia/Kolkata",
-  "solar_windows": "Approximate scene-selection windows. The offsets do not specify official ceremony start or end times.",
-  "PANCHANG_REQUIRED": "Lunar and seasonal observances require Panchang or organizer date overrides.",
+  "solar_windows": "Sunrise and sunset offsets are editorial scene-selection windows. A program described as evening uses the sunset window unless an organizer clock schedule is available. These windows do not confirm live schedules, access or attendance.",
+  "PANCHANG_REQUIRED": "observances_to_schedule contains researched calendar-dependent events. The runtime matches the rituals list only. Activate calendar observances after connecting a Varanasi Panchang or dated organizer schedule.",
   "rituals": [
     {
       "landmark_id": "kashi_vishwanath_temple",
@@ -86,6 +86,243 @@
         "tiered brass lamps",
         "offering trays",
         "reflections on the Ganga"
+      ]
+    },
+    {
+      "landmark_id": "assi_ghat",
+      "name": "Evening Ganga Aarti at Assi Ghat",
+      "solar_event": "sunset",
+      "start_offset_minutes": 0,
+      "end_offset_minutes": 75,
+      "elements": [
+        "brass lamps",
+        "conch",
+        "flower offerings",
+        "low riverside platforms"
+      ]
+    },
+    {
+      "landmark_id": "sheetla_ghat_dashashwamedh",
+      "name": "Evening Ganga Aarti at Sheetla Ghat",
+      "solar_event": "sunset",
+      "start_offset_minutes": 0,
+      "end_offset_minutes": 60,
+      "elements": [
+        "oil lamps",
+        "flower trays",
+        "stone landing by Sheetla shrine"
+      ]
+    },
+    {
+      "landmark_id": "rajendra_prasad_ghat",
+      "name": "Evening Ganga Aarti at Rajendra Prasad Ghat",
+      "solar_event": "sunset",
+      "start_offset_minutes": 0,
+      "end_offset_minutes": 60,
+      "elements": [
+        "small brass lamps",
+        "flower plates",
+        "open landing"
+      ]
+    },
+    {
+      "landmark_id": "kedar_ghat",
+      "name": "Evening Ganga Aarti at Kedar Ghat",
+      "solar_event": "sunset",
+      "start_offset_minutes": 0,
+      "end_offset_minutes": 60,
+      "elements": [
+        "small tiered lamp",
+        "brass water vessel",
+        "steep stone stairs"
+      ]
+    },
+    {
+      "landmark_id": "rajghat",
+      "name": "Evening Ganga Aarti at Raj Ghat",
+      "solar_event": "sunset",
+      "start_offset_minutes": 0,
+      "end_offset_minutes": 60,
+      "elements": [
+        "brass lamps",
+        "flower offerings",
+        "Malviya Bridge skyline"
+      ]
+    },
+    {
+      "landmark_id": "namo_ghat",
+      "name": "Evening Ganga Aarti at Namo Ghat",
+      "solar_event": "sunset",
+      "start_offset_minutes": 0,
+      "end_offset_minutes": 60,
+      "elements": [
+        "tiered lamps",
+        "offering trays",
+        "open promenade",
+        "folded-hands sculpture"
+      ],
+      "valid_from": "2025-09-17"
+    },
+    {
+      "landmark_id": "lalita_ghat",
+      "name": "Evening Ganga Aarti at Lalita Ghat",
+      "start": "18:00",
+      "end": "18:45",
+      "valid_from": "2026-03-19",
+      "elements": [
+        "brass aarti lamps",
+        "seven aligned officiant stations",
+        "flower trays",
+        "Bhairav Dwar river approach"
+      ]
+    },
+    {
+      "landmark_id": "sankat_mochan_temple",
+      "name": "Late Hanuman Aarti at Sankat Mochan",
+      "start": "21:30",
+      "end": "21:50",
+      "weekdays": [
+        "tuesday",
+        "saturday"
+      ],
+      "elements": [
+        "aarti lamp",
+        "vermilion",
+        "marigold garlands",
+        "brass offering tray"
+      ]
+    },
+    {
+      "landmark_id": "sankat_mochan_temple",
+      "name": "Late Hanuman Aarti at Sankat Mochan",
+      "start": "22:30",
+      "end": "22:50",
+      "weekdays": [
+        "tuesday",
+        "saturday"
+      ],
+      "elements": [
+        "aarti lamp",
+        "vermilion",
+        "marigold garlands",
+        "brass offering tray"
+      ]
+    }
+  ],
+  "clock_windows": "Fixed windows follow published routine schedules where possible. When only a start is published, the source notes identify the editorial duration. valid_from gates known newer programmes. Optional weekdays limit a recurring entry to those weekdays in local time.",
+  "observances_to_schedule": [
+    {
+      "landmark_id": "tulsi_ghat",
+      "name": "Nag Nathaiya Krishna Lila",
+      "calendar": "Kartik; confirm the annual organizer date and local performance start",
+      "elements": [
+        "kadamba branch",
+        "Kaliya effigy",
+        "flute",
+        "riverbank platform"
+      ]
+    },
+    {
+      "landmark_id": "prahlad_ghat",
+      "name": "Narasimha Lila",
+      "calendar": "Late evenings during the bright fortnight of Vaishakha; confirm the production dates and overnight cutoff",
+      "elements": [
+        "Narasimha tableau",
+        "oil lamps",
+        "shrine stage"
+      ]
+    },
+    {
+      "landmark_id": "chauki_ghat",
+      "name": "Nag Panchami offerings at the naga carvings",
+      "calendar": "Shravana Shukla Panchami; verify the local shrine schedule",
+      "elements": [
+        "stone naga carvings",
+        "peepal-tree platform",
+        "flower offerings"
+      ]
+    },
+    {
+      "landmark_id": "durga_temple_durgakund",
+      "name": "Sawan Tuesday Durga fair",
+      "calendar": "Tuesdays during Shravana; requires a local lunar-month check",
+      "elements": [
+        "red temple frontage",
+        "flower trays",
+        "offering stalls"
+      ]
+    },
+    {
+      "landmark_id": "durga_ghat",
+      "name": "Brahmacharini darshan during Navaratri",
+      "calendar": "Navadurga circuit; confirm the date for Brahmacharini darshan locally",
+      "elements": [
+        "Brahmacharini emblem",
+        "prayer beads",
+        "stone stairs",
+        "flowers"
+      ]
+    },
+    {
+      "landmark_id": "mangala_gauri_ghat",
+      "name": "Mangala Gauri darshan on the Gauri circuit",
+      "calendar": "Chaitra Navaratri; confirm the shrine day and programme locally",
+      "elements": [
+        "shrine doorway",
+        "flower offerings",
+        "oil lamps"
+      ]
+    },
+    {
+      "landmark_id": "panchganga_ghat",
+      "name": "Kartik river lamps",
+      "calendar": "Kartik; organizer or local temple calendar for the chosen evening",
+      "elements": [
+        "small oil lamps",
+        "stone shrine chambers",
+        "river reflections"
+      ]
+    },
+    {
+      "landmark_id": "lolark_kund",
+      "name": "Lolark Shashthi",
+      "calendar": "Bhadrapada Shukla Shashthi; resolve the local tithi and notice",
+      "elements": [
+        "sun disc",
+        "stepped tank",
+        "offering vessels",
+        "water reflections"
+      ]
+    },
+    {
+      "landmark_id": "dashashwamedh_ghat",
+      "name": "Dev Deepawali riverfront lamps",
+      "calendar": "Kartik Purnima; confirm annual scheduling and any venue changes",
+      "elements": [
+        "rows of earthen lamps",
+        "stone steps",
+        "reflected lights"
+      ]
+    },
+    {
+      "landmark_id": "kashi_vishwanath_temple",
+      "name": "Sawan Monday Shringar",
+      "calendar": "Monday within local Shravana, with the form and schedule confirmed by the Trust",
+      "elements": [
+        "flower adornment",
+        "Shivling",
+        "bilva leaves"
+      ]
+    },
+    {
+      "landmark_id": "adi_keshav_ghat",
+      "name": "Vamana Jayanti at the confluence shrine",
+      "calendar": "Bhadrapada Shukla Dwadashi according to the site study; verify the year’s temple programme",
+      "elements": [
+        "conch",
+        "tulsi",
+        "lotus",
+        "confluence steps"
       ]
     }
   ]

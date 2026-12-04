@@ -1,0 +1,135 @@
+VARANASI DEVOTIONAL AND RITUAL RESEARCH
+4 December 2026, Asia/Kolkata
+
+Scope and matching
+The current landmark catalog has 172 entries, including the 84 traditional riverfront names. This pass expands deity coverage from 19 to 60 places and from 20 to 71 pairs.
+Only supported place associations were added. A broader riverfront or neighborhood reference is identified as such. Forms are visual composition choices and can be shrine-inspired, traditional, or symbolic. Festival iconography in a deity option does not trigger the festival itself.
+Vishnu’s confluence option with the existing deity ID vishnu_adi_keshav now belongs to adi_keshav_ghat. The standalone Adi Keshav Temple keeps its option. Northern Rajghat gets a local Maa Ganga entry. Lalita keeps Lalita Devi and Pashupatinath and gains Maa Ganga. Both Sheetla entries and the two Ganga Mahal names stay geographically distinct.
+Jain Ghat’s associated figure is Suparshvanatha in Jain tradition. The Hindu devotional catalog does not add a Hindu deity for that site. Generic scenes may still use the application’s existing unlinked Varanasi devotional fallback. The catalog also avoids assigning deities to historic Ghats Jalasen and Khirki, which were consolidated into Gangadwar.
+The day-of-week arrays are preference signals. New place associations have no default weekday preference without evidence specific to that shrine. A deity entry is never a schedule.
+Rituals increase from 8 to 17 active records. The existing JSON remains the source for runtime matching. The 11 researched calendar-dependent examples are stored separately in that file and await Panchang or organizer-date support.
+Sunset windows at the smaller city-listed ghats are scene eligibility estimates based on the portal’s evening description. These are not independently confirmed minute-by-minute schedules. The first night at Lalita supplies the baseline clock window. Recent floods show that ceremonies can move; the app does not infer live access or relocation. The Vishwanath notification and booking pages differ on midday Bhog timing. This catalog retains the notification’s 11:30–12:30 IST scene window. Sankat Mochan’s visitor page also lists a midnight observation within the late Tuesday/Saturday programme. That cross-date slot remains outside the runtime catalog.
+Tulsi Ghat evening-aarti sources disagree. A 2020 INTACH report describes an evening aarti, while a recent local first-hand guide describes local prayers rather than a regular major public aarti. The Tulsi Krishna Lila is recorded as a dated observance only. For Panchganga, the heritage study documents aarti, but this pass did not confirm a current recurring organizer timetable.
+
+Source key
+S18 | Rana P. B. Singh, The Ganga Ghats, Varanasi: The Riverfront Landscapes, revised 2018. Numbers refer to chapter pages. https://www.academia.edu/35556038/
+INTACH | NMCG-sponsored cultural documentation of Varanasi. https://intangibleheritage.intach.org/cultural-documentation-of-river-ganga-from-gaumukh-to-gangasagar-varanasi-district/
+INTACH20 | INTACH Ganga Project report, ghat rituals. https://gyanganga.ai/admin/fileupload/Varanasi%20-%20Ganga%20Project%20NMCG%202020%20%28with%20additions%29.pdf#page=174
+TULSI_LOCAL | Local account of prayers, festivals and absence of a major daily ceremony at Tulsi Ghat. https://ayodhyavaranasitours.com/temples/varanasi/tulsi-ghat
+JANKI | Kashi official Janki Ghat profile. https://kashi.gov.in/listing-details/janki-ghat
+NEPALI | Kashi official Nepali Ghat profile. https://www.darshan.kashi.gov.in/listing-details/nepali-ghat
+VISHAL | Kashi official Vishalakshi shrine profile. https://www.darshan.kashi.gov.in/listing-details/vishalakshi-devi-temple
+GANESH | Kashi official Amrit Vinayak temple and Ganesh Ghat profile. https://kashi.gov.in/listing-details/ganesh-ghat
+DURGA | Kashi official Durga Ghat profile. https://kashi.gov.in/listing-details/durga-ghat
+DURGAKUND | Singh and Ranade, research on sacred heritage zones and local weekly ritual. https://www.iieta.org/download/file/fid/159552#page=3
+PRAHLAD | Kashi official Prahlad Ghat profile identifies the Narasimha shrines. https://kashi.gov.in/listing-details/prahlad-ghat
+PANCH | Kashi official Panchganga profile on its sacred waters and observances. https://kashi.gov.in/listing-details/panchganga-ghat
+BINDU | Kashi official Bindu Madhav profile. https://www.darshan.kashi.gov.in/listing-details/bindu-madhav-temple
+GANGA_MAHAL | Kashi official profile identifies the Radha–Krishna temple at the Gwalior/Sankatha palace. https://kashi.gov.in/listing-details/ganga-mahal-ghat
+DISTRICT | Varanasi district temple directory. https://varanasi.nic.in/temples-of-importance/
+DIV17 | Rana P. B. Singh, inventory of Kashi divinities, including Tripurabhairavi. https://gurujnanam.org/wp-content/uploads/2020/01/546.17-SinghRanaP.B.2017.Banaras-.pdf#page=51
+BHAIRAV | Kaal Bhairav shrine’s account of the Ashta Bhairav circuit. Ruru is documented above the Hanuman–Karnataka stretch, and shrine address descriptions vary. https://kashikotwal.com/en/ashta-bhairav/
+ADI | Incredible India on Adi Keshav and the confluence. https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi/adi-keshav-temple
+ANNA | Incredible India on Annapurna’s ladle and vessel as iconographic cues. https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi/maa-annapurna-temple
+GANART | National Museum, Ganga with a makara and kalasha. https://museumsofindia.gov.in/repository/record/nat_del-l-2-178
+RAMART | Allahabad Museum, Ram, Sita and Luxman. https://www.museumsofindia.gov.in/repository/record/alh_ald-AM-MIN-626-1759
+SKANDA | Met, Karttikeya on his peacock mount. https://www.metmuseum.org/art/collection/search/39341
+SHEETLA | Cleveland Museum of Art, Sheetaladevi Kalighat painting. https://www.clevelandart.org/art/2003.157.a
+MATRIKA | LACMA, Seven Mother Goddesses, including Varahi. https://collections.lacma.org/object/29738
+ICON | Met educator’s guide to traditional iconography. https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_South_and_Southeast_Asia_A_Resource_for_Educators.pdf#page=37
+SOLAR | Malville and Singh, Sun Temples of Varanasi. https://gurujnanam.org/wp-content/uploads/2019/07/Sun_Temples_of_Varanasi_India.pdf
+NAV | Kashi cultural geography and goddess circuits. https://culturalheritageofvaranasi.com/about_varanasi/kashi-shivas-family-bhairavas-devis-and-ganesha/
+CITY_AARTI | Kashi official river aarti page names Assi, Rajendra Prasad, Raj and Kedar and describes the general evening timing. https://kashi.gov.in/listing-details/ganga-aarti?trk=public_post_main-feed-card-text&type=mobile
+ASSI | Kashi official Assi profile describes the evening aarti and the distinct dawn program. https://kashi.gov.in/listing-details/assi-ghat
+GSN | Ganga Seva Nidhi, Dashashwamedh sunrise yajna and evening aarti. https://gangasevanidhi.in/about/religious_spiritual_programs
+SHEET26 | March 2026 local reporting cites the Temple Trust CEO and names the established daily Sheetla (old Dashashwamedh) platform. https://timesofindia.indiatimes.com/city/varanasi/now-ganga-aarti-to-be-performed-at-lalita-ghat-too-from-chaitra-navratri/articleshow/129352369.cms
+LAL26 | Press Trust of India, Trust announces its Lalita daily evening service beginning 19 March 2026. https://www.newsdrum.in/national/kashi-vishwanath-temple-trust-to-begin-ganga-aarti-at-varanasis-lalita-ghat-from-thursday-11225969
+LAL_TIME | Amar Ujala, first Lalita service announced for 18:00 and 45 minutes. https://www.amarujala.com/uttar-pradesh/varanasi/first-ganga-aarti-of-kashi-vishwanath-temple-will-begin-at-6-o-clock-in-varanasi-at-lalita-ghat-2026-03-19
+NAMO25 | Times of India report of inaugural Namo Ghat aarti after sunset on 17 September 2025. https://timesofindia.indiatimes.com/city/varanasi/namo-ghat-kashis-4th-ghat-to-have-ganga-aarti/articleshow/123983731.cms
+NAMO_CIIL | Central Institute of Indian Languages, participant account and photograph of an evening aarti at Namo Ghat. https://test.ciil.org/announcements/Newsletter_KTS_4_7.pdf#page=4
+HAN_AARTI | Sankat Mochan visitor guidance lists the Tuesday and Saturday late times. https://sankatmochanmandirvaranasi.com/visitor-information/
+KV | Trust notices for regular aarti and special-date schedule changes. https://www.shrikashivishwanath.org/notification
+KV_BOOKING | Trust daily and booking timetable with a different midday Bhog window. https://shrikashivishwanath.org/general/daily_schedule
+NAG | Incredible India, Nag Nathaiya at Tulsi Ghat. https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/nag-nathaiya-leela-varanasi
+FAIRS | Rana P. B. Singh and Pravin S. Rana, Kashi: Important Fairs and Festivals. https://culturalheritageofvaranasi.com/about_varanasi/kashi-important-fairs-and-festivals/
+DEV | Incredible India on Dev Deepawali at Kartik Purnima. https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/illuminating-the-eternal-spirit-of-kashi
+LOLARK26 | Local reporting on the 2026 Lolark Shashthi observance. https://www.jagran.com/uttar-pradesh/varanasi-city-lolarak-chhath-2026-rare-yog-for-child-blessings-in-varanasi-40374591.html
+SAWAN26 | Local reporting on the varying Sawan Monday Vishwanath forms. https://www.jagran.com/uttar-pradesh/varanasi-city-kashi-vishwanath-sawan-darshan-unique-forms-each-monday-40317047.html
+
+New and revised deity links
+- Adi Keshav Ghat (adi_keshav_ghat) | Vishnu. Adi Keshav of the confluence steps. Evidence: S18 67–68; ADI.
+- Tulsi Ghat (tulsi_ghat) | Hanuman. The Hanuman shrine attached to the Tulsidas heritage precinct above Tulsi Ghat. Evidence: S18 16–17; INTACH.
+- Tulsi Ghat (tulsi_ghat) | Krishna. Kaliya-damana tradition associated with the annual Nag Nathaiya at Tulsi Ghat. Evidence: NAG; INTACH; S18 16–17.
+- Janaki (Janki) Ghat (janaki_ghat) | Sita. Janaki, whose shrine was endowed by Rani Kunvar of Sursand. Evidence: JANKI; S18 18; RAMART.
+- Mata Anandamayi Ghat (mata_anandamayi_ghat) | Annapurna. Annapurna of the Anandamayi Ashram precinct. Evidence: S18 18–19; ANNA.
+- Vaccharaja (Bachraj) Ghat (vaccharaja_ghat) | Maa Ganga. River goddess depicted on a makara in the shrine precinct above Vaccharaja. Evidence: S18 18–19; GANART.
+- Panchkota Ghat (panchkota_ghat) | Kali. Kali of the garden shrine within the Panchkota estate compound. Evidence: S18 20–21; ICON.
+- Niranjani Ghat (niranjani_ghat) | Karttikeya. Skanda of the Niranjani Akhara shrine precinct. Evidence: S18 22–23; SKANDA.
+- Hanuman Ghat (hanuman_ghat) | Hanuman. Hanuman of the upper shrine district adjoining Rameshwar and the Juna Akhara. Evidence: S18 24–25.
+- Hanuman Ghat (hanuman_ghat) | Shiva. Rameshwar of the Hanuman Ghat shrine district. Evidence: S18 24–25.
+- Prachin Hanuman Ghat (prachin_hanuman_ghat) | Shiva. Hanumadishwar, the Shiva-linga tradition of the older Hanuman stretch. Evidence: S18 24–25.
+- Karnataka (Mysore) Ghat (karnataka_ghat) | Ruru Bhairav. One of the eight guardian Bhairavas, whose small shrine is documented near the Karnataka–Hanuman frontage. Evidence: S18 24–25; BHAIRAV.
+- Harishchandra Ghat (harishchandra_ghat) | Shiva. Harishchandreshwar of the upper shrine approach beside Harishchandra Ghat. Evidence: S18 24–25.
+- Kshemeshwar (Someshwar) Ghat (kshemeshwar_ghat) | Shiva. The Kshemeshwar Shiva shrine above the steps. Evidence: S18 26.
+- Narada Ghat (narada_ghat) | Shiva. Naradeshwar, the lingam associated by local tradition with the sage Narada. Evidence: S18 27–28.
+- Raja Ghat (Amrit Rao Ghat) (raja_ghat_amrit_rao) | Annapurna. Annapurna of the math adjoining Amrit Rao’s palace stairway. Evidence: S18 28–30; ANNA.
+- Sarveshwar Ghat (sarveshwar_ghat) | Shiva. Sarveshwar of the shrine district above the ghat. Evidence: S18 30.
+- Chausatthi Ghat (chausatthi_ghat) | Chausatthi Devi. Goddess of the Chausatthi shrine and Kashi’s sixty-four Yogini tradition. Evidence: S18 30–31.
+- Sheetla Ghat (Dashashwamedh precinct) (sheetla_ghat_dashashwamedh) | Sheetla Mata. Sheetla of the flat-roofed shrine beside Dashashwamedh. Evidence: S18 35; SHEETLA.
+- Tripura Bhairavi Ghat (tripura_bhairavi_ghat) | Tripura Bhairavi. The goddess for whom the central river stretch is named. Evidence: S18 42; DIV17.
+- Tripura Bhairavi Ghat (tripura_bhairavi_ghat) | Adi Varahi. Boar-headed goddess of the Varahi shrine vicinity on the southern part of the Tripura Bhairavi stretch. Evidence: S18 42; MATRIKA.
+- Mir Ghat (mir_ghat) | Vishalakshi Devi. The wide-eyed goddess of the Mir Ghat Shakti shrine approach. Evidence: VISHAL; S18 42–43.
+- Nepali Ghat (nepali_ghat) | Shiva. Pashupatinath above the Nepali Ghat staircase. Evidence: S18 43–44; NEPALI.
+- Lalita Ghat (lalita_ghat) | Maa Ganga. River goddess of the historically recorded makara niche and the modern Lalita riverfront devotion. Evidence: S18 43–45; GANART; LAL26.
+- Manikarnika Ghat (manikarnika_ghat) | Shiva. Tarakeshwar of the temple by the Manikarnika steps. Evidence: S18 46–50.
+- Manikarnika Ghat (manikarnika_ghat) | Vishnu. Vishnu associated with the Charan Paduka and Chakrapushkarini Kund. Evidence: S18 46–49.
+- Sankatha Ghat (sankatha_ghat) | Sankatha Devi. The goddess honored at the shrine district above Sankatha Ghat. Evidence: S18 50–53; DISTRICT.
+- Ganga Mahal Ghat II (Sankatha) (ganga_mahal_sankatha_ghat) | Radha and Krishna. The Radha–Krishna shrine within Ganga Mahal II, beside Sankatha. Evidence: S18 52–53; GANGA_MAHAL.
+- Bhonsala (Bhonshala) Ghat (bhonsala_ghat) | Lakshmi and Narayan. The Vaishnava pair whose temple belongs to the Nagpur estate frontage. Evidence: S18 52–54; ICON.
+- Naya Ghat (Agnishwar) (naya_ghat_agnishwar) | Shiva. Agnishwar of the Patni Tola temple and Agni Tirtha tradition. Evidence: S18 54.
+- Ganesha (Ganesh) Ghat (ganesha_ghat) | Ganesha. Amrit Vinayak, the shrine from which Ganesh Ghat takes its name. Evidence: GANESH; ICON; S18 54–55.
+- Rama (Ram) Ghat (rama_ghat) | Rama. Rama of the Panchayatana temple precinct above Rama Ghat. Evidence: S18 55; RAMART.
+- Jatar (Jatara) Ghat (jatar_ghat) | Lakshmi and Narayan. The Lakshmi Narayan temple associated with the Jatar estate building. Evidence: S18 55–56; ICON.
+- Mangala Gauri (Balaji) Ghat (mangala_gauri_ghat) | Mangala Gauri. The auspicious form of Gauri honored in the upper temple precinct. Evidence: S18 56–57; FAIRS.
+- Mangala Gauri (Balaji) Ghat (mangala_gauri_ghat) | Surya. Mayukh Aditya of the local solar shrine circuit. Evidence: S18 56–57; SOLAR.
+- Veni Madhav (Bindu Madhav) Ghat (veni_madhav_ghat) | Vishnu. Bindu Madhav of the shrine above the wider Veni Madhav–Panchganga stretch. Evidence: S18 57–58; BINDU.
+- Panchganga Ghat (panchganga_ghat) | Maa Ganga. River goddess of the Panchganga sacred waters and river-shrine tradition. Evidence: S18 57–60; PANCH; GANART.
+- Durga Ghat (Brahmacharini) (durga_ghat) | Brahmacharini Durga. The Durga form worshipped above Durga Ghat, separate from the Durgakund shrine. Evidence: S18 60–61; DURGA; NAV.
+- Brahma Ghat (brahma_ghat) | Brahma. Brahma of the river-step image and the ghat’s fourfold stair symbolism. Evidence: S18 61; ICON.
+- Brahma Ghat (brahma_ghat) | Shiva. Brahmeshwar of the separate Shiva shrine approach above Brahma Ghat. Evidence: S18 61.
+- Adi Sheetla Ghat (adi_sheetla_ghat) | Sheetla Mata. Sheetla of the old northern shrine beside Bundi Parakota. Evidence: S18 61–62; SHEETLA.
+- Hanumangarhi Ghat (hanumangarhi_ghat) | Hanuman. Hanuman of the Mahatyagi Ashram precinct and its Ayodhya association. Evidence: S18 62.
+- Gai (Gaya) Ghat (gai_ghat) | Samhara Bhairav. A guardian Bhairava within the shrine district above Gai Ghat. Evidence: S18 62–63; BHAIRAV.
+- Badri Narayan Ghat (badri_narayan_ghat) | Vishnu. Badri Narayan, the Banaras shrine recalling the Himalayan Badrinath tradition. Evidence: S18 63; ICON.
+- Trilochan (Trilochana) Ghat (trilochan_ghat) | Shiva. Trilochaneshwar, the three-eyed Shiva whose temple gives the ghat its name. Evidence: S18 63–64; ICON.
+- Nandeshwar (Nandu) Ghat (nandeshwar_ghat) | Shiva. Nandishwar of the upper temple and stairway shrine group. Evidence: S18 64–65.
+- Prahlad (Prahalada) Ghat (prahlad_ghat) | Narasimha. The lion-headed Vishnu form honored in the shrine and lila tradition of Prahlad Ghat. Evidence: PRAHLAD; FAIRS; S18 66; ICON.
+- Rajghat Riverfront (rajghat) | Maa Ganga. River goddess honored at Raj Ghat near Malviya Bridge. Evidence: CITY_AARTI; GANART.
+- Rajendra Prasad Ghat (rajendra_prasad_ghat) | Maa Ganga. The river goddess in the local river devotion of Rajendra Prasad Ghat. Evidence: CITY_AARTI; GANART.
+- Kedar Ghat and Temple Approach (kedar_ghat) | Maa Ganga. The river goddess honored alongside the river-water pilgrimage of the Kedar approach. Evidence: CITY_AARTI; S18 25–26; GANART.
+- Sheetla Ghat (Dashashwamedh precinct) (sheetla_ghat_dashashwamedh) | Maa Ganga. The river goddess associated with the central Sheetla ghat’s distinct river worship. Evidence: S18 35; SHEET26; GANART.
+- Namo Ghat (namo_ghat) | Maa Ganga. The river goddess honored at the modern Khidkiya/Namo waterfront. Evidence: NAMO25; GANART.
+
+New recurring ritual rules
+- Evening Ganga Aarti at Assi Ghat (assi_ghat) | sunset +0 to +75 minutes. Separate from the dawn Subah-e-Banaras program. Evidence: ASSI; CITY_AARTI.
+- Evening Ganga Aarti at Sheetla Ghat (sheetla_ghat_dashashwamedh) | sunset +0 to +60 minutes. Central Sheetla (old Dashashwamedh) only. Adi Sheetla has a separate landmark ID. Evidence: S18 35; SHEET26.
+- Evening Ganga Aarti at Rajendra Prasad Ghat (rajendra_prasad_ghat) | sunset +0 to +60 minutes. The city portal names this smaller river ritual independently of the main Dashashwamedh ceremony. Evidence: CITY_AARTI.
+- Evening Ganga Aarti at Kedar Ghat (kedar_ghat) | sunset +0 to +60 minutes. The official city portal names the ghat. Use the river landing, separate from the Shiva shrine rites. Evidence: CITY_AARTI.
+- Evening Ganga Aarti at Raj Ghat (rajghat) | sunset +0 to +60 minutes. Use the northern Rajghat landmark. The central Amrit Rao Raja Ghat is a distinct registered location. Evidence: CITY_AARTI.
+- Evening Ganga Aarti at Namo Ghat (namo_ghat) | sunset +0 to +60 minutes, from 2025-09-17. The first reported ceremony was after sunset on 17 September 2025. A later government-institute account confirms a ceremony there. Evidence: NAMO25; NAMO_CIIL.
+- Evening Ganga Aarti at Lalita Ghat (lalita_ghat) | 18:00–18:45 IST, from 2026-03-19. The Temple Trust’s March 2026 launch window at the Bhairav Dwar river approach. Use as a published baseline subject to event, season and venue changes. Evidence: LAL26; LAL_TIME.
+- Late Hanuman Aarti at Sankat Mochan (sankat_mochan_temple) | 21:30–21:50 IST, tuesday, saturday. Visitor guidance gives the start hour. The 20-minute scene window is editorial. The same page has ambiguous ordinary-day entries. Evidence: HAN_AARTI.
+- Late Hanuman Aarti at Sankat Mochan (sankat_mochan_temple) | 22:30–22:50 IST, tuesday, saturday. Visitor guidance gives the start hour. The 20-minute scene window is editorial. The same page has ambiguous ordinary-day entries. Evidence: HAN_AARTI.
+
+Calendar-dependent or irregular observances awaiting activation
+- Nag Nathaiya Krishna Lila (tulsi_ghat) | Kartik; confirm the annual organizer date and local performance start. Evidence: NAG; INTACH; S18 16–17.
+- Narasimha Lila (prahlad_ghat) | Late evenings during the bright fortnight of Vaishakha; confirm the production dates and overnight cutoff. Evidence: PRAHLAD; FAIRS.
+- Nag Panchami offerings at the naga carvings (chauki_ghat) | Shravana Shukla Panchami; verify the local shrine schedule. Evidence: S18 26.
+- Sawan Tuesday Durga fair (durga_temple_durgakund) | Tuesdays during Shravana; requires a local lunar-month check. Evidence: FAIRS; DURGAKUND.
+- Brahmacharini darshan during Navaratri (durga_ghat) | Navadurga circuit; confirm the date for Brahmacharini darshan locally. Evidence: S18 60–61; DURGA; NAV.
+- Mangala Gauri darshan on the Gauri circuit (mangala_gauri_ghat) | Chaitra Navaratri; confirm the shrine day and programme locally. Evidence: S18 56–57; FAIRS.
+- Kartik river lamps (panchganga_ghat) | Kartik; organizer or local temple calendar for the chosen evening. Evidence: S18 57–60; INTACH; DEV.
+- Lolark Shashthi (lolark_kund) | Bhadrapada Shukla Shashthi; resolve the local tithi and notice. Evidence: FAIRS; LOLARK26.
+- Dev Deepawali riverfront lamps (dashashwamedh_ghat) | Kartik Purnima; confirm annual scheduling and any venue changes. Evidence: DEV; GSN.
+- Sawan Monday Shringar (kashi_vishwanath_temple) | Monday within local Shravana, with the form and schedule confirmed by the Trust. Evidence: SAWAN26; KV.
+- Vamana Jayanti at the confluence shrine (adi_keshav_ghat) | Bhadrapada Shukla Dwadashi according to the site study; verify the year’s temple programme. Evidence: S18 67–68; ADI.

@@ -1,0 +1,711 @@
+VARANASI | THE 84 TRADITIONAL GHATS
+Coverage, primary evidence and scene-ranking methodology
+Research checked 4 December 2026 (IST)
+
+COVERAGE
+The numbered register follows the UNESCO tentative nomination and Varanasi Smart City directory, from Assi to Adi Keshav. The application catalog now has 172 landmarks overall. This pass revises 16 existing historic-register records and adds 68 entries. Existing IDs are retained, including the compound Chet Singh entry. Namo (Khidkiya) Ghat and Sant Ravidas Ghat and Park are separate existing locations outside this 84-name basis.
+
+Name reconciliation. UNESCO and Smart City place Prabhu before Panchkota. Singh’s historical inventory orders them the other way. For those two neighboring locations, the application descriptions use the shared local segment rather than claim a precise walking order. The register includes three Naya/Phuta names, resolved as the Mir stretch, Agnishwar stretch, and Prahlad stretch. It also distinguishes the two Ganga Mahal ghats, two Sheetla ghats, Lal and Lali, and northern Rajghat and central Raja Ghat. Nepali Mandir and Adi Keshav Temple are separate existing temple landmarks overlooking their corresponding ghat areas.
+
+Modern consolidation. Jalasen and Khirki are separate historic register names on the frontage incorporated into Gangadwar Ghat with the Vishwanath corridor. They are coded as historical_ghat with a description of the modern setting and conservative generic suitability. Preserve the distinction between historic Khirki and Namo’s Khidkiya name. A sum of traditional names is consequently different from a present-day count of separately intact stairways.
+
+HOW TO READ THE WEIGHTS
+Time scores are authored 0–1 scene-suitability estimates in local time. As a practical scale, 0.90–1.00 means especially strong fit; 0.75–0.89 means strong; 0.55–0.74 means usable; below 0.55 is a weak or contextual fit. Night is scored conservatively for quiet residential, monastic and small landing segments. Documented daily observances support higher scores at Assi and Dashashwamedh. Heritage visibility, regular use, public riverfront character and respectful depiction govern other differences.
+Google Popular Times displays opt-in visit patterns where Google has enough visit data. A consistent hour-by-hour dataset for the whole register could not be verified for this pass. The time weights are neither Google measurements nor a forecast of crowds, flood levels, boat operations or access. See GOOGLE, I26 and PARL26 below. Check organizer and civic notices for date-sensitive use.
+Emotion weights use the project’s GoEmotions labels, independently on 0–1 scales. They express scene affinity, not surveyed emotions or probability. Curiosity supports archaeology, historical trades, uncommon carvings or aliases. Admiration supports architecture and artisan detail. Gratitude is strong at documented sacred approaches. Grief, sadness and caring are strong at funeral grounds. Pride links to civic or architectural heritage; excitement and joy are reserved for well-grounded social or public ritual contexts. Each entry’s cultural anchors and rationale below explain the numerical choices.
+Keywords represent identifiers, well-attested aliases, patronage, iconography, terrain and documented uses. Underscores become spaces in the live ranker. Full names and short names support different keyword extraction paths. The app keeps its existing 40 keyword, 30 emotion and 30 time ranking. A date-specific festival tag is an association, not a trigger or current date claim.
+
+SOURCE KEY
+U84 | Permanent Delegation of India, Iconic Riverfront of the Historic City of Varanasi, UNESCO Tentative List. https://whc.unesco.org/en/tentativelists/6526/
+SMART | Varanasi Smart City, Ghats directory. https://varanasismartcity.gov.in/about/ghats
+S18 | Rana P. B. Singh, The Ganga Ghats, Varanasi: The Riverfront Landscapes, revised 2018. Figures after the code indicate chapter pages. https://www.academia.edu/35556038/
+R23 | Rana P. B. Singh and Pravin S. Rana, The Riverfrontscapes of Varanasi, EdA 10(2), 2023, pp. 244–269. https://www.aracneeditrice.eu/anteprime/9791221805376.pdf
+KASHI | Destination profiles and riverfront gallery, Kashi official portal. https://www.darshan.kashi.gov.in/listing/ghats
+NMCG | Indian Institute of Public Administration and Namami Gange, Navigating the Ghats of Varanasi, 2024. https://gyanganga.ai/admin/fileupload/Varanasi%20Ghats%20Book%20%28Final%29.pdf#page=1
+LOCAL | Rajnish Mishra, Ghats of Varanasi, local perspective and photographic essay. https://rajnishmishravns.wordpress.com/2014/02/19/varanasi-ghatscape/
+INTACH | NMCG-sponsored cultural documentation of Varanasi, including Subah-e-Banaras, the Tulsi Ghat Krishna lila, Kartik bathing and the boatmen’s riverfront. https://intangibleheritage.intach.org/cultural-documentation-of-river-ganga-from-gaumukh-to-gangasagar-varanasi-district/
+ASSI | Subah-e-Banaras organizer account of its Assi morning programme. https://subahebanaras.net/about/
+GSN | Ganga Seva Nidhi’s own account of sunrise yajna and after-sunset aarti at Dashashwamedh. https://gangasevanidhi.in/about/religious_spiritual_programs
+JANKI | Kashi public profile for Janki Ghat. https://kashi.gov.in/listing-details/janki-ghat
+KEDAR | Kashi public profile for Kedar Ghat. https://kashi.gov.in/listing-details/kedar-ghat
+HCP | Vishwanath Dham, the corridor designer’s project description. https://hcp.co.in/urbanism/24
+BINDU | Kashi public profile for the present Bindu Madhav shrine. https://www.darshan.kashi.gov.in/listing-details/bindu-madhav-temple
+ADI | Incredible India profile of Adi Keshav Temple and the confluence. https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi/adi-keshav-temple
+PARL26 | Lok Sabha response of 9 March 2026 on Manikarnika restoration. https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2723_TN8LF8.pdf
+I26 | The Indian Express, August 2026 field reporting on flooded ghats, temporary ceremony changes and disrupted boat operations. https://indianexpress.com/article/cities/lucknow/varanasi-ganga-rising-water-ghats-submerged-cremations-rooftops-10843092/
+NEWS82 | Dalimss News, 4 November 2026 reporting on post-flood silt clearance at Prahlad Ghat. https://dalimss.news/articles/varanasi-ghat-cleaning-silt-access-nov4-2026
+GOOGLE | Google’s explanation of Popular Times coverage and data collection. https://support.google.com/business/answer/6263531
+
+RECORD-BY-RECORD EVIDENCE
+01. Assi Ghat (assi_ghat)
+    Assi, at the southern end of the traditional west-bank sequence. Broad stone steps open into a riverfront plaza with boat landings and a performance platform. The Subah-e-Banaras dawn programme brings conch, Vedic recitation, music and yoga to the river. Assi is one of the five principal river pilgrimage stops.
+    Time fit: morning 0.99, afternoon 0.53, evening 0.86, night 0.34.
+    Emotion fit: gratitude 0.91, joy 0.88, relief 0.85, admiration 0.84.
+    Time basis: The organizer places the morning programme near sunrise. The open plaza also works in evening light.
+    Emotion basis: Gratitude follows the dawn aarti, joy the shared music and yoga, relief the open river space, and admiration the ceremonial setting.
+    Evidence: S18 13–15; ASSI; INTACH; U84.
+
+02. Ganga Mahal Ghat I (Assi) (ganga_mahal_assi_ghat)
+    South riverfront, between Assi and Rivan. A palace frontage marks the first Ganga Mahal north of Assi. Stone steps separate it from the Assi plaza, and Rajput and local design details read clearly from the river. Its palace scale contrasts with the open steps just to the south.
+    Time fit: morning 0.87, afternoon 0.79, evening 0.69, night 0.18.
+    Emotion fit: admiration 0.89, curiosity 0.85, pride 0.66.
+    Time basis: Daylight reveals the palace facade. A reported 2017 cultural programme is historical evidence, not a current nightly schedule.
+    Emotion basis: The palace front supports admiration, its Assi estate history curiosity, and the documented architectural mixture pride.
+    Evidence: S18 15–16; U84.
+
+03. Rivan (Rewa) Ghat (rivan_ghat)
+    South riverfront, between Ganga Mahal I and Tulsi. A royal insignia identifies the Rewa palace gate above the steps. Pillared porches and a separate auxiliary building distinguish the frontage. The later use of the property as student accommodation links the old estate to Banaras’s music and performing-arts education.
+    Time fit: morning 0.85, afternoon 0.80, evening 0.68, night 0.17.
+    Emotion fit: admiration 0.86, curiosity 0.89, pride 0.65.
+    Time basis: The entrance and porches favor daylight. Accommodation history does not establish public interior access.
+    Emotion basis: The insignia and change of use support curiosity, the porches admiration, and the music-education connection pride.
+    Evidence: S18 15–16; LOCAL; U84.
+
+04. Tulsi Ghat (tulsi_ghat)
+    Tulsi–Bhadaini waterfront, between Rivan and Bhadaini. Stone steps lead up to the Tulsidas memorial and the adjoining akhara. Local tradition connects Tulsidas and a small Hanuman shrine to this stretch. The annual Nag Nathaiya performance uses the river for the Krishna and Kaliya episode during Kartik.
+    Time fit: morning 0.92, afternoon 0.65, evening 0.82, night 0.29.
+    Emotion fit: admiration 0.87, curiosity 0.93, gratitude 0.83, excitement 0.74.
+    Time basis: Dawn supports the ordinary riverfront scene. The performance is seasonal, so the score never implies a daily show.
+    Emotion basis: The Tulsidas and wrestling associations support curiosity and gratitude, while the performance tradition supports excitement as a seasonal affinity.
+    Evidence: S18 16–17; INTACH; U84.
+
+05. Bhadaini Ghat (bhadaini_ghat)
+    Bhadaini waterfront, between Tulsi and Janaki. The historic Jalakal waterworks dominates this stretch, with pumping infrastructure and a brick river-facing incline above the steps. Its older sacred geography connects it to the Lolark area, while Lolark Kund sits uphill as a separate landmark.
+    Time fit: morning 0.90, afternoon 0.64, evening 0.63, night 0.14.
+    Emotion fit: curiosity 0.91, admiration 0.74, relief 0.67.
+    Time basis: Morning suits the less ceremonial riverbank scene. Daylight exposes the civic infrastructure.
+    Emotion basis: The change from older sacred geography to municipal waterworks favors curiosity. The open river edge is the basis for relief.
+    Evidence: S18 17–18; U84.
+
+06. Janaki (Janki) Ghat (janaki_ghat)
+    Southern waterfront, between Bhadaini and Mata Anandamayi. A quieter stone landing leads toward the shrine commemorating Janaki, another name for Sita. The ghat reflects the patronage of the Maharani of Sursand, who rebuilt this stretch in the nineteenth century. The small-scale frontage suits a devotional scene with the river still visible.
+    Time fit: morning 0.88, afternoon 0.66, evening 0.68, night 0.15.
+    Emotion fit: gratitude 0.84, relief 0.78, curiosity 0.78, admiration 0.75.
+    Time basis: Morning suits the modest shrine and landing. The time scores carry no claim about shrine hours.
+    Emotion basis: The Janaki shrine supports gratitude, the small-scale landing relief, and Sursand patronage curiosity.
+    Evidence: S18 18; JANKI; U84.
+
+07. Mata Anandamayi Ghat (mata_anandamayi_ghat)
+    Southern riverfront, between Janaki and Vaccharaja. The Anandamayi ashram and the Kanyapith above the steps give this frontage its identity. The ashram complex includes devotional spaces associated with Annapurna and Shiva and a hall for yajna. Seen from below, the institutions make a layered backdrop to the river landing.
+    Time fit: morning 0.86, afternoon 0.69, evening 0.67, night 0.16.
+    Emotion fit: gratitude 0.85, relief 0.81, admiration 0.79, curiosity 0.77.
+    Time basis: The ashram frontage is clearest by day. The catalog implies neither admission to the institutions nor a timed yajna.
+    Emotion basis: Ashram devotion and educational service support gratitude and admiration. The quieter frontage supports relief.
+    Evidence: S18 18–19; U84.
+
+08. Vaccharaja (Bachraj) Ghat (vaccharaja_ghat)
+    Southern riverfront, between Mata Anandamayi and Jain Ghat. Between the tall buildings and the river, the steps widen into platforms with small Shiva and Ganesha shrines. A local Ganga shrine represents the river goddess on a crocodile-like makara. The platforms offer a way to distinguish this ghat from the adjoining Jain landing.
+    Time fit: morning 0.88, afternoon 0.68, evening 0.67, night 0.17.
+    Emotion fit: curiosity 0.87, gratitude 0.82, admiration 0.81.
+    Time basis: Morning supports river bathing and shrine imagery. Daylight makes the small carvings more legible.
+    Emotion basis: A makara figure and the repeated platforms favor curiosity and admiration, with gratitude attached to the shrine context.
+    Evidence: S18 18–19; LOCAL; U84.
+
+09. Jain Ghat (jain_ghat)
+    Southern riverfront, between Vaccharaja and Nishadraj. The nineteenth-century Svetambara shrine above the landing honors Suparshvanatha, the seventh Jain Tirthankara. The steps were historically part of Vaccharaja and later acquired a separate name. The Jain temple association gives the river frontage a distinct religious and architectural context.
+    Time fit: morning 0.90, afternoon 0.71, evening 0.62, night 0.14.
+    Emotion fit: gratitude 0.88, curiosity 0.87, admiration 0.84, relief 0.75.
+    Time basis: Morning is the strongest devotional fit. Daylight is useful for the temple approach.
+    Emotion basis: The Tirthankara shrine supports gratitude. The separate Jain landing and its transition from Vaccharaja drive curiosity.
+    Evidence: S18 19; U84.
+
+10. Nishadraj Ghat (nishadraj_ghat)
+    Southern boatmen’s stretch, after Jain Ghat near Prabhu. Stone steps meet a working stretch of the river associated with the Nishad boatmen community. The local shrine commemorates Nishadraj, the boatman king who helps Rama cross in Ramayana tradition. Boats and their gear give a second visual anchor beyond the story.
+    Time fit: morning 0.94, afternoon 0.64, evening 0.77, night 0.22.
+    Emotion fit: curiosity 0.90, admiration 0.84, pride 0.80, relief 0.71.
+    Time basis: Morning and later light suit boats and the working landing. The Ramayana association is a tradition.
+    Emotion basis: The community and occupational history support pride, the working river curiosity, and the Ramayana association admiration.
+    Evidence: S18 19–20; LOCAL; INTACH; U84.
+
+11. Prabhu Ghat (prabhu_ghat)
+    Southern Shivala-area riverfront, close to Nishadraj and Panchkota. A modest stone landing joins the larger historic waterfront estates. Singh records an early-nineteenth-century association with the merchant Nirmal Kumar. Low platforms and mooring activity give the stretch a domestic scale beneath the larger riverfront buildings.
+    Time fit: morning 0.83, afternoon 0.63, evening 0.71, night 0.15.
+    Emotion fit: curiosity 0.77, relief 0.75, admiration 0.72.
+    Time basis: Morning and evening light suit the compact frontage. Historical evidence does not establish a regular public event.
+    Emotion basis: Relief fits the smaller landing. Merchant patronage and mooring uses support curiosity without the intensity of a major performance ghat.
+    Evidence: S18 21–22; U84.
+
+12. Panchkota Ghat (panchkota_ghat)
+    Southern Shivala-area riverfront, near Prabhu and Chet Singh. A walled palace and garden compound sits above the stone approach. The Panchkota estate of Bengal gave the ghat its name, and the compound has associations with Shiva and Kali shrines. The retaining wall and palace silhouette are the useful river-view features.
+    Time fit: morning 0.84, afternoon 0.81, evening 0.67, night 0.16.
+    Emotion fit: admiration 0.88, curiosity 0.87, pride 0.72.
+    Time basis: Daylight favors the outer architecture. The two adjoining ghats are ordered differently in some heritage surveys.
+    Emotion basis: Bengal’s estate patronage supports pride and curiosity, while the wall and river-facing palace silhouette favor admiration.
+    Evidence: S18 20–21; U84.
+
+13. Chet Singh Ghat and Fort Frontage (chet_singh_ghat_fort)
+    Shivala waterfront, between Panchkota and Niranjani. Fortified terraces, a monumental stair gateway and octagonal domed pavilions rise out of the river steps. The palace-fort is associated with the 1781 conflict between Chet Singh and the forces of Warren Hastings. Its fortification is legible in a wide view from the bank or river.
+    Time fit: morning 0.90, afternoon 0.86, evening 0.72, night 0.22.
+    Emotion fit: admiration 0.94, curiosity 0.91, pride 0.77, surprise 0.73.
+    Time basis: Architecture and the stepped gateway dominate by day. Scores carry no promise that the fort interior is open.
+    Emotion basis: The fort’s scale and gateway support admiration and surprise. The 1781 history adds curiosity and a local heritage affinity.
+    Evidence: S18 22–23; U84.
+
+14. Niranjani Ghat (niranjani_ghat)
+    Shivala estate stretch, between Chet Singh and Mahanirvani. Above the landing is the Niranjani Akhara, a Dashanami ascetic institution established on part of the old Chet Singh estate. Its compound includes a Karttikeya shrine and memorial footprints. The low steps below the monastery favor a restrained scene with the river and built frontage both visible.
+    Time fit: morning 0.86, afternoon 0.69, evening 0.65, night 0.15.
+    Emotion fit: curiosity 0.90, admiration 0.84, gratitude 0.78, relief 0.70.
+    Time basis: Daylight suits the akhara facade. Morning is an editorial devotional fit rather than a public program time.
+    Emotion basis: The specific Karttikeya shrine and ascetic institution support curiosity, and the footprints and shrines support gratitude.
+    Evidence: S18 22–23; U84.
+
+15. Mahanirvani Ghat (mahanirvani_ghat)
+    Shivala estate stretch, between Niranjani and Shivala. This riverfront belongs to the Mahanirvani akhara context on a former section of the Chet Singh estate. Singh records four small shrines within the monastic compound associated with Nepalese royal patronage. The framing is monastic stonework and a quieter reach beneath the estate frontage.
+    Time fit: morning 0.85, afternoon 0.65, evening 0.66, night 0.15.
+    Emotion fit: curiosity 0.87, admiration 0.84, relief 0.78, gratitude 0.74.
+    Time basis: Morning and soft evening suit the quiet frontage. Religious traditions here do not imply a publicly accessible courtyard.
+    Emotion basis: The shared estate and Nepalese patronage favor curiosity. Monastic quiet supports relief and restrained gratitude.
+    Evidence: S18 23; U84.
+
+16. Shivala Ghat (shivala_ghat)
+    Below Shivala, between Mahanirvani and Gularia. The steps sit beneath a former royal riverfront that once covered several of today’s named ghats. The nearby palace and Shiva-temple association of the Nepalese ruler Sanjay Vikram Shah and the Brahmendra Math reflect the quarter’s different strands of patronage.
+    Time fit: morning 0.89, afternoon 0.75, evening 0.76, night 0.21.
+    Emotion fit: admiration 0.90, curiosity 0.89, pride 0.74, relief 0.72.
+    Time basis: Morning favors the steps and facade light. The historic decorated-boat tradition is not scored as a recurring spectacle.
+    Emotion basis: The former royal expanse and Nepalese palace lineage favor admiration and curiosity, with a smaller local heritage affinity.
+    Evidence: S18 23–24; U84.
+
+17. Gularia Ghat (gularia_ghat)
+    Southern riverfront between Shivala and Dandi. The name honors a large gular, or cluster fig, recorded above the steps. The small frontage was once part of the Dandi stretch and has a traditional wrestling-ground association. Tree canopy, subdued masonry and the short landing are the distinguishing scene cues.
+    Time fit: morning 0.86, afternoon 0.65, evening 0.73, night 0.15.
+    Emotion fit: relief 0.85, curiosity 0.81, admiration 0.74.
+    Time basis: Morning or cooler evening light suits the canopy; current tree condition was not independently field-checked.
+    Emotion basis: The tree-shaped identity supports curiosity. Canopy and small-scale river steps support the leading relief score.
+    Evidence: S18 23–24; U84.
+
+18. Dandi Ghat (dandi_ghat)
+    Southern riverfront, between Gularia and Hanuman. Stone steps sit beneath a monastery associated with the Dandi order of staff-bearing ascetics. Its lineage connects with Dwarka’s Sharada Pitha. The river-facing masonry and the monastic approach give the ghat its individual character.
+    Time fit: morning 0.87, afternoon 0.66, evening 0.68, night 0.16.
+    Emotion fit: curiosity 0.86, gratitude 0.81, relief 0.78, admiration 0.74.
+    Time basis: Morning is a quiet monastic scene preference. It does not suggest any particular ascetic will be present.
+    Emotion basis: The staff-bearing order and Dwarka connection support curiosity. Monastic context supports gratitude and relief.
+    Evidence: S18 24; U84.
+
+19. Hanuman Ghat (hanuman_ghat)
+    Southern riverfront, between Dandi and Prachin Hanuman. The upper lanes link a Hanuman shrine, the Juna Akhara vicinity and the historic Rameshvara name. The river steps lead into a quarter with a strong South Indian pilgrim presence. Temple thresholds and a stepped stone approach distinguish the frontage from the open ghat plazas.
+    Time fit: morning 0.92, afternoon 0.71, evening 0.74, night 0.18.
+    Emotion fit: gratitude 0.90, admiration 0.85, curiosity 0.87, relief 0.72.
+    Time basis: Morning ranks highest for the temple and river approach. Festival observance and interior hours are independent.
+    Emotion basis: Hanuman devotion supports gratitude; the Rameshvara and Juna Akhara associations support curiosity and admiration.
+    Evidence: S18 24; NMCG; U84.
+
+20. Prachin Hanuman Ghat (prachin_hanuman_ghat)
+    Older Hanuman stretch, between Hanuman and Karnataka. This adjoining reach, built up alongside Hanuman Ghat, is associated with Vallabhacharya and the temple landscape of the Rama family lingas. Stone shrine niches and the transition from river steps into the older religious quarter suit a quieter heritage scene.
+    Time fit: morning 0.88, afternoon 0.70, evening 0.65, night 0.15.
+    Emotion fit: curiosity 0.90, gratitude 0.84, admiration 0.83, relief 0.71.
+    Time basis: Older documented associations support faith and heritage moods. There is no verified daily celebration window.
+    Emotion basis: The Vallabha association and group of lingas support curiosity. The older shrine route supports gratitude.
+    Evidence: S18 24–25; U84.
+
+21. Karnataka (Mysore) Ghat (karnataka_ghat)
+    Southern riverfront, between Prachin Hanuman and Harishchandra. The former Mysore estate developed this section beside Hanuman Ghat and established a pilgrim rest house. A stone lane marks the transition, and a bank-side niche is associated with Ruru Bhairava, one of Kashi’s eight guardian Bhairavas.
+    Time fit: morning 0.89, afternoon 0.73, evening 0.66, night 0.16.
+    Emotion fit: curiosity 0.89, gratitude 0.82, admiration 0.79, relief 0.70.
+    Time basis: Morning fits a pilgrimage approach. Daylight reveals the modest niche and stepped boundary.
+    Emotion basis: Ruru Bhairava and Mysore patronage favor curiosity. The traditional pilgrim services and shrine favor gratitude.
+    Evidence: S18 24–25; U84.
+
+22. Harishchandra Ghat (harishchandra_ghat)
+    Between Karnataka and Lali, southern-central riverfront. A working cremation ground serves families attending last rites, with river-facing steps beside wood and electric cremation facilities. It is also called Adi Manikarnika in local religious tradition. A respectful scene can use the embankment and the river without depicting mourners or remains.
+    Time fit: morning 0.83, afternoon 0.69, evening 0.76, night 0.37.
+    Emotion fit: grief 0.96, sadness 0.90, caring 0.88, gratitude 0.63.
+    Time basis: Early daylight keeps the setting readable; night is weighted conservatively for respectful scene selection rather than activity.
+    Emotion basis: Grief, sadness and caring reflect real funeral use. These weights describe a restrained prompt and do not turn funerals into spectacle.
+    Evidence: S18 24–25; I26; U84.
+
+23. Lali (Lalli) Ghat (lali_ghat)
+    Between Harishchandra and Vijayanagaram. Small shrine niches break up this stepped frontage associated with Lali Baba and the Gudaradas Akhara. The study records images of Jyestha Vinayaka and Mahalakshmi in a larger niche near the bank. Washing has also been documented along this side of the waterfront.
+    Time fit: morning 0.87, afternoon 0.68, evening 0.67, night 0.16.
+    Emotion fit: curiosity 0.85, gratitude 0.79, admiration 0.77, relief 0.72.
+    Time basis: Morning favors ordinary riverbank activity and the lower niches. No claim is made about a daily ceremony.
+    Emotion basis: Specific bank-side niches support curiosity; the akhara lineage and shrine offerings support admiration and gratitude.
+    Evidence: S18 24–25; U84.
+
+24. Vijayanagaram Ghat (vijayanagaram_ghat)
+    Below the Kedar neighborhood, between Lali and Kedar. A South Indian-style palatial building above the steps gives this reach its name. The Vijayanagaram estate developed it from part of Kedar Ghat, and the building later became associated with Swami Karpatri’s ashram. The facade creates a distinct silhouette against the steep riverfront.
+    Time fit: morning 0.85, afternoon 0.83, evening 0.68, night 0.17.
+    Emotion fit: admiration 0.90, curiosity 0.88, pride 0.69, relief 0.69.
+    Time basis: Architectural details favor morning or afternoon daylight. No interior admission is assumed.
+    Emotion basis: The South Indian palace style supports admiration, estate history and Karpatri’s lineage curiosity, and documented patronage pride.
+    Evidence: S18 25; U84.
+
+25. Kedar Ghat and Temple Approach (kedar_ghat)
+    Kedar and the Bengali Tola side of the riverfront. A long flight of stone steps rises past Gauri Kund toward the Kedareshwar temple. The stepped route connects bathing at the Ganga with carrying water uphill for worship. The red-and-white temple frontage makes a distinct skyline above the water.
+    Time fit: morning 0.96, afternoon 0.70, evening 0.76, night 0.23.
+    Emotion fit: gratitude 0.92, admiration 0.91, curiosity 0.83, relief 0.78.
+    Time basis: Morning follows the documented sequence of bathing and carrying water to the shrine, with afternoon still useful for the facade.
+    Emotion basis: The route from bathing to Shiva worship supports gratitude, while the steps and distinctive frontage support admiration.
+    Evidence: S18 25–26; KEDAR; U84.
+
+26. Chauki (Chowki) Ghat (chauki_ghat)
+    Between Kedar and Kshemeshwar, central-south riverfront. A sacred fig shades stone naga carvings at the top of the steps. The historic cluster also includes the Rukmangadeshwar shrine vicinity. The tree platform and serpentine reliefs make the upper approach as distinctive as the river landing.
+    Time fit: morning 0.91, afternoon 0.75, evening 0.70, night 0.16.
+    Emotion fit: curiosity 0.93, gratitude 0.84, admiration 0.82, surprise 0.73.
+    Time basis: Low-angle or diffuse daylight suits the carvings. Nag Panchami is a lunar observance and is not inferred from a weekday.
+    Emotion basis: The stone naga carvings and fig platform favor curiosity and surprise. The sacred motif supports a secondary gratitude score.
+    Evidence: S18 26; U84.
+
+27. Kshemeshwar (Someshwar) Ghat (kshemeshwar_ghat)
+    Between Chauki and Manasarovar, near Bengali Tola. The Kshemeshwar and Kshemaka shrines sit up the old stone route. The historic record also calls this waterfront Nala Ghat and gives Someshwar as a variant. Small shrines and a monastery-side approach suit an intimate scene along the steps.
+    Time fit: morning 0.88, afternoon 0.73, evening 0.66, night 0.15.
+    Emotion fit: curiosity 0.88, gratitude 0.82, relief 0.75, admiration 0.76.
+    Time basis: Morning and daylight support small details. The historical Someshwar alias is distinct from Man Mandir’s historical usage.
+    Emotion basis: Historic names and the small shrine district favor curiosity. Devotional use and the close river frontage support gratitude and relief.
+    Evidence: S18 26; U84.
+
+28. Manasarovar Ghat (manasarovar_ghat)
+    Between Kshemeshwar and Narada. The old name refers to a sacred pool built inland under Man Singh of Amber. Its successor well lies in the Andhra ashram area, so the riverfront scene centers on the steps and lanes leading to the historic water site. The name invokes the Himalayan lake through local pilgrimage tradition.
+    Time fit: morning 0.88, afternoon 0.71, evening 0.66, night 0.15.
+    Emotion fit: curiosity 0.91, gratitude 0.84, relief 0.79, admiration 0.76.
+    Time basis: The stepped frontage works early and in daylight. The well is inland and is not depicted as a visible pool on the ghat.
+    Emotion basis: The sacred-well story and Himalayan reference drive curiosity. The quiet pilgrimage association supports gratitude and relief.
+    Evidence: S18 26–27; U84.
+
+29. Narada Ghat (narada_ghat)
+    Between Manasarovar and Raja Ghat near Kedar. The river steps approach the Dattatreya Math and the Naradeshwar shrine district, linked in tradition to the sage Narada. A large sacred fig and fragments of older images are recorded near the upper approach. The shrine and monastery distinction gives this quiet frontage a strong heritage cue.
+    Time fit: morning 0.89, afternoon 0.72, evening 0.68, night 0.16.
+    Emotion fit: curiosity 0.90, gratitude 0.86, relief 0.78, admiration 0.79.
+    Time basis: Morning favors a quiet devotional approach and daylight suits shrine details.
+    Emotion basis: Separate Narada and Dattatreya associations broaden curiosity. Shrines and river approach support gratitude and relief.
+    Evidence: S18 27–28; U84.
+
+30. Raja Ghat (Amrit Rao Ghat) (raja_ghat_amrit_rao)
+    Central-south riverfront between Narada and Khori. A broad stairway divides the river-facing palace side from the Annapurna Math. Amrit Rao reshaped the frontage and endowed nearby temples. Red stone and the geometry of a courtyard refectory give the compound its architectural identity.
+    Time fit: morning 0.88, afternoon 0.84, evening 0.71, night 0.20.
+    Emotion fit: admiration 0.92, curiosity 0.90, pride 0.77, gratitude 0.75.
+    Time basis: The stair and building edges favor daylight. This entry is separate from northern Rajghat by Malviya Bridge.
+    Emotion basis: The divided palace and math approach favors admiration and curiosity. Peshwa patronage and Annapurna heritage add pride and gratitude.
+    Evidence: S18 28–30; U84.
+
+31. Khori Ghat (khori_ghat)
+    Between Raja (Amrit Rao) and Pandey, central-south riverfront. A small cluster of temple roofs sits over a compact stone landing built up under Kavindra Narayan Singh. Khori has also been called Ganga Mahal in historical accounts. The clustered shrine tops rather than a grand river plaza distinguish the frontage.
+    Time fit: morning 0.86, afternoon 0.77, evening 0.67, night 0.15.
+    Emotion fit: curiosity 0.88, admiration 0.84, relief 0.73, gratitude 0.75.
+    Time basis: Daylight makes the upper temple ensemble visible. The historic Ganga Mahal alias is qualified to prevent a third palace match.
+    Emotion basis: The compact group of temples supports architectural admiration and shrine gratitude; the old alias helps explain the leading curiosity score.
+    Evidence: S18 30; U84.
+
+32. Pandey (Babua Pande) Ghat (pandey_ghat)
+    Between Khori and Sarveshwar. The Babua Pande akhara anchors the river-facing neighborhood. The steps are also documented as a place for washing clothes, with a small temple approach above. Repeated stone platforms and work at the river edge suit an everyday Banaras scene.
+    Time fit: morning 0.92, afternoon 0.68, evening 0.74, night 0.17.
+    Emotion fit: curiosity 0.89, admiration 0.81, pride 0.76, relief 0.73.
+    Time basis: Early light works for river work and the akhara context. The ranking does not promise a training session.
+    Emotion basis: Wrestling and washing traditions support curiosity and pride in everyday river work without assuming a spectacle.
+    Evidence: S18 30; LOCAL; U84.
+
+33. Sarveshwar Ghat (sarveshwar_ghat)
+    Between Pandey and Digpatia. The steps take their name from the Sarveshwar Shiva shrine, with Ganga Keshava Tirtha recorded off this stretch of river. Mathura Pandey is associated with developing the masonry. The low landing and close-packed upper lanes give it a different scale from the adjacent palaces.
+    Time fit: morning 0.88, afternoon 0.70, evening 0.67, night 0.16.
+    Emotion fit: gratitude 0.85, curiosity 0.84, admiration 0.79, relief 0.76.
+    Time basis: Morning suits the shrine and river approach. No individual ritual schedule has been assumed.
+    Emotion basis: The location’s shrine-related name and sacred-water association support gratitude and curiosity, with a smaller architectural score.
+    Evidence: S18 30; U84.
+
+34. Digpatia Ghat (digpatia_ghat)
+    Between Sarveshwar and Chausatthi. The former Digpatia estate palace presents a Bengal-influenced facade with projecting porches above the lower steps. It later became associated with the Sitaram Omkardas ashram. The outlined porch bays give a reliable visual cue for this part of the waterfront.
+    Time fit: morning 0.87, afternoon 0.85, evening 0.66, night 0.17.
+    Emotion fit: admiration 0.92, curiosity 0.88, pride 0.73.
+    Time basis: The older palace facade rewards daylight. The score concerns the publicly visible frontage.
+    Emotion basis: Bengal-influenced palace composition favors admiration, and the change to ashram use favors curiosity.
+    Evidence: S18 30–31; U84.
+
+35. Chausatthi Ghat (chausatthi_ghat)
+    Between Digpatia and Rana Mahal. The steps rise toward the Chausatthi Devi shrine district, named for the sixty-four Yoginis of local sacred geography. Small carved niches on the climb supply visual detail. The shrine tradition and the proximity of Rana Mahal give the upper approach historical depth.
+    Time fit: morning 0.91, afternoon 0.72, evening 0.77, night 0.20.
+    Emotion fit: curiosity 0.94, gratitude 0.89, admiration 0.86, surprise 0.70.
+    Time basis: Ordinary morning devotion and daytime detail suit the site. Festival gatherings should be date verified.
+    Emotion basis: Sixty-four Yogini traditions favor curiosity and gratitude, while stair niches and historic frontage support admiration.
+    Evidence: S18 30–31; U84.
+
+36. Rana Mahal Ghat (rana_mahal_ghat)
+    Between Chausatthi and Darbhanga. The Udaipur-linked palace frontage has river-facing porches, stone lattice windows, and landings that interrupt the long staircase. Small shrine niches punctuate the upper steps. The Rajput-style facade is the best anchor for distinguishing it from the nearby Chunar sandstone palace.
+    Time fit: morning 0.90, afternoon 0.85, evening 0.72, night 0.19.
+    Emotion fit: admiration 0.94, curiosity 0.88, pride 0.75.
+    Time basis: Daylight gives the jali and porch rhythm clear definition; evening remains suitable for the silhouette.
+    Emotion basis: Stone latticework and riverside porches support admiration, with Udaipur patronage providing curiosity and pride.
+    Evidence: S18 31; U84.
+
+37. Darbhanga Ghat (darbhanga_ghat)
+    Between Rana Mahal and Munshi. The Chunar sandstone frontage and deep porches of the former Darbhanga estate rise well above the Ganga. BrajRama Palace occupies the developed building today. The ghat’s vertical facade and river steps are the scene anchor, while Munshi is a neighboring stretch with a shared estate history.
+    Time fit: morning 0.92, afternoon 0.87, evening 0.78, night 0.27.
+    Emotion fit: admiration 0.96, curiosity 0.86, surprise 0.78, pride 0.75.
+    Time basis: The sandstone facade is strongest in daylight, with reflected evening light a secondary option.
+    Emotion basis: The sandstone facade and deep porches support the leading admiration score, with dramatic vertical scale contributing surprise.
+    Evidence: S18 31–32; U84.
+
+38. Munshi Ghat (munshi_ghat)
+    Between Darbhanga and Ahilyabai. The northern portion of the shared palace frontage commemorates Sridhara Narayana Munshi, associated with its early development. Narrower stairs and the adjoining palace edge make a useful separate composition from the taller central Darbhanga facade.
+    Time fit: morning 0.87, afternoon 0.82, evening 0.74, night 0.22.
+    Emotion fit: admiration 0.90, curiosity 0.88, pride 0.72, relief 0.69.
+    Time basis: Daylight supports a close study of the staircase. Distinct tags and names avoid conflating two registered ghats.
+    Emotion basis: The estate’s shared origin supports curiosity; its staircase and palace edge support admiration.
+    Evidence: S18 32; KASHI; U84.
+
+39. Ahilyabai Ghat (ahilyabai_ghat)
+    Between Munshi and the central Sheetla Ghat. Ahilyabai Holkar rebuilt the older Kevalagiri frontage. From the river, the Indore estate reads as a long residential and palace ensemble with domed temple elements and a stepped ascent. The older lane and gateways give context to the more prominent waterside facade.
+    Time fit: morning 0.89, afternoon 0.85, evening 0.72, night 0.20.
+    Emotion fit: admiration 0.93, pride 0.85, curiosity 0.88, gratitude 0.76.
+    Time basis: Daylight favors the long facade and structural detail. Its royal history supports pride and admiration.
+    Emotion basis: Ahilyabai Holkar’s documented rebuilding supports pride, and the riverside estate, gateways and domes support admiration and curiosity.
+    Evidence: S18 32–35; U84.
+
+40. Sheetla Ghat (Dashashwamedh precinct) (sheetla_ghat_dashashwamedh)
+    Between Ahilyabai and Dashashwamedh, central waterfront. The stone approach reaches an unusually flat-roofed Sheetla shrine beside the Dashashwamedh stretch. Heritage research records local family vows connected with garlanding the river. The shrine approach and nearby busy boat landings give this ghat its own scene identity.
+    Time fit: morning 0.92, afternoon 0.67, evening 0.86, night 0.29.
+    Emotion fit: gratitude 0.92, admiration 0.85, curiosity 0.87, excitement 0.70.
+    Time basis: Dawn suits shrine activity and evening suits the central riverfront. This is distinct from Adi Sheetla and implies no separate published aarti time.
+    Emotion basis: Shrine and family vows support gratitude. Central ceremony views contribute excitement without assigning an unverified local schedule.
+    Evidence: S18 35; U84.
+
+41. Dashashwamedh Ghat (dashashwamedh_ghat)
+    River end of Dashashwamedh Road below Godowlia. The central landing opens wide to the Ganga. At sunrise the organizer conducts a Vedic yajna, and after sunset the evening Ganga Aarti brings tiered brass lamps and reflected firelight to the platforms. It is one of the five principal river pilgrimage stops.
+    Time fit: morning 0.93, afternoon 0.56, evening 0.99, night 0.71.
+    Emotion fit: admiration 0.96, gratitude 0.92, excitement 0.92, joy 0.78.
+    Time basis: Both daily observances are documented by the organizer. Evening scores strongest; the ritual resolver supplies the specific match.
+    Emotion basis: The organizer’s river observations support gratitude, while scale, brass lamps and evening gathering support admiration and excitement.
+    Evidence: S18 35–38; GSN; U84.
+
+42. Prayag Ghat (prayag_ghat)
+    A small intervening landing within the Dashashwamedh stretch. A compact temple porch rises from the steps between larger sections of Dashashwamedh. The historical Prayageshwar association invokes the confluence at Prayag in local sacred geography. The narrower landing and river-view porch give the adjacent bustle a clear foreground.
+    Time fit: morning 0.89, afternoon 0.66, evening 0.78, night 0.20.
+    Emotion fit: gratitude 0.88, curiosity 0.89, admiration 0.81, relief 0.72.
+    Time basis: Daybreak and late light favor the landing. The association is symbolic and does not claim three visible rivers here.
+    Emotion basis: The local Prayag confluence tradition supports gratitude and curiosity, with a smaller relief score for the narrow landing.
+    Evidence: S18 38; U84.
+
+43. Rajendra Prasad Ghat (rajendra_prasad_ghat)
+    North of Dashashwamedh, on the Godowlia river approach. The broad landing was formerly Ghoda Ghat, associated with horses and river transport. A later stage and the approach from Godowlia define the foreground. The steps offer a view toward the central ceremony; the neighboring organizer location at Dashashwamedh remains a separate landmark.
+    Time fit: morning 0.83, afternoon 0.65, evening 0.92, night 0.51.
+    Emotion fit: curiosity 0.87, admiration 0.87, excitement 0.85, pride 0.75.
+    Time basis: The wide evening sightline is a scene preference. It does not relocate Dashashwamedh’s aarti.
+    Emotion basis: Horse-transport history supports curiosity and civic naming supports pride. The evening sightline supports excitement.
+    Evidence: S18 38–39; GSN; U84.
+
+44. Man Mandir Ghat (man_mandir_ghat)
+    Between Rajendra Prasad and Tripura Bhairavi. The palace of Man Singh rises above the steps with carved windows and projecting stone balconies. Jai Singh’s large masonry astronomical instruments are on the roof, giving this stretch a clear astronomy and architecture association. A low river view keeps the ghat foreground distinctive.
+    Time fit: morning 0.92, afternoon 0.88, evening 0.72, night 0.19.
+    Emotion fit: admiration 0.95, curiosity 0.96, surprise 0.77, pride 0.77.
+    Time basis: The architecture and solar-instrument association favor daylight. Observatory admission is a distinct question.
+    Emotion basis: The intersection of astronomy and architecture supports strong curiosity and admiration; the unusual instrument scale supports surprise.
+    Evidence: S18 39–42; KASHI; U84.
+
+45. Tripura Bhairavi Ghat (tripura_bhairavi_ghat)
+    Between Man Mandir and Mir, central old-city riverfront. The steep approach leads into a shrine district named for Tripura Bhairavi, with the Adi Varahi association in its southern portion. Stone fragments and a sacred fig are documented above the steps. Narrow stairs and shrine thresholds give the scene a close, vertical scale.
+    Time fit: morning 0.89, afternoon 0.70, evening 0.72, night 0.18.
+    Emotion fit: curiosity 0.93, gratitude 0.88, admiration 0.81, nervousness 0.64.
+    Time basis: Early light supports the compact arrival. Varahi’s documented association is not treated as a separate timed event.
+    Emotion basis: The Shakta temples and older solar association support curiosity and gratitude. Tight steps give the scene a restrained nervousness affinity.
+    Evidence: S18 42; U84.
+
+46. Mir Ghat (mir_ghat)
+    Between Tripura Bhairavi and the central Phuta/Naya landing. The ghat opens onto steep old-city lanes leading toward Vishalakshi and the Dharmakup shrine cluster. Its name recalls Mir Rustam Ali, who developed an older riverfront section. The canopy and shrines along the climb are better visual cues than a generic river panorama.
+    Time fit: morning 0.91, afternoon 0.73, evening 0.74, night 0.20.
+    Emotion fit: gratitude 0.91, curiosity 0.94, admiration 0.88, relief 0.70.
+    Time basis: Morning favors the devotional route; daylight allows the tight lanes and nearby temple features to read clearly.
+    Emotion basis: Vishalakshi’s devotional route supports gratitude. The historic patronage and temple-dense lanes support curiosity and admiration.
+    Evidence: S18 42–43; U84.
+
+47. Phuta/Naya Ghat (Mir stretch) (phuta_naya_ghat_mir)
+    Between Mir and Nepali Ghat, central old-city riverfront. A short stone landing represents the older Yajneshwar site in the heritage account. Its masonry was developed under Swami Maheshvarananda. The river steps and crowded upper frontage make it a quiet transitional scene between better-known neighboring ghats.
+    Time fit: morning 0.82, afternoon 0.70, evening 0.65, night 0.14.
+    Emotion fit: curiosity 0.87, relief 0.73, admiration 0.76.
+    Time basis: Daylight and local cues are more reliable than evening assumptions. This location is distinct from both Naya names farther north.
+    Emotion basis: The alias and historical shrine attribution support curiosity more strongly than a scene-wide devotional claim.
+    Evidence: S18 43; U84.
+
+48. Nepali Ghat (nepali_ghat)
+    Below the Nepali Mandir, between central Phuta/Naya and Lalita. Stone stairs climb toward the Nepali-style timber pagoda of Samrajeshwar Pashupatinath, its wide roof eaves visible from the river. The landing is historically intertwined with Lalita. Here the foreground is the approach below the temple rather than the interior courtyard.
+    Time fit: morning 0.89, afternoon 0.81, evening 0.73, night 0.19.
+    Emotion fit: admiration 0.94, curiosity 0.91, gratitude 0.81, surprise 0.74.
+    Time basis: Daylight favors the wooden silhouette and brackets. The Nepali Mandir already has its own landmark entry.
+    Emotion basis: The timber pagoda supports admiration and surprise. Nepal’s patronage and its relation to Lalita support curiosity.
+    Evidence: S18 43–44; KASHI; U84.
+
+49. Lalita Ghat (lalita_ghat)
+    Between Nepali and Bauli, below the Vishwanath river approach. Shrine niches and a staircase rise below the Nepali Mandir and the Lalita Gauri area. A small Ganga-on-makara image is documented in the embankment. The river approach also helps orient the site relative to the redeveloped Vishwanath precinct.
+    Time fit: morning 0.90, afternoon 0.77, evening 0.79, night 0.27.
+    Emotion fit: curiosity 0.93, admiration 0.91, gratitude 0.87, relief 0.73.
+    Time basis: Morning and evening support the river orientation. Water height affects low niches; the description does not promise they will be visible.
+    Emotion basis: The river-embankment shrine, Lalita association and current corridor setting support curiosity and gratitude alongside architectural admiration.
+    Evidence: S18 43–45; HCP; U84.
+
+50. Bauli (Umaraogiri/Amroha) Ghat (bauli_ghat)
+    Between Lalita and the historic Jalasen section. Broad steps sit below a dense row of riverfront buildings with terraces and balconies. Bauli, Umaraogiri and Amroha are names for this one register location. It is identified in the heritage account with the earlier Rajarajeshwari frontage and merchant patronage.
+    Time fit: morning 0.84, afternoon 0.76, evening 0.71, night 0.17.
+    Emotion fit: curiosity 0.90, admiration 0.83, relief 0.74.
+    Time basis: Daylight fits the low steps and architecture. Historical naming evidence is stronger than evidence for a distinctive daily ritual.
+    Emotion basis: Multiple historic names and merchant patronage support curiosity. The broad steps and terraces support admiration and relief.
+    Evidence: S18 45; NMCG; U84.
+
+51. Jalasen (Jalashayi) Ghat — historic site (jalasen_ghat)
+    Historic frontage between Bauli and Khirki, within the Gangadwar area of Vishwanath Dham. The historical accounts place Jalasen beside the cremation complex and connect it to riverside funerary preparation and firewood landings. Its former frontage now belongs to the consolidated Gangadwar river approach. For a present-day scene, depict the newer broad approach in place of the lost stair segment.
+    Time fit: morning 0.68, afternoon 0.63, evening 0.54, night 0.13.
+    Emotion fit: curiosity 0.89, grief 0.75, sadness 0.69, admiration 0.62.
+    Time basis: Moderate scores keep a historic reference searchable while giving the contemporary site lower generic priority.
+    Emotion basis: Curiosity reflects the lost frontage and corridor changes. Secondary grief and sadness acknowledge its documented funerary association.
+    Evidence: S18 45–46; R23 263–264; HCP; U84.
+
+52. Khirki Ghat — historic site (khirki_ghat_historic)
+    Historic opening between Jalasen and Manikarnika, now in the Gangadwar approach. Khirki, meaning window, was historically associated with a built viewing opening near the funeral area. Research documents its consolidation with Jalasen during the corridor redevelopment. The modern visual setting is Gangadwar’s open stone access rather than a surviving viewing structure.
+    Time fit: morning 0.67, afternoon 0.63, evening 0.52, night 0.12.
+    Emotion fit: curiosity 0.90, grief 0.72, sadness 0.65, admiration 0.64.
+    Time basis: Conservative daylight scores suit a documented historic footprint. Khirki is separate from the Khidkiya name used for Namo Ghat.
+    Emotion basis: Curiosity captures the historical viewing structure and consolidation. Grief and sadness reflect the adjacent funeral history.
+    Evidence: S18 45–46; R23 263–264; U84.
+
+53. Manikarnika Ghat (manikarnika_ghat)
+    Old-city riverfront south of Bajirao and Scindia. The river steps adjoin a working cremation ground, Manikarnika Kund and the Vishnu footprints. The site is one of the traditional five river pilgrimage stops and is central to Kashi’s beliefs about liberation. A respectful view can frame the kund, masonry and river; 2026 reporting documents work affecting parts of the site.
+    Time fit: morning 0.83, afternoon 0.71, evening 0.77, night 0.39.
+    Emotion fit: grief 0.97, sadness 0.93, caring 0.88, gratitude 0.73, curiosity 0.78.
+    Time basis: The serious emotion weights reflect funerary context. Night activity does not signal a high suitability score for imagery.
+    Emotion basis: Actual funeral use drives grief, sadness and caring. Sacred liberation traditions and early pilgrimage geography support gratitude and curiosity.
+    Evidence: S18 46–50; PARL26; I26; U84.
+
+54. Bajirao Ghat (bajirao_ghat)
+    Between Manikarnika and Scindia. Bajirao Peshwa’s palace project is associated with this reach, and older accounts describe a subsided, unfinished facade. The stone landing and masonry edge make a study in riverfront engineering history. The leaning temple in the wider Bajirao–Scindia stretch has its own viewpoint from Scindia.
+    Time fit: morning 0.86, afternoon 0.74, evening 0.68, night 0.17.
+    Emotion fit: curiosity 0.93, admiration 0.87, surprise 0.83, pride 0.69.
+    Time basis: Daylight reveals masonry and slope. The historic subsidence account is not a claim of ongoing movement.
+    Emotion basis: The subsided palace project and engineering history support curiosity and surprise. The masonry still has a strong architectural affinity.
+    Evidence: S18 50; U84.
+
+55. Scindia Ghat (scindia_ghat)
+    Between Bajirao and Sankatha, beside the Manikarnika reach. High steps and upper shrines rise above a river bend with the leaning Ratneshwar Mahadev temple at the water’s edge. The temple can be partly submerged when the Ganga is high. Upper-lane shrine traditions include Atmavireshwar, while the steps themselves offer a distinct water-level view.
+    Time fit: morning 0.94, afternoon 0.78, evening 0.77, night 0.21.
+    Emotion fit: curiosity 0.96, surprise 0.90, admiration 0.90, gratitude 0.72.
+    Time basis: Morning and daylight reveal the tilt and waterline. A static affinity cannot predict the temple’s degree of submergence.
+    Emotion basis: The leaning and sometimes partly submerged shrine drives curiosity and surprise. Upper shrine traditions provide a secondary gratitude affinity.
+    Evidence: S18 50; KASHI; I26; U84.
+
+56. Sankatha Ghat (sankatha_ghat)
+    Between Scindia and Ganga Mahal II. High stairs rise into the Sankatha Devi shrine neighborhood, where the goddess has a silver-masked image. The older Yameshwar name survives in the associated Shiva shrine and sacred river geography. The vertical stair run and upper shrine district provide the visual anchor.
+    Time fit: morning 0.90, afternoon 0.73, evening 0.70, night 0.18.
+    Emotion fit: gratitude 0.91, curiosity 0.91, admiration 0.85, relief 0.71.
+    Time basis: Morning supports a devotional approach. Yama Dvitiya must be handled by date if used as a scene event.
+    Emotion basis: Goddess worship supports gratitude; the masked icon and older Yameshwar association support curiosity and admiration.
+    Evidence: S18 50–53; U84.
+
+57. Ganga Mahal Ghat II (Sankatha) (ganga_mahal_sankatha_ghat)
+    Between Sankatha and Bhonsala, central-north riverfront. The later Gwalior palace looks over the river through projecting octagonal porches. Formerly part of the Sankatha frontage, it has stone-slab entrances rising from the river side and a Radha-Krishna shrine association in the compound. The corner porches distinguish it from the southern Ganga Mahal.
+    Time fit: morning 0.89, afternoon 0.84, evening 0.73, night 0.20.
+    Emotion fit: admiration 0.94, curiosity 0.89, pride 0.75, gratitude 0.70.
+    Time basis: Daylight makes the distinctive corner porches readable; the shrine is a historical association.
+    Emotion basis: The unusual porch forms favor admiration and curiosity, with Gwalior patronage supporting pride.
+    Evidence: S18 52–53; U84.
+
+58. Bhonsala (Bhonshala) Ghat (bhonsala_ghat)
+    Between Ganga Mahal II and the Agnishwar/Naya stretch. The Nagpur Bhonsala estate developed this stone-staired riverfront with a palace and a Lakshmi Narayan temple. Detailed carvings, small figures on the temple spire, and naga motifs in the documentation support a façade-focused scene. The old Nageshwar name links it to nearby shrine traditions.
+    Time fit: morning 0.90, afternoon 0.85, evening 0.72, night 0.20.
+    Emotion fit: admiration 0.93, curiosity 0.91, pride 0.79, gratitude 0.77.
+    Time basis: The visual detail is strongest in daylight. Historic shrines support devotion as a secondary scene theme.
+    Emotion basis: The carved temple and palace support admiration; Nagpur patronage and naga imagery support pride and curiosity.
+    Evidence: S18 52–54; U84.
+
+59. Naya Ghat (Agnishwar) (naya_ghat_agnishwar)
+    Between Bhonsala and Ganesha on the Patni Tola stretch. This central Naya takes its older name from Agnishwar and the Agni Tirtha. Heritage accounts associate it with the beginning and ending of the Ashtayatana pilgrimage. The plain stone landing gains specificity from the rising lane toward the old shrine district.
+    Time fit: morning 0.87, afternoon 0.70, evening 0.68, night 0.16.
+    Emotion fit: curiosity 0.90, gratitude 0.82, admiration 0.77, relief 0.73.
+    Time basis: Morning is a devotional suitability estimate. The site stays separate from the two other Naya entries.
+    Emotion basis: The directional pilgrimage and older name support curiosity and gratitude, with moderate relief on the small landing.
+    Evidence: S18 54; U84.
+
+60. Ganesha (Ganesh) Ghat (ganesha_ghat)
+    Between the Agnishwar/Naya frontage and Mehta. The landing takes its name from the Ganesha temple above the river. Nagesha Vinayaka and the Ikshvaku river tirtha are linked to this stretch in the heritage account. The ordinary morning bathing context gives the small platforms a devotional rhythm distinct from major ceremony stages.
+    Time fit: morning 0.94, afternoon 0.69, evening 0.69, night 0.19.
+    Emotion fit: gratitude 0.91, curiosity 0.87, admiration 0.84, relief 0.77.
+    Time basis: The site study specifically describes daily morning bathing. An annual gathering needs a separate date rule.
+    Emotion basis: Temple worship and documented morning bathing support gratitude, with historical tirtha links contributing curiosity.
+    Evidence: S18 54–55; U84.
+
+61. Mehta Ghat (mehta_ghat)
+    Between Ganesha and Rama Ghat. Mehta’s twentieth-century civic patronage is associated with a hospital above this former part of Rama Ghat. Sanskrit education at the Sangaveda Vidyalaya is another landmark association. The landing combines everyday service and learning buildings with the stepped Ganga edge.
+    Time fit: morning 0.86, afternoon 0.76, evening 0.67, night 0.15.
+    Emotion fit: curiosity 0.88, admiration 0.82, caring 0.81, pride 0.70.
+    Time basis: Daylight fits institutional frontage and civic history. The research supplies no public hospital or school access detail.
+    Emotion basis: Education and hospital patronage favor caring and curiosity, alongside civic admiration and pride.
+    Evidence: S18 54–55; U84.
+
+62. Rama (Ram) Ghat (rama_ghat)
+    Between Mehta and Jatar. The stone steps reach a shrine neighborhood tied to Rama, the Rama Panchayatana temple and the Vira Rameshwar association. The neighboring Maharashtrian devotional traditions include Khandoba. The approach is a layered shrine district rather than a ceremony platform.
+    Time fit: morning 0.92, afternoon 0.71, evening 0.75, night 0.19.
+    Emotion fit: gratitude 0.92, curiosity 0.88, admiration 0.85, relief 0.73.
+    Time basis: Morning suits the documented worship context. Rama Navami is a date-based association rather than a default scene.
+    Emotion basis: Rama traditions support gratitude and the wider Maharashtra shrine district supports curiosity and admiration.
+    Evidence: S18 55; U84.
+
+63. Jatar (Jatara) Ghat (jatar_ghat)
+    Between Rama and Raja Gwalior. The riverfront is associated with Balaji Chimadaji Jatar and Gwalior estate patronage. Above the steps the Lakshmi Narayan temple is known in the heritage record for colored glass in its windows. The palace wall and glasswork supply two scales for a heritage scene.
+    Time fit: morning 0.87, afternoon 0.84, evening 0.68, night 0.17.
+    Emotion fit: admiration 0.91, curiosity 0.91, surprise 0.76, pride 0.72.
+    Time basis: Daylight favors the colored-glass association. Its mention does not guarantee interior access or current conservation state.
+    Emotion basis: Historical colored glass favors admiration and surprise, and the Jatar estate background favors curiosity.
+    Evidence: S18 55–56; U84.
+
+64. Raja Gwalior Ghat (raja_gwalior_ghat)
+    Between Jatar and Mangala Gauri. An extension of the Jatar estate frontage is named for the Gwalior ruler Jiyajirao Shinde. Small Shiva-lingam shrines provide the devotional context above the steps. The older estate wall and separate landing are clearer scene anchors than a major gathering.
+    Time fit: morning 0.85, afternoon 0.76, evening 0.65, night 0.15.
+    Emotion fit: curiosity 0.88, admiration 0.86, pride 0.76, gratitude 0.73.
+    Time basis: Daylight reveals estate masonry. The historical account describes a relatively quiet stretch.
+    Emotion basis: Gwalior patronage and its separate estate landing support curiosity, architectural admiration and heritage pride.
+    Evidence: S18 56; U84.
+
+65. Mangala Gauri (Balaji) Ghat (mangala_gauri_ghat)
+    Between Raja Gwalior and Veni Madhav. The upper lanes contain Mangala Gauri, Mangala Vinayaka and the Mayukh Aditya shrine tradition. The Balaji name is linked to the historic Peshwa estate building. A scene can use the layered frontage and stairs rather than assigning the neighboring shrines to a single riverside platform.
+    Time fit: morning 0.92, afternoon 0.75, evening 0.73, night 0.19.
+    Emotion fit: gratitude 0.92, curiosity 0.94, admiration 0.88, pride 0.72.
+    Time basis: Morning suits the shrine circuit. Gauri Yatra observance depends on the lunar calendar.
+    Emotion basis: Gauri pilgrimage traditions support gratitude; the solar shrine and Peshwa history support curiosity.
+    Evidence: S18 56–57; NMCG; U84.
+
+66. Veni Madhav (Bindu Madhav) Ghat (veni_madhav_ghat)
+    Registered lower stretch adjoining Panchganga. This historical subreach takes its name from the Bindu Madhav Vishnu tradition of Panchganga. The surviving shrine is uphill in a different building from the historic temple site. Closely stacked steps and the upper roofline frame the river view.
+    Time fit: morning 0.90, afternoon 0.71, evening 0.71, night 0.18.
+    Emotion fit: gratitude 0.92, admiration 0.86, curiosity 0.90, relief 0.72.
+    Time basis: Morning supports the devotional connection. The register treats Veni Madhav and Panchganga as linked but separate entries.
+    Emotion basis: The Bindu Madhav tradition supports gratitude, and the relationship of the historic and present shrine sites supports curiosity.
+    Evidence: S18 57–58; BINDU; U84.
+
+67. Panchganga Ghat (panchganga_ghat)
+    Northern old-city frontage below the Alamgir Mosque and Bindu Madhav area. Broad stone stairs and small river-facing shrine chambers rise below the skyline of the Alamgir Mosque. The name invokes a traditional five-river meeting, with the Ganga visible. The site is one of the five principal river pilgrimage stops and has longstanding bhakti associations.
+    Time fit: morning 0.95, afternoon 0.75, evening 0.82, night 0.27.
+    Emotion fit: gratitude 0.94, admiration 0.93, curiosity 0.92, relief 0.76.
+    Time basis: Early light emphasizes the steps and devotional setting; evening can suit the silhouette. Sources describe a sacred confluence tradition.
+    Emotion basis: One of the main tirthas favors gratitude. Broad masonry and layered bhakti heritage support admiration and curiosity.
+    Evidence: S18 57–60; NMCG; U84.
+
+68. Durga Ghat (Brahmacharini) (durga_ghat)
+    Between Panchganga and Brahma Ghat, north old city. The stairs lead up to the Brahmacharini Durga shrine area and the Phadnavis Wada frontage. Heritage accounts link recurring stair landings to Durga’s nine forms. The steep built rhythm sets it apart from Durgakund, which lies inland and much farther south.
+    Time fit: morning 0.92, afternoon 0.76, evening 0.72, night 0.18.
+    Emotion fit: gratitude 0.92, admiration 0.89, curiosity 0.89, pride 0.73.
+    Time basis: Morning suits shrine approach and daylight makes stair geometry readable. A festival scene needs confirmation for its date.
+    Emotion basis: The Durga shrine supports gratitude, while the nine-form interpretation of the stair geometry supports curiosity and admiration.
+    Evidence: S18 60–61; NMCG; U84.
+
+69. Brahma Ghat (brahma_ghat)
+    Between Durga and Bundi Parakota. Two staircase approaches have been interpreted through a local numerical symbolism: groups of steps evoke Brahma or the elements associated with Shiva. The Brahmeshwar shrine and Kashi Math add further context to the masonry and broad river view.
+    Time fit: morning 0.89, afternoon 0.77, evening 0.70, night 0.18.
+    Emotion fit: curiosity 0.93, gratitude 0.84, admiration 0.87, surprise 0.72.
+    Time basis: Daylight reveals landings and the front elevation. The numerical interpretation is a cultural reading of the steps.
+    Emotion basis: The numerical interpretations favor curiosity and some surprise; the shrine approaches support gratitude.
+    Evidence: S18 61; NMCG; U84.
+
+70. Bundi Parakota Ghat (bundi_parakota_ghat)
+    Between Brahma and Adi Sheetla. The Bundi estate’s former fortified waterfront leaves a sturdy palace edge above stone steps. The older names Raj Mandir and Adi Vishveshwar appear in the heritage record. Retaining masonry and the profile of the estate tell the visual story more clearly than the upper lanes.
+    Time fit: morning 0.87, afternoon 0.81, evening 0.68, night 0.17.
+    Emotion fit: admiration 0.91, curiosity 0.90, pride 0.78, relief 0.67.
+    Time basis: Morning and afternoon suit the palace remnants. No assumption is made about entry to the property.
+    Emotion basis: Fortified palace remnants and royal patronage favor admiration, curiosity and pride.
+    Evidence: S18 61; U84.
+
+71. Adi Sheetla Ghat (adi_sheetla_ghat)
+    Northern Sheetla site between Bundi Parakota and Lal. An extension of the Bundi riverfront carries the older Sheetla shrine association. The heritage account records three goddesses at the altar: Narayani, Sheetla and Nageshwari. The compact stair approach and layered shrine setting give it a distinct northern identity.
+    Time fit: morning 0.91, afternoon 0.71, evening 0.70, night 0.17.
+    Emotion fit: gratitude 0.92, curiosity 0.90, admiration 0.83, relief 0.80.
+    Time basis: Morning favors a devotional interpretation. Do not transfer the central Sheetla frontage or its traditions here.
+    Emotion basis: The protective goddess tradition supports gratitude and relief, with curiosity around the distinct northern shrine lineage.
+    Evidence: S18 61–62; U84.
+
+72. Lal Ghat (lal_ghat)
+    Between Adi Sheetla and Hanumangarhi. A Vishnupad inscription records Baldeodas Birla’s rebuilding, and the adjacent Gopi Govinda landing and Sanskrit school place the ghat in a broader pilgrim-services district. Stone platforms and upper institutional facades create a layered, domestic riverfront.
+    Time fit: morning 0.88, afternoon 0.74, evening 0.68, night 0.16.
+    Emotion fit: curiosity 0.90, gratitude 0.87, pride 0.76, admiration 0.82.
+    Time basis: Morning suits the pilgrimage and education context while daylight supports visual detail. Distinct from southern Lali Ghat.
+    Emotion basis: The inscription, education and pilgrim lodging support curiosity, gratitude and civic pride.
+    Evidence: S18 62; U84.
+
+73. Hanumangarhi Ghat (hanumangarhi_ghat)
+    Northern waterfront between Lal and Gai. The northern Hanumangarhi name recalls the Ayodhya shrine through the work of Shyamalal Mahatyagi. The ghat is associated with the Mahatyagi ashram and the nearby Ganga Akhara. Low steps and the ascent toward the ashram are its location cues.
+    Time fit: morning 0.89, afternoon 0.71, evening 0.69, night 0.17.
+    Emotion fit: gratitude 0.88, curiosity 0.88, admiration 0.83, relief 0.75.
+    Time basis: Daybreak suits the devotional scene. This is separate from the two southern Hanuman ghats.
+    Emotion basis: The Hanuman shrine supports gratitude; the link with Ayodhya and local ashram supports curiosity.
+    Evidence: S18 62; U84.
+
+74. Gai (Gaya) Ghat (gai_ghat)
+    Between Hanumangarhi and Badri Narayan. A large bovine sculpture gives the frontage its distinguishing landmark, recalling the older Gopreksha name. Historical images show cattle being watered at this stretch, while Patan Darwaza and the upper shrines connect the site to the old city boundary.
+    Time fit: morning 0.89, afternoon 0.75, evening 0.70, night 0.18.
+    Emotion fit: curiosity 0.94, admiration 0.86, gratitude 0.79, surprise 0.75.
+    Time basis: Morning fits the historic river-use cue. Daylight makes the bovine sculpture easier to distinguish.
+    Emotion basis: The riverfront bovine sculpture drives curiosity and surprise. The sacred-water tradition supports gratitude.
+    Evidence: S18 62–63; U84.
+
+75. Badri Narayan Ghat (badri_narayan_ghat)
+    Between Gai and Trilochan. The temple above the steps recalls Himalayan Badrinath in Kashi’s sacred geography. The historical frontage also reflects Gwalior and Nepalese patronage, with the nearby palace later known as Dalmia Bhavan. Steps, upper shrine and palace edge give the site a layered profile.
+    Time fit: morning 0.91, afternoon 0.75, evening 0.69, night 0.17.
+    Emotion fit: gratitude 0.92, curiosity 0.90, admiration 0.87, relief 0.76.
+    Time basis: Morning favors the pilgrimage association; daylight favors architectural detail. Lunar observances are separate.
+    Emotion basis: The Himalayan shrine connection supports gratitude and curiosity; the upper palace edge supports admiration.
+    Evidence: S18 63; U84.
+
+76. Trilochan (Trilochana) Ghat (trilochan_ghat)
+    Between Badri Narayan and Gola. Climbing from the river takes the viewer toward the Trilochaneshwar Shiva temple, linked to the name of the three-eyed deity and to early records of sacred bathing. The shrine’s tiered mass and entrance arcade distinguish it from the more utilitarian landings farther north.
+    Time fit: morning 0.94, afternoon 0.77, evening 0.68, night 0.17.
+    Emotion fit: gratitude 0.94, admiration 0.89, curiosity 0.91, relief 0.74.
+    Time basis: Morning best suits a bathing and shrine approach composition. The documented annual observance requires a date check.
+    Emotion basis: Documented sacred bathing and Shiva worship support gratitude, while the early records and temple geometry support curiosity and admiration.
+    Evidence: S18 63–64; U84.
+
+77. Gola Ghat (gola_ghat)
+    Between Trilochan and Nandeshwar. Granaries gave this old ferry landing its name. After the bridge at Rajghat opened, ferry traffic shifted and the landing’s role changed. The stone steps and river work documented here support a trade-history or ordinary riverside scene.
+    Time fit: morning 0.88, afternoon 0.68, evening 0.71, night 0.16.
+    Emotion fit: curiosity 0.91, admiration 0.80, pride 0.76, relief 0.74.
+    Time basis: Morning and low evening light suit the modest landing. Ferry references are historical.
+    Emotion basis: Ferry and granary history supports curiosity and civic pride. The smaller landing supports relief.
+    Evidence: S18 64; U84.
+
+78. Nandeshwar (Nandu) Ghat (nandeshwar_ghat)
+    Between Gola and Sakka. Stone steps lead past a platform of small shrines toward Nandishwar’s temple. The heritage account records a nearby akhara and a local craft association with baskets and poles. The low shrine platform and working neighborhood supply distinct visual detail.
+    Time fit: morning 0.89, afternoon 0.71, evening 0.70, night 0.17.
+    Emotion fit: curiosity 0.90, gratitude 0.84, admiration 0.84, pride 0.72.
+    Time basis: Morning favors the steps, shrine approaches and everyday craft context. The craft association is historical documentation.
+    Emotion basis: Shrines support gratitude; the akhara and basket-making history support curiosity and local pride.
+    Evidence: S18 64–65; U84.
+
+79. Sakka Ghat (sakka_ghat)
+    Between Nandeshwar and Telianala. A practical stone landing sits near the older Pranava Tirtha association and the Haridas Sevashram neighborhood. Heritage surveys record washing activity at this stretch. The low, open steps make a better riverfront anchor than the compact shrines set farther back.
+    Time fit: morning 0.88, afternoon 0.63, evening 0.71, night 0.15.
+    Emotion fit: curiosity 0.82, relief 0.80, admiration 0.72, gratitude 0.69.
+    Time basis: Morning best fits documented river work; open steps retain some evening usefulness without assuming a show.
+    Emotion basis: The quiet everyday riverfront is a strong relief fit. Water-tirtha and river-work associations support curiosity.
+    Evidence: S18 65; U84.
+
+80. Telianala (Teliyanala) Ghat (telianala_ghat)
+    Between Sakka and northern Phuta/Naya. The name preserves the memory of oil pressers and an old drain shown on earlier maps. Newer survey photographs show broad steps beside an ochre-walled residential frontage. Laundry and boats at the edge make practical visual cues, with the older Hiranyagarbha association in the background.
+    Time fit: morning 0.89, afternoon 0.69, evening 0.75, night 0.17.
+    Emotion fit: curiosity 0.91, admiration 0.78, pride 0.76, relief 0.73.
+    Time basis: Early and late light favor river work and frontage color. The historic drain is not depicted as an open current feature.
+    Emotion basis: The old drain, trade name and river work favor curiosity and local economic heritage pride.
+    Evidence: S18 65; NMCG; U84.
+
+81. Naya/Phuta Ghat (Prahlad stretch) (naya_phuta_ghat_north)
+    Between Telianala and Prahlad on the northern waterfront. The northern Naya remembers the Phuteshwar shrine and Gopratara Tirtha. The historical account links its current name to rebuilding after decline and describes a patron’s mansion uphill. Broad landing steps and the residential frontage ground the scene.
+    Time fit: morning 0.87, afternoon 0.72, evening 0.70, night 0.16.
+    Emotion fit: curiosity 0.90, admiration 0.83, gratitude 0.79, relief 0.76.
+    Time basis: Morning and daylight suit the recovered riverfront fabric. This is the northern Naya entry.
+    Emotion basis: Rebuilding and the northern Phuteshwar connection favor curiosity. The modest landing supports relief.
+    Evidence: S18 65–66; NMCG; U84.
+
+82. Prahlad (Prahalada) Ghat (prahlad_ghat)
+    Between northern Naya and Rajghat. The broad waterfront has early inscriptional associations and takes its name from the Vishnu devotee Prahlad. The nearby Narasimha shrine and annual lila give the stretch a distinct narrative. A later Nishada landing divides the historic frontage, offering quieter river-level scenes outside festival time.
+    Time fit: morning 0.91, afternoon 0.70, evening 0.77, night 0.21.
+    Emotion fit: gratitude 0.91, curiosity 0.93, admiration 0.86, excitement 0.73.
+    Time basis: Ordinary mornings suit the shrine approach; the lila is seasonal. Recent desilting reporting is context, not a permanent access rule.
+    Emotion basis: Prahlad’s devotion supports gratitude and the early records curiosity. The annual lila contributes bounded excitement.
+    Evidence: S18 66; NEWS82; U84.
+
+83. Rajghat Riverfront (rajghat)
+    Northern riverfront by Malviya Bridge, between Prahlad and Adi Keshav. An old ferry and settlement site now reads against the road-and-rail spans of Malviya Bridge, formerly the Dufferin Bridge. Excavations in the wider Rajghat area illuminate early Banaras. The bridge, steps and higher ground distinguish this ghat from Raja Ghat in the central stretch.
+    Time fit: morning 0.92, afternoon 0.78, evening 0.83, night 0.29.
+    Emotion fit: curiosity 0.94, admiration 0.88, pride 0.79, relief 0.73.
+    Time basis: Low-angle daylight silhouettes the bridge and reveals the river-step geography, with afternoon still usable.
+    Emotion basis: Archaeology and ferry history favor curiosity, infrastructure favors pride, and the open river views support admiration and relief.
+    Evidence: S18 66–67; U84.
+
+84. Adi Keshav Ghat (adi_keshav_ghat)
+    Northern end of the traditional sequence, by the Varuna–Ganga confluence. The landing sits below the Adi Keshav temple district overlooking the meeting of the Varuna and Ganga. The confluence is one of the five principal river pilgrimage stops and is documented in early inscriptions. Seeing the two channels and the high bank together gives this ghat its own scene geometry.
+    Time fit: morning 0.96, afternoon 0.73, evening 0.76, night 0.17.
+    Emotion fit: gratitude 0.95, admiration 0.92, curiosity 0.91, relief 0.84.
+    Time basis: Morning has the strongest river and pilgrimage fit. This stairway and confluence record is separate from the temple above.
+    Emotion basis: The northern confluence and five-place pilgrimage tradition support gratitude; the joining waters and early records support admiration and curiosity.
+    Evidence: S18 67–68; ADI; U84.
+

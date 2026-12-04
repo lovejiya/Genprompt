@@ -3,9 +3,9 @@
     "city": "varanasi",
     "timezone": "Asia/Kolkata",
     "PANCHANG_REQUIRED": "Use the listed defaults and ordinary weekday preferences for now. Lunar and seasonal observances, including Sawan Mondays, Navaratri and Lolark Shashthi, require a Varanasi Panchang for the requested date. Apply those overrides only after Panchang support is added.",
-    "landmarks_reviewed": 104,
-    "landmarks_with_options": 19,
-    "landmark_deity_pairs": 20,
+    "landmarks_reviewed": 172,
+    "landmarks_with_options": 60,
+    "landmark_deity_pairs": 71,
     "weekday_semantics": "IDs in weekdays are preferences within this landmark’s default options. An empty weekday list uses the defaults. An absent landmark has no assigned deity.",
     "visual_semantics": "Forms offer shrine-inspired, symbolic or traditional artistic depictions as described. Elements include traditional attributes, offerings and local visual cues. Use elements that fit the chosen form. Named, timed ceremonies are resolved by the separate ritual catalog."
   },
@@ -446,6 +446,24 @@
             "Ganga river steps",
             "oil lamp"
           ]
+        },
+        {
+          "id": "ganga_lalita",
+          "name": "Maa Ganga",
+          "aspect": "River goddess of the historically recorded makara niche and the modern Lalita riverfront devotion",
+          "forms": [
+            "A traditional Ganga relief on a makara beside the stone embankment",
+            "A symbolic kalasha and moving Ganga water beneath the corridor steps",
+            "A river-goddess emblem framed by the Lalita waterfront"
+          ],
+          "elements": [
+            "makara motif",
+            "kalasha",
+            "embankment niche",
+            "flower offering",
+            "river steps",
+            "moving water"
+          ]
         }
       ],
       "weekdays": {
@@ -554,6 +572,24 @@
             "Gauri Kund ledge",
             "red-and-white temple frontage"
           ]
+        },
+        {
+          "id": "ganga_kedar",
+          "name": "Maa Ganga",
+          "aspect": "The river goddess honored alongside the river-water pilgrimage of the Kedar approach",
+          "forms": [
+            "A symbolic vessel of Ganga water on the steep stone steps",
+            "A traditional Ganga-on-makara motif with the Kedar temple silhouette above",
+            "A restrained water-and-diya composition at the foot of the shrine approach"
+          ],
+          "elements": [
+            "brass water vessel",
+            "makara motif",
+            "oil diya",
+            "steep stone steps",
+            "river ripples",
+            "temple silhouette"
+          ]
         }
       ],
       "weekdays": {
@@ -590,6 +626,24 @@
             "water droplet",
             "low stone hall",
             "Panchganga stairway"
+          ]
+        },
+        {
+          "id": "ganga_panchganga",
+          "name": "Maa Ganga",
+          "aspect": "River goddess of the Panchganga sacred waters and river-shrine tradition",
+          "forms": [
+            "A traditional Ganga figure with a kalasha and makara",
+            "A symbolic water offering beside one of the stone shrine chambers",
+            "A river-goddess emblem with five converging lines representing the sacred confluence tradition"
+          ],
+          "elements": [
+            "kalasha",
+            "makara motif",
+            "stone shrine chamber",
+            "river water",
+            "brass diya",
+            "confluence emblem"
           ]
         }
       ],
@@ -712,17 +766,17 @@
         "sunday": []
       }
     },
-    "rajghat": {
+    "adi_keshav_ghat": {
       "default": [
         {
           "id": "vishnu_adi_keshav",
           "name": "Vishnu",
-          "aspect": "Adi Keshav at the Varuna–Ganga end of Rajghat",
+          "aspect": "Adi Keshav of the confluence and its river steps below the temple",
           "forms": [
-            "A conch and lotus set above the Varuna–Ganga confluence as a Keshav emblem",
-            "A symbolic tulsi and lamp offering on a stone landing near the Adi Keshav end of Rajghat",
-            "A traditional Vishnu silhouette with chakra and conch in a riverfront devotional composition",
-            "A carved conch-disc motif with converging water currents as the backdrop"
+            "A conch and lotus beside the two joining river currents as an Adi Keshav emblem",
+            "A symbolic tulsi offering and lamp on the landing below the Adi Keshav temple",
+            "A traditional Vishnu figure with chakra and conch against the Varuna–Ganga confluence",
+            "A devotional motif of Vishnu’s footprints and a brass vessel facing the river steps"
           ],
           "elements": [
             "shankha conch",
@@ -732,7 +786,1407 @@
             "small oil lamp",
             "confluence currents",
             "stone landing",
-            "riverbank shrine approach"
+            "riverbank shrine approach",
+            "Vishnu footprint motif"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "tulsi_ghat": {
+      "default": [
+        {
+          "id": "hanuman_tulsidas",
+          "name": "Hanuman",
+          "aspect": "The Hanuman shrine attached to the Tulsidas heritage precinct above Tulsi Ghat",
+          "forms": [
+            "A shrine-inspired Hanuman emblem above the river stairs",
+            "A symbolic gada beside a folio of the Ramcharitmanas",
+            "A devotional Hanuman with joined hands and Tulsidas-era stonework"
+          ],
+          "elements": [
+            "gada",
+            "vermilion",
+            "oil lamp",
+            "marigold",
+            "manuscript folio",
+            "upper river steps"
+          ]
+        },
+        {
+          "id": "krishna_kaliya_tulsi",
+          "name": "Krishna",
+          "aspect": "Kaliya-damana tradition associated with the annual Nag Nathaiya at Tulsi Ghat",
+          "forms": [
+            "A symbolic flute on a kadamba bough above the Ganga",
+            "A mythological Krishna poised on Kaliya as an artistic vignette",
+            "A flute and peacock feather reflected in still river water"
+          ],
+          "elements": [
+            "flute",
+            "kadamba branch",
+            "peacock feather",
+            "Kaliya hood motif",
+            "water reflection",
+            "stone steps"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "janaki_ghat": {
+      "default": [
+        {
+          "id": "sita_janaki",
+          "name": "Sita",
+          "aspect": "Janaki, whose shrine was endowed by Rani Kunvar of Sursand",
+          "forms": [
+            "A shrine-inspired image of Janaki on the quieter upper approach",
+            "An epic-art portrayal of Sita in forest-exile attire",
+            "A symbolic flower offering and Ramayana folio for Janaki"
+          ],
+          "elements": [
+            "flower tray",
+            "oil lamp",
+            "modest shrine niche",
+            "manuscript folio",
+            "forest garment",
+            "stone landing"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "mata_anandamayi_ghat": {
+      "default": [
+        {
+          "id": "annapurna_anandamayi",
+          "name": "Annapurna",
+          "aspect": "Annapurna of the Anandamayi Ashram precinct",
+          "forms": [
+            "A symbolic ladle and bowl before the ashram frontage",
+            "A traditional Annapurna figure offering nourishment",
+            "A composition of rice offerings beside an entrance lamp"
+          ],
+          "elements": [
+            "ladle",
+            "bowl of rice",
+            "brass lamp",
+            "offering cloth",
+            "ashram frontage",
+            "stone steps"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "vaccharaja_ghat": {
+      "default": [
+        {
+          "id": "ganga_vaccharaja",
+          "name": "Maa Ganga",
+          "aspect": "River goddess depicted on a makara in the shrine precinct above Vaccharaja",
+          "forms": [
+            "A shrine-inspired Ganga-on-makara relief over the landing",
+            "A river-goddess figure holding a kalasha and standing on a makara",
+            "A symbolic water pot and river petals on a shrine platform"
+          ],
+          "elements": [
+            "makara relief",
+            "brass kalasha",
+            "shrine platform",
+            "flower petals",
+            "stone steps",
+            "river ripples"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "panchkota_ghat": {
+      "default": [
+        {
+          "id": "kali_panchkota",
+          "name": "Kali",
+          "aspect": "Kali of the garden shrine within the Panchkota estate compound",
+          "forms": [
+            "A traditional Kali relief framed by a quiet estate garden wall",
+            "A shrine-inspired Kali image in a compact stone alcove",
+            "A symbolic flower offering before a simple Kali emblem"
+          ],
+          "elements": [
+            "garden wall",
+            "stone alcove",
+            "flower offerings",
+            "oil lamp",
+            "curved sword motif",
+            "estate gateway"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "niranjani_ghat": {
+      "default": [
+        {
+          "id": "karttikeya_niranjani",
+          "name": "Karttikeya",
+          "aspect": "Skanda of the Niranjani Akhara shrine precinct",
+          "forms": [
+            "A traditional Karttikeya with spear and peacock, set against the akhara’s quiet stone approach",
+            "A symbolic spear beside a carved peacock motif",
+            "A shrine-inspired Skanda relief with flowers and a small lamp"
+          ],
+          "elements": [
+            "shakti spear",
+            "peacock motif",
+            "flower offerings",
+            "brass lamp",
+            "monastic stonework",
+            "shrine threshold"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "hanuman_ghat": {
+      "default": [
+        {
+          "id": "hanuman_rameshwar_frontage",
+          "name": "Hanuman",
+          "aspect": "Hanuman of the upper shrine district adjoining Rameshwar and the Juna Akhara",
+          "forms": [
+            "A shrine-inspired Hanuman under the eaves of the riverward temple quarter",
+            "An artistic Hanuman in prayer with folded hands and a resting mace",
+            "A gada and a Ramayana folio on an upper step as an object-led motif"
+          ],
+          "elements": [
+            "gada",
+            "joined hands",
+            "vermilion",
+            "oil lamp",
+            "Ramayana folio",
+            "stone temple lane"
+          ]
+        },
+        {
+          "id": "shiva_rameshwar_hanuman",
+          "name": "Shiva",
+          "aspect": "Rameshwar of the Hanuman Ghat shrine district",
+          "forms": [
+            "A traditional Rameshwar lingam with a modest brass offering vessel",
+            "A symbolic lingam and five-linga motif referencing the Ramayana shrine group",
+            "A Shiva emblem set into a carved riverside-stone vignette"
+          ],
+          "elements": [
+            "Shivling",
+            "brass water vessel",
+            "bilva leaves",
+            "stone pedestal",
+            "five-linga motif",
+            "temple threshold"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "prachin_hanuman_ghat": {
+      "default": [
+        {
+          "id": "shiva_hanumadishwar",
+          "name": "Shiva",
+          "aspect": "Hanumadishwar, the Shiva-linga tradition of the older Hanuman stretch",
+          "forms": [
+            "A shrine-inspired lingam set into a rough stone niche beside the older steps",
+            "A water vessel and bilva sprig framing a Hanumadishwar emblem",
+            "A compact depiction of one of the Ramayana-associated Shiva lingas"
+          ],
+          "elements": [
+            "Shivling",
+            "cave-like niche",
+            "bilva sprig",
+            "brass lota",
+            "oil diya",
+            "older stone steps"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "karnataka_ghat": {
+      "default": [
+        {
+          "id": "ruru_bhairava",
+          "name": "Ruru Bhairav",
+          "aspect": "One of the eight guardian Bhairavas, whose small shrine is documented near the Karnataka–Hanuman frontage",
+          "forms": [
+            "A traditional black-stone Bhairav seated on his dog mount",
+            "An artistic dog-and-trident emblem in a low stone niche",
+            "A shrine-inspired dog-mounted guardian framed against a steep stone approach"
+          ],
+          "elements": [
+            "black stone",
+            "dog mount",
+            "trident",
+            "low stone niche",
+            "oil lamp",
+            "shrine platform"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "harishchandra_ghat": {
+      "default": [
+        {
+          "id": "shiva_harishchandreshwar",
+          "name": "Shiva",
+          "aspect": "Harishchandreshwar of the upper shrine approach beside Harishchandra Ghat",
+          "forms": [
+            "A quiet Harishchandreshwar lingam vignette on the upper approach",
+            "A brass lota and bilva leaves for a restrained Shiva composition",
+            "A traditional lingam and lamp against a river-facing wall"
+          ],
+          "elements": [
+            "Shivling",
+            "bilva leaves",
+            "brass lota",
+            "small lamp",
+            "upper shrine wall",
+            "distant river"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "kshemeshwar_ghat": {
+      "default": [
+        {
+          "id": "shiva_kshemeshwar",
+          "name": "Shiva",
+          "aspect": "The Kshemeshwar Shiva shrine above the steps",
+          "forms": [
+            "A shrine-inspired lingam at the end of the stone approach",
+            "A symbolic bilva offering beside a small brass water pot",
+            "A traditional trident and lingam relief against close-packed ghat masonry"
+          ],
+          "elements": [
+            "Shivling",
+            "bilva sprig",
+            "brass water pot",
+            "trident",
+            "stone threshold",
+            "oil lamp"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "narada_ghat": {
+      "default": [
+        {
+          "id": "shiva_naradeshwar",
+          "name": "Shiva",
+          "aspect": "Naradeshwar, the lingam associated by local tradition with the sage Narada",
+          "forms": [
+            "A Naradeshwar lingam framed by the upper shrine quarter",
+            "A Shiva emblem beside an offering vessel in filtered fig-tree light",
+            "A symbolic stone lingam under a peepal-leaf motif"
+          ],
+          "elements": [
+            "Shivling",
+            "peepal leaf",
+            "brass water vessel",
+            "oil lamp",
+            "stone plinth",
+            "Dattatreya Math approach"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "raja_ghat_amrit_rao": {
+      "default": [
+        {
+          "id": "annapurna_amrit_rao",
+          "name": "Annapurna",
+          "aspect": "Annapurna of the math adjoining Amrit Rao’s palace stairway",
+          "forms": [
+            "A traditional Annapurna with the vessel and ladle of nourishment",
+            "A red-stone stair scene using a ladle and a covered offering bowl",
+            "A symbolic grain offering inside a refectory-inspired arch"
+          ],
+          "elements": [
+            "ladle",
+            "offering bowl",
+            "grains",
+            "red sandstone",
+            "temple lamp",
+            "math stairway"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "sarveshwar_ghat": {
+      "default": [
+        {
+          "id": "shiva_sarveshwar",
+          "name": "Shiva",
+          "aspect": "Sarveshwar of the shrine district above the ghat",
+          "forms": [
+            "A shrine-inspired Shiva lingam on a compact upper landing",
+            "A bilva and water still life set beside a small Shiva emblem",
+            "A trident motif against tightly packed riverfront masonry"
+          ],
+          "elements": [
+            "Shivling",
+            "bilva",
+            "brass water vessel",
+            "trident",
+            "stone landing",
+            "shrine door"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "chausatthi_ghat": {
+      "default": [
+        {
+          "id": "devi_chausatthi",
+          "name": "Chausatthi Devi",
+          "aspect": "Goddess of the Chausatthi shrine and Kashi’s sixty-four Yogini tradition",
+          "forms": [
+            "A shrine-inspired Devi emblem at the head of the ghat stairs",
+            "An artistic ring of Yogini motifs around a central Devi symbol",
+            "A symbolic flower tray beside a small carved Yogini niche"
+          ],
+          "elements": [
+            "carved niche",
+            "flower tray",
+            "oil lamp",
+            "Yogini motif",
+            "stone stairway",
+            "red cloth"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "sheetla_ghat_dashashwamedh": {
+      "default": [
+        {
+          "id": "sheetla_central",
+          "name": "Sheetla Mata",
+          "aspect": "Sheetla of the flat-roofed shrine beside Dashashwamedh",
+          "forms": [
+            "A local shrine approach using a water vessel and a restrained Sheetla emblem",
+            "A traditional portrayal of Sheetla on a donkey holding a broom and water pot",
+            "A symbolic bundle of neem leaves beside a small vessel and lamp"
+          ],
+          "elements": [
+            "donkey motif",
+            "winnowing fan",
+            "broom",
+            "water pot",
+            "neem leaves",
+            "flat-roof shrine",
+            "oil lamp"
+          ]
+        },
+        {
+          "id": "ganga_sheetla",
+          "name": "Maa Ganga",
+          "aspect": "The river goddess associated with the central Sheetla ghat’s distinct river worship",
+          "forms": [
+            "A symbolic clay lamp and flower petals beside the central Sheetla steps",
+            "A traditional Ganga emblem with kalasha and makara framed by the small river landing",
+            "A quietly lit river-goddess relief beside a garland motif"
+          ],
+          "elements": [
+            "kalasha",
+            "makara motif",
+            "garland",
+            "small diya",
+            "stone landing",
+            "river reflections"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "tripura_bhairavi_ghat": {
+      "default": [
+        {
+          "id": "tripura_bhairavi",
+          "name": "Tripura Bhairavi",
+          "aspect": "The goddess for whom the central river stretch is named",
+          "forms": [
+            "A shrine-inspired goddess figure at the top of the narrow steps",
+            "A stylized devotional relief of Bhairavi against old city masonry",
+            "A symbolic red cloth and flower tray on a riverside shrine platform"
+          ],
+          "elements": [
+            "red cloth",
+            "flower tray",
+            "stone relief",
+            "oil lamp",
+            "upper shrine threshold",
+            "steep steps"
+          ]
+        },
+        {
+          "id": "adi_varahi",
+          "name": "Adi Varahi",
+          "aspect": "Boar-headed goddess of the Varahi shrine vicinity on the southern part of the Tripura Bhairavi stretch",
+          "forms": [
+            "A traditional boar-headed Varahi relief in a compact shrine setting",
+            "A devotional Varahi image framed by a low doorway and a lamp",
+            "An emblematic boar-head carving as an artistic reference to the goddess"
+          ],
+          "elements": [
+            "boar-head motif",
+            "carved stone relief",
+            "flower offering",
+            "brass lamp",
+            "shrine doorway",
+            "narrow stone lane"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "mir_ghat": {
+      "default": [
+        {
+          "id": "vishalakshi_mir",
+          "name": "Vishalakshi Devi",
+          "aspect": "The wide-eyed goddess of the Mir Ghat Shakti shrine approach",
+          "forms": [
+            "A shrine-inspired Vishalakshi figure at the end of the old-city lane",
+            "A wide-eyed Devi relief with floral offerings and carved temple framing",
+            "A symbolic shrine lamp and flower tray under a Dravidian-style doorway motif"
+          ],
+          "elements": [
+            "wide-eyed Devi motif",
+            "floral offerings",
+            "oil lamp",
+            "Dravidian temple ornament",
+            "red offering cloth",
+            "upper lane"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "nepali_ghat": {
+      "default": [
+        {
+          "id": "shiva_nepali_pashupatinath",
+          "name": "Shiva",
+          "aspect": "Pashupatinath above the Nepali Ghat staircase",
+          "forms": [
+            "A symbolic lingam at the foot of the old temple approach with the pagoda above",
+            "A carved timber Shiva motif beside a small Nandi symbol",
+            "A brass water vessel and bilva sprig framed by the temple’s broad eaves"
+          ],
+          "elements": [
+            "lingam emblem",
+            "small Nandi",
+            "bilva leaves",
+            "brass water vessel",
+            "carved timber",
+            "pagoda eaves",
+            "stone staircase"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "manikarnika_ghat": {
+      "default": [
+        {
+          "id": "shiva_tarakeshwar_manikarnika",
+          "name": "Shiva",
+          "aspect": "Tarakeshwar of the temple by the Manikarnika steps",
+          "forms": [
+            "A restrained Tarakeshwar lingam composition beside upper shrine stonework",
+            "A symbolic brass lota and a small oil lamp on a quiet landward platform",
+            "A traditional Shiva emblem in a carved temple frame at the kund approach"
+          ],
+          "elements": [
+            "Shivling",
+            "brass lota",
+            "oil lamp",
+            "stone threshold",
+            "kund railing",
+            "bilva leaves"
+          ]
+        },
+        {
+          "id": "vishnu_charan_paduka",
+          "name": "Vishnu",
+          "aspect": "Vishnu associated with the Charan Paduka and Chakrapushkarini Kund",
+          "forms": [
+            "A close study of Vishnu’s symbolic footprints on a marble slab",
+            "A symbolic chakra and lotus beside the kund",
+            "A traditional Vishnu relief framed by the stone pool approach"
+          ],
+          "elements": [
+            "charan paduka",
+            "marble slab",
+            "chakra discus",
+            "lotus",
+            "flower offerings",
+            "stone kund"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "sankatha_ghat": {
+      "default": [
+        {
+          "id": "sankatha_devi",
+          "name": "Sankatha Devi",
+          "aspect": "The goddess honored at the shrine district above Sankatha Ghat",
+          "forms": [
+            "A shrine-inspired silver-mask portrait framed by flower offerings",
+            "A quiet Sankatha altar composition with lamps and a doorway yantra",
+            "A symbolic flower tray against the stone of the upper shrine lane"
+          ],
+          "elements": [
+            "silver mask",
+            "Shri Yantra",
+            "brass lamp",
+            "flower offerings",
+            "stone gate",
+            "steep stairway"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "ganga_mahal_sankatha_ghat": {
+      "default": [
+        {
+          "id": "radha_krishna_ganga_mahal",
+          "name": "Radha and Krishna",
+          "aspect": "The Radha–Krishna shrine within Ganga Mahal II, beside Sankatha",
+          "forms": [
+            "A traditional Radha–Krishna pair with flute and floral framing",
+            "A symbolic flute and lotus against an octagonal palace-porch motif",
+            "A devotional miniature of Radha and Krishna inspired by the palace shrine association"
+          ],
+          "elements": [
+            "bamboo flute",
+            "lotus",
+            "peacock feather",
+            "flower garland",
+            "octagonal porch",
+            "stone-slab approach"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "bhonsala_ghat": {
+      "default": [
+        {
+          "id": "lakshmi_narayan_bhonsala",
+          "name": "Lakshmi and Narayan",
+          "aspect": "The Vaishnava pair whose temple belongs to the Nagpur estate frontage",
+          "forms": [
+            "A traditional Lakshmi–Narayan pair with lotus and Vishnu’s conch",
+            "A symbolic conch and lotus in a carved palace-spire frame",
+            "A stone-relief-style pair with an understated naga border drawn from local architecture"
+          ],
+          "elements": [
+            "lotus",
+            "shankha conch",
+            "chakra discus",
+            "naga border",
+            "carved spire",
+            "oil lamp"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "naya_ghat_agnishwar": {
+      "default": [
+        {
+          "id": "shiva_agnishwar",
+          "name": "Shiva",
+          "aspect": "Agnishwar of the Patni Tola temple and Agni Tirtha tradition",
+          "forms": [
+            "A stone lingam on a compact upper shrine landing",
+            "A symbolic brass water offering and a low lamp flame for Agnishwar",
+            "A small Shiva relief framed by the narrow old-city approach"
+          ],
+          "elements": [
+            "Shivling",
+            "bilva sprig",
+            "small oil lamp",
+            "brass lota",
+            "stone niche",
+            "old-city lane"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "ganesha_ghat": {
+      "default": [
+        {
+          "id": "ganesha_amrit_vinayak",
+          "name": "Ganesha",
+          "aspect": "Amrit Vinayak, the shrine from which Ganesh Ghat takes its name",
+          "forms": [
+            "A traditional seated Ganesha with a bowl of modaks",
+            "A shrine-inspired elephant-headed relief against the stone steps",
+            "A symbolic arrangement of modaks and a small brass lamp beside a Ganesha emblem"
+          ],
+          "elements": [
+            "elephant head",
+            "modak bowl",
+            "broken tusk",
+            "brass lamp",
+            "stone shrine",
+            "flower petals"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "rama_ghat": {
+      "default": [
+        {
+          "id": "rama_panchayatana",
+          "name": "Rama",
+          "aspect": "Rama of the Panchayatana temple precinct above Rama Ghat",
+          "forms": [
+            "A traditional Rama holding a bow at the head of the ghat approach",
+            "A Ram Darbar-inspired grouping centered on Rama",
+            "A symbolic bow and quiver with a quiet shrine lamp against stepped masonry"
+          ],
+          "elements": [
+            "bow",
+            "quiver",
+            "oil lamp",
+            "Ram Darbar motif",
+            "stone stairs",
+            "flower tray"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "jatar_ghat": {
+      "default": [
+        {
+          "id": "lakshmi_narayan_jatar",
+          "name": "Lakshmi and Narayan",
+          "aspect": "The Lakshmi Narayan temple associated with the Jatar estate building",
+          "forms": [
+            "A devotional Lakshmi–Narayan pair with a colored-glass border inspired by the temple",
+            "A conch and lotus still life framed by a geometric window motif",
+            "A traditional Vaishnava relief with a pedestal illuminated by colored light"
+          ],
+          "elements": [
+            "lotus",
+            "shankha conch",
+            "chakra discus",
+            "colored-glass pattern",
+            "oil lamp",
+            "estate facade"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "mangala_gauri_ghat": {
+      "default": [
+        {
+          "id": "mangala_gauri",
+          "name": "Mangala Gauri",
+          "aspect": "The auspicious form of Gauri honored in the upper temple precinct",
+          "forms": [
+            "A shrine-inspired Mangala Gauri image at the end of a steep approach",
+            "A traditional Gauri figure with flowers and a small lamp",
+            "A symbolic offering of petals and a vessel before a Gauri motif"
+          ],
+          "elements": [
+            "flower offerings",
+            "brass vessel",
+            "oil lamp",
+            "stone doorway",
+            "ghat steps",
+            "temple alcove"
+          ]
+        },
+        {
+          "id": "surya_mayukh_aditya",
+          "name": "Surya",
+          "aspect": "Mayukh Aditya of the local solar shrine circuit",
+          "forms": [
+            "A symbolic sun disc against the upper shrine masonry",
+            "A traditional Surya image with raised lotuses, rendered as an artistic relief",
+            "A brass offering vessel beside a radiant solar emblem"
+          ],
+          "elements": [
+            "sun disc",
+            "lotus pair",
+            "brass water vessel",
+            "stone niche",
+            "radial rays",
+            "shrine steps"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "veni_madhav_ghat": {
+      "default": [
+        {
+          "id": "vishnu_bindu_madhav",
+          "name": "Vishnu",
+          "aspect": "Bindu Madhav of the shrine above the wider Veni Madhav–Panchganga stretch",
+          "forms": [
+            "A symbolic shaligram and conch above the lower river steps",
+            "A traditional Vishnu relief with Garuda and a chakra motif",
+            "A quiet offering of tulsi and a lamp against the stone stairway"
+          ],
+          "elements": [
+            "shaligram",
+            "shankha conch",
+            "chakra discus",
+            "Garuda motif",
+            "tulsi sprig",
+            "stone stairway"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "durga_ghat": {
+      "default": [
+        {
+          "id": "durga_brahmacharini",
+          "name": "Brahmacharini Durga",
+          "aspect": "The Durga form worshipped above Durga Ghat, separate from the Durgakund shrine",
+          "forms": [
+            "A traditional ascetic goddess with prayer beads and a water pot",
+            "A symbolic rosary and kamandalu on a stone stair landing",
+            "A shrine-inspired Devi relief with flowers and the rhythmic steps below"
+          ],
+          "elements": [
+            "prayer beads",
+            "kamandalu",
+            "offering flowers",
+            "oil lamp",
+            "stone landing",
+            "stair rhythm"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "brahma_ghat": {
+      "default": [
+        {
+          "id": "brahma_river_steps",
+          "name": "Brahma",
+          "aspect": "Brahma of the river-step image and the ghat’s fourfold stair symbolism",
+          "forms": [
+            "A traditional Brahma figure with a water vessel and multiple faces",
+            "A symbolic four-direction motif behind a brass vessel on the steps",
+            "A shrine-inspired Brahma relief in a stone stair niche"
+          ],
+          "elements": [
+            "multiple faces",
+            "water vessel",
+            "rosary motif",
+            "four-direction emblem",
+            "stair niche",
+            "stone landing"
+          ]
+        },
+        {
+          "id": "shiva_brahmeshwar",
+          "name": "Shiva",
+          "aspect": "Brahmeshwar of the separate Shiva shrine approach above Brahma Ghat",
+          "forms": [
+            "A Brahmeshwar lingam vignette framed by a separate stone stairway",
+            "A five-element emblem surrounding a symbolic Shivling",
+            "A brass lota and a bilva sprig at an upper threshold"
+          ],
+          "elements": [
+            "Shivling",
+            "bilva sprig",
+            "brass lota",
+            "five-element motif",
+            "stair landing",
+            "oil lamp"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "adi_sheetla_ghat": {
+      "default": [
+        {
+          "id": "sheetla_north",
+          "name": "Sheetla Mata",
+          "aspect": "Sheetla of the old northern shrine beside Bundi Parakota",
+          "forms": [
+            "A shrine-inspired Sheetla emblem at the northern Bundi approach",
+            "A traditional donkey-mounted figure with broom and water vessel",
+            "A symbolic water pot with a sprig of neem and a modest lamp"
+          ],
+          "elements": [
+            "donkey motif",
+            "broom",
+            "water pot",
+            "neem leaves",
+            "oil lamp",
+            "northern shrine doorway"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "hanumangarhi_ghat": {
+      "default": [
+        {
+          "id": "hanuman_hanumangarhi",
+          "name": "Hanuman",
+          "aspect": "Hanuman of the Mahatyagi Ashram precinct and its Ayodhya association",
+          "forms": [
+            "A traditional Hanuman figure with a gada by a river-facing ashram",
+            "A devotional Hanuman with joined hands at a low shrine",
+            "A symbolic gada and lamp in a stone monastery vignette"
+          ],
+          "elements": [
+            "gada",
+            "joined hands",
+            "vermilion",
+            "oil lamp",
+            "ashram frontage",
+            "upper ghat steps"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "gai_ghat": {
+      "default": [
+        {
+          "id": "samhara_bhairav_gai",
+          "name": "Samhara Bhairav",
+          "aspect": "A guardian Bhairava within the shrine district above Gai Ghat",
+          "forms": [
+            "A traditional Bhairava guardian relief with a trident and dog emblem",
+            "A symbolic doorway composition with a lamp and guardian staff",
+            "A compact stone guardian image beside the upper shrine lane"
+          ],
+          "elements": [
+            "trident",
+            "dog motif",
+            "small diya",
+            "guardian staff",
+            "stone shrine threshold",
+            "upper temple lane"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "badri_narayan_ghat": {
+      "default": [
+        {
+          "id": "vishnu_badri_narayan",
+          "name": "Vishnu",
+          "aspect": "Badri Narayan, the Banaras shrine recalling the Himalayan Badrinath tradition",
+          "forms": [
+            "A traditional Narayan icon with conch and discus near the river-facing temple",
+            "A symbolic conch and tulsi offering on a stone platform",
+            "A Vishnu relief with a small abstract mountain emblem acknowledging the Badrinath link"
+          ],
+          "elements": [
+            "shankha conch",
+            "chakra discus",
+            "tulsi sprig",
+            "palace edge",
+            "shrine step",
+            "mountain emblem"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "trilochan_ghat": {
+      "default": [
+        {
+          "id": "shiva_trilochaneshwar",
+          "name": "Shiva",
+          "aspect": "Trilochaneshwar, the three-eyed Shiva whose temple gives the ghat its name",
+          "forms": [
+            "A shrine-inspired Shiva lingam under a temple arcade",
+            "A traditional Shiva figure with a third-eye emblem and trident",
+            "A symbolic three-eye-and-bilva composition in a stepped temple frame"
+          ],
+          "elements": [
+            "Shivling",
+            "third-eye motif",
+            "trident",
+            "bilva sprig",
+            "offering vessel",
+            "temple arcade"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "nandeshwar_ghat": {
+      "default": [
+        {
+          "id": "shiva_nandishwar",
+          "name": "Shiva",
+          "aspect": "Nandishwar of the upper temple and stairway shrine group",
+          "forms": [
+            "A Shiva lingam and Nandi motif on the small upper shrine platform",
+            "A symbolic Shiva offering beside a carved stone doorway",
+            "A lingam vignette with a water vessel, leaves and low riverfront light"
+          ],
+          "elements": [
+            "Shivling",
+            "Nandi motif",
+            "brass water vessel",
+            "bilva leaves",
+            "stone shrine platform",
+            "oil lamp"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "prahlad_ghat": {
+      "default": [
+        {
+          "id": "narasimha_prahlad",
+          "name": "Narasimha",
+          "aspect": "The lion-headed Vishnu form honored in the shrine and lila tradition of Prahlad Ghat",
+          "forms": [
+            "A traditional lion-headed Narasimha with Prahlad in joined-hand devotion",
+            "A noncombat protector portrait as an artistic relief at the upper shrine",
+            "A symbolic lion-face carving and conch with a small devotional lamp"
+          ],
+          "elements": [
+            "lion face",
+            "chakra discus",
+            "shankha conch",
+            "joined hands",
+            "stone relief",
+            "shrine lamp"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "rajghat": {
+      "default": [
+        {
+          "id": "ganga_rajghat",
+          "name": "Maa Ganga",
+          "aspect": "River goddess honored at Raj Ghat near Malviya Bridge",
+          "forms": [
+            "A symbolic water vessel and lamp beside the bridge-side steps",
+            "A traditional Ganga figure on a makara with a kalasha",
+            "A river-goddess motif carried by the converging lines of the old ferry view"
+          ],
+          "elements": [
+            "kalasha",
+            "makara motif",
+            "brass lamp",
+            "river ripples",
+            "bridge silhouette",
+            "stone landing"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "rajendra_prasad_ghat": {
+      "default": [
+        {
+          "id": "ganga_rajendra_prasad",
+          "name": "Maa Ganga",
+          "aspect": "The river goddess in the local river devotion of Rajendra Prasad Ghat",
+          "forms": [
+            "A traditional Ganga image holding a water pot with a makara emblem",
+            "A symbolic diya and flower tray beside the open river landing",
+            "A small Ganga relief against the wide steps toward Godowlia"
+          ],
+          "elements": [
+            "water pot",
+            "makara motif",
+            "brass diya",
+            "flower tray",
+            "broad stone steps",
+            "river reflections"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "namo_ghat": {
+      "default": [
+        {
+          "id": "ganga_namo",
+          "name": "Maa Ganga",
+          "aspect": "The river goddess honored at the modern Khidkiya/Namo waterfront",
+          "forms": [
+            "A river-goddess water-pot emblem against the open modern promenade",
+            "A traditional Ganga figure on a makara with a distant folded-hands sculpture",
+            "A symbolic lamp and brass vessel looking out from the Namo steps"
+          ],
+          "elements": [
+            "water pot",
+            "makara motif",
+            "folded-hands sculpture",
+            "modern promenade",
+            "brass diya",
+            "river skyline"
           ]
         }
       ],
