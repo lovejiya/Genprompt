@@ -133,7 +133,7 @@ MODE_INSTRUCTIONS = {
         'This is a devotional image. Select exactly one offered weekday deity and list it first. It is the main '
         'focus of the whole image. Strongly prefer the deity alone; add original_subject only as a small '
         'supporting element when it feels completely natural to the deity. Keep the background subdued, '
-        'secondary and in harmony with the deity. Follow any required deity and landmark pairing in the menu. '
+        'secondary and in harmony with the deity. A landmark is optional. '
         + DEVOTIONAL_ICONOGRAPHY
         + 'Build an original composition with your own pose details, setting, colours and light. '
         + DEVOTIONAL_SYMBOLISM
@@ -169,7 +169,6 @@ def scene_instructions(inputs, guidance=None, guardrails=None):
             instructions = instructions.replace(BASE_SCENE_GUIDANCE, ' '.join(guidance), 1)
         if inputs['location'] != 'Mumbai':
             instructions = instructions.replace('Mumbai', inputs['location'])
-            instructions += '\nKeep the setting in the selected city even if the quote names another city.'
         instructions = f'{instructions}\n\n{MODE_INSTRUCTIONS[inputs["devotional"]]}'
     if guardrails:
         instructions += (
@@ -246,24 +245,6 @@ def build_scene_request(inputs, context, shortlist):
             {key: landmark[key] for key in ('id', 'name', 'score', 'visual_description')}
             for landmark in shortlist['landmarks']
         ]
-    if any(option.get('landmark_id') for option in shortlist['deities']):
-        menu['deity_instruction'] = (
-            'Choose one offered deity and select its landmark_id as your named background. '
-            'That landmark is required for this scene. Prefer weekday_preferred options when they fit the quote.'
-        )
-    if shortlist.get('rituals'):
-        for option in menu['landmark_options']:
-            rituals = [
-                {'name': ritual['name'], 'elements': ritual['elements']}
-                for ritual in shortlist['rituals'] if ritual['landmark_id'] == option['id']
-            ]
-            if rituals:
-                option['ritual_options'] = rituals
-        menu['ritual_instruction'] = (
-            'Depict one listed ritual only if its landmark is selected as a background. '
-            'Use its listed visual elements and preserve the selected landmark. '
-            'Otherwise use an ordinary setting.'
-        )
     menu['layouts'] = LAYOUTS
     text_fields = SOLID_SCENE_TEXT_FIELDS if solid_color else SCENE_TEXT_FIELDS
     properties = {field: {'type': 'string'} for field in text_fields}
@@ -300,17 +281,6 @@ def parse_scene(response, shortlist, *, solid_color=False):
             name = field.removeprefix('selected_').removesuffix('_ids')
             raise RuntimeError(f'Gemini returned invalid {name} choices. Please retry.')
 
-    varanasi_deities = {
-        option['id']: option['landmark_id'] for option in shortlist['deities'] if 'landmark_id' in option
-    }
-    if varanasi_deities:
-        subject_id = scene['selected_subject_ids'][0]
-        if subject_id not in varanasi_deities:
-            raise RuntimeError('Gemini did not select an offered deity. Please retry.')
-        landmark_id = varanasi_deities[subject_id]
-        if landmark_id and landmark_id not in scene.get('selected_background_ids', ()):
-            raise RuntimeError('Gemini did not pair the deity with its landmark. Please retry.')
-
     if solid_color:
         color = scene['background_color'].strip()
         if not re.fullmatch(r'#[0-9a-fA-F]{6}', color):
@@ -321,13 +291,6 @@ def parse_scene(response, shortlist, *, solid_color=False):
     layout_id = scene.get('selected_layout_id')
     if not isinstance(layout_id, str) or layout_id not in LAYOUTS:
         raise RuntimeError('Gemini returned an unavailable layout. Please retry.')
-
-    scene.pop('ritual', None)
-    if not solid_color:
-        backgrounds = scene['selected_background_ids']
-        ritual = next((entry for entry in shortlist.get('rituals', ()) if entry['landmark_id'] in backgrounds), None)
-        if ritual:
-            scene['ritual'] = ritual
     return scene
 
 
@@ -358,9 +321,6 @@ def build_final_prompt(scene, inputs):
         )
     else:
         artwork = f'{scene["full_prompt"].strip()} '
-        if ritual := scene.get('ritual'):
-            elements = ', '.join(ritual['elements'])
-            artwork += f'Depict {ritual["name"]} at the selected landmark, using {elements}. '
     return (
         f'{artwork}'
         f'{devotion if inputs["devotional"] else ""}'
