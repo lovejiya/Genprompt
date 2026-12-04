@@ -1,0 +1,2717 @@
+{
+  "meta": {
+    "version": "2.0",
+    "city": "varanasi",
+    "total": 104,
+    "format": "goemotions_sparse",
+    "note": "Emotions use GoEmotions 27+neutral labels. Only non-zero scores listed. time_of_day scores 0.0-1.0 indicate suitability."
+  },
+  "landmarks": [
+    {
+      "id": "kashi_vishwanath_temple",
+      "name": "Shri Kashi Vishwanath Temple",
+      "type": "temple",
+      "location": "Lahori Tola, near the old-city Chowk",
+      "visual_description": "A gilt spire rises above the inner temple compound. The scene begins in narrow neighbourhood approaches and opens into wider spaces where pilgrims queue for darshan.",
+      "time_of_day": {
+        "morning": 0.86,
+        "afternoon": 0.57,
+        "evening": 0.96,
+        "night": 0.56
+      },
+      "emotions": {
+        "gratitude": 0.94,
+        "admiration": 0.89,
+        "nervousness": 0.55
+      },
+      "keywords": [
+        "lahori_tola",
+        "shiva_temple",
+        "jyotirlinga",
+        "gilded_spire",
+        "darshan_queue",
+        "temple_bells",
+        "old_city_pilgrimage",
+        "offerings"
+      ]
+    },
+    {
+      "id": "kashi_vishwanath_dham",
+      "name": "Kashi Vishwanath Dham Corridor",
+      "type": "civic_precinct",
+      "location": "Between the Kashi Vishwanath Temple and the Ganga Dwar river approach",
+      "visual_description": "Paved courts and broad stone approaches connect the temple precinct to the river. The change in scale is legible beside the adjoining old-city lanes.",
+      "time_of_day": {
+        "morning": 0.86,
+        "afternoon": 0.57,
+        "evening": 0.96,
+        "night": 0.56
+      },
+      "emotions": {
+        "admiration": 0.91,
+        "curiosity": 0.84,
+        "gratitude": 0.76
+      },
+      "keywords": [
+        "ganga_dwar",
+        "corridor",
+        "stone_plaza",
+        "pilgrim_circulation",
+        "temple_access",
+        "lahori_tola",
+        "riverside_gateway"
+      ]
+    },
+    {
+      "id": "sankat_mochan_temple",
+      "name": "Sankat Mochan Hanuman Temple",
+      "type": "temple",
+      "location": "Sankat Mochan Road, near Lanka",
+      "visual_description": "A shaded temple compound opens off a busy local road. Offerings, queue barriers and the sound of worship mark changes in activity through the day.",
+      "time_of_day": {
+        "morning": 0.86,
+        "afternoon": 0.57,
+        "evening": 0.96,
+        "night": 0.56
+      },
+      "emotions": {
+        "gratitude": 0.92,
+        "love": 0.84,
+        "admiration": 0.77
+      },
+      "keywords": [
+        "sankat_mochan",
+        "hanuman_temple",
+        "laddoo_offering",
+        "shaded_courtyard",
+        "darshan_queue",
+        "temple_bells",
+        "lanka"
+      ]
+    },
+    {
+      "id": "tulsi_manas_mandir",
+      "name": "Tulsi Manas Mandir",
+      "type": "temple",
+      "location": "Durgakund, near the Durga Temple",
+      "visual_description": "White marble walls carry lines from the Ramcharitmanas. The quiet reading surfaces and the approach garden give the temple its visual rhythm.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.19
+      },
+      "emotions": {
+        "admiration": 0.89,
+        "gratitude": 0.78,
+        "curiosity": 0.81
+      },
+      "keywords": [
+        "durgakund",
+        "ramcharitmanas",
+        "marble_inscriptions",
+        "tulsidas",
+        "devotional_literature",
+        "temple_garden"
+      ]
+    },
+    {
+      "id": "durga_temple_durgakund",
+      "name": "Durga Temple at Durgakund",
+      "type": "temple",
+      "location": "Durgakund Road, Bhelupur",
+      "visual_description": "Red-orange temple forms rise beside the tank precinct. The approach links the active temple edge to water, pavement sellers and the neighbourhood road.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.65,
+        "evening": 0.85,
+        "night": 0.35
+      },
+      "emotions": {
+        "gratitude": 0.89,
+        "admiration": 0.87,
+        "curiosity": 0.73
+      },
+      "keywords": [
+        "durgakund",
+        "red_temple",
+        "nagara_shikhara",
+        "temple_tank",
+        "ritual_offerings",
+        "bhelupur"
+      ]
+    },
+    {
+      "id": "durgakund_tank",
+      "name": "Durga Kund",
+      "type": "water_tank",
+      "location": "Beside Durga Temple, Bhelupur",
+      "visual_description": "The rectilinear water tank sets an open foreground beside the temple. Steps, railings and a surrounding road frame the water on different sides.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.19
+      },
+      "emotions": {
+        "curiosity": 0.82,
+        "admiration": 0.78,
+        "relief": 0.65
+      },
+      "keywords": [
+        "durgakund",
+        "stepped_tank",
+        "water_reflections",
+        "temple_precinct",
+        "bhelupur",
+        "urban_waterbody"
+      ]
+    },
+    {
+      "id": "kaal_bhairav_temple",
+      "name": "Shri Kaal Bhairav Temple",
+      "type": "temple",
+      "location": "Bhaironath neighbourhood, near Maidagin",
+      "visual_description": "A temple in the northern old-city lanes is approached past offerings and queueing devotees. The courtyard and street are closely joined in this pilgrimage stop.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.65,
+        "evening": 0.85,
+        "night": 0.35
+      },
+      "emotions": {
+        "gratitude": 0.9,
+        "curiosity": 0.84,
+        "admiration": 0.76
+      },
+      "keywords": [
+        "bhaironath",
+        "kaal_bhairav",
+        "kashi_kotwal",
+        "darshan_queue",
+        "old_city_lanes",
+        "maidagin"
+      ]
+    },
+    {
+      "id": "bharat_mata_mandir",
+      "name": "Bharat Mata Mandir",
+      "type": "monument",
+      "location": "Mahatma Gandhi Kashi Vidyapith precinct, near Sigra",
+      "visual_description": "The central feature is a carved relief map of undivided India set inside a hall. Visitors see mountain ranges and river basins from the surrounding floor.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.19
+      },
+      "emotions": {
+        "curiosity": 0.95,
+        "pride": 0.87,
+        "admiration": 0.83
+      },
+      "keywords": [
+        "marble_relief_map",
+        "topographic_model",
+        "kashi_vidyapith",
+        "sigra",
+        "geography",
+        "independence_era",
+        "civic_memory"
+      ]
+    },
+    {
+      "id": "bhu_campus",
+      "name": "Banaras Hindu University Campus",
+      "type": "university",
+      "location": "Lanka entrance and BHU grounds, south Varanasi",
+      "visual_description": "The Malaviya Gate opens onto broad, tree-lined roads. Lecture buildings, cycles and student movement create a campus setting on a different scale from the older lanes.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.94,
+        "evening": 0.65,
+        "night": 0.26
+      },
+      "emotions": {
+        "curiosity": 0.91,
+        "pride": 0.83,
+        "relief": 0.74
+      },
+      "keywords": [
+        "bhu",
+        "lanka",
+        "malaviya_gate",
+        "university_avenue",
+        "student_life",
+        "tree_canopy",
+        "campus_bicycle"
+      ]
+    },
+    {
+      "id": "new_vishwanath_temple_bhu",
+      "name": "New Vishwanath Temple at BHU",
+      "type": "temple",
+      "location": "Within Banaras Hindu University, south Varanasi",
+      "visual_description": "A tall pale spire rises above a spacious campus temple court. Students and visitors use the courtyard and approach paths at different times of day.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.65,
+        "evening": 0.85,
+        "night": 0.35
+      },
+      "emotions": {
+        "admiration": 0.89,
+        "gratitude": 0.84,
+        "relief": 0.75
+      },
+      "keywords": [
+        "bhu",
+        "new_vishwanath_temple",
+        "birla_temple",
+        "temple_spire",
+        "campus_courtyard",
+        "stone_steps"
+      ]
+    },
+    {
+      "id": "bharat_kala_bhavan",
+      "name": "Bharat Kala Bhavan",
+      "type": "museum",
+      "location": "Banaras Hindu University campus",
+      "visual_description": "Galleries display painting, sculpture, textiles and other objects associated with the region and India more broadly. Museum cases and miniature details reward slow looking.",
+      "time_of_day": {
+        "morning": 0.83,
+        "afternoon": 0.96,
+        "evening": 0.54,
+        "night": 0.08
+      },
+      "emotions": {
+        "curiosity": 0.96,
+        "admiration": 0.9,
+        "pride": 0.82
+      },
+      "keywords": [
+        "bhu",
+        "bharat_kala_bhavan",
+        "miniature_painting",
+        "museum_textiles",
+        "sculpture_gallery",
+        "art_history",
+        "collection_cases"
+      ]
+    },
+    {
+      "id": "ramnagar_fort",
+      "name": "Ramnagar Fort and Museum",
+      "type": "fort",
+      "location": "Ramnagar, east bank of the Ganga",
+      "visual_description": "Sandstone walls, balconies and courtyards face the river. The collection of court objects and vehicles adds an interior layer to the riverside fort.",
+      "time_of_day": {
+        "morning": 0.83,
+        "afternoon": 0.96,
+        "evening": 0.54,
+        "night": 0.08
+      },
+      "emotions": {
+        "admiration": 0.92,
+        "curiosity": 0.91,
+        "pride": 0.72
+      },
+      "keywords": [
+        "ramnagar",
+        "east_bank",
+        "sandstone_fort",
+        "palanquin",
+        "royal_collection",
+        "river_balcony",
+        "court_history"
+      ]
+    },
+    {
+      "id": "ramnagar_bazaar",
+      "name": "Ramnagar Bazaar",
+      "type": "market",
+      "location": "Ramnagar town streets near the fort",
+      "visual_description": "Shops and snack counters occupy the approach from the town into the fort precinct. Scooters and market pedestrians share the street frontage.",
+      "time_of_day": {
+        "morning": 0.89,
+        "afternoon": 0.89,
+        "evening": 0.76,
+        "night": 0.29
+      },
+      "emotions": {
+        "curiosity": 0.82,
+        "joy": 0.77,
+        "desire": 0.68
+      },
+      "keywords": [
+        "ramnagar",
+        "east_bank",
+        "market_street",
+        "sweet_shop",
+        "lassi_counter",
+        "fort_approach"
+      ]
+    },
+    {
+      "id": "ramnagar_durga_temple",
+      "name": "Durga Mandir, Ramnagar",
+      "type": "temple",
+      "location": "Ramnagar, east of the Ganga",
+      "visual_description": "A carved historic temple stands inland from the fort. Its stone detail and town setting distinguish it from the temple beside Durgakund in Varanasi proper.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.19
+      },
+      "emotions": {
+        "admiration": 0.86,
+        "gratitude": 0.77,
+        "curiosity": 0.81
+      },
+      "keywords": [
+        "ramnagar",
+        "durga_temple",
+        "carved_stone",
+        "historic_shrine",
+        "east_bank"
+      ]
+    },
+    {
+      "id": "sarnath_buddhist_site",
+      "name": "Ancient Buddhist Site of Sarnath",
+      "type": "archaeological_site",
+      "location": "Sarnath, northeast of central Varanasi",
+      "visual_description": "Monastic foundations and stupas sit in an open archaeological landscape. Pathways link the brick remains to the first-sermon associations of the site.",
+      "time_of_day": {
+        "morning": 0.83,
+        "afternoon": 0.96,
+        "evening": 0.54,
+        "night": 0.08
+      },
+      "emotions": {
+        "admiration": 0.96,
+        "curiosity": 0.93,
+        "gratitude": 0.8
+      },
+      "keywords": [
+        "sarnath",
+        "unesco_world_heritage",
+        "first_sermon",
+        "buddhist_pilgrimage",
+        "brick_monastery",
+        "archaeological_landscape",
+        "excavated_foundations"
+      ]
+    },
+    {
+      "id": "dhamek_stupa",
+      "name": "Dhamek Stupa",
+      "type": "monument",
+      "location": "Ancient Buddhist Site of Sarnath",
+      "visual_description": "A large cylindrical stupa rises from the grass. Close inspection of its stone bands reveals carved patterns below the projecting brickwork.",
+      "time_of_day": {
+        "morning": 0.83,
+        "afternoon": 0.96,
+        "evening": 0.54,
+        "night": 0.08
+      },
+      "emotions": {
+        "admiration": 0.96,
+        "curiosity": 0.9,
+        "gratitude": 0.78
+      },
+      "keywords": [
+        "sarnath",
+        "dhamek_stupa",
+        "cylindrical_stupa",
+        "stone_carving",
+        "buddhist_archaeology",
+        "brick_mass",
+        "first_sermon"
+      ]
+    },
+    {
+      "id": "chaukhandi_stupa",
+      "name": "Chaukhandi Stupa",
+      "type": "monument",
+      "location": "Sarnath approach, south of the main archaeological enclosure",
+      "visual_description": "A tiered brick mound carries an octagonal tower. The profile makes the different building phases visible across the open grounds.",
+      "time_of_day": {
+        "morning": 0.83,
+        "afternoon": 0.96,
+        "evening": 0.54,
+        "night": 0.08
+      },
+      "emotions": {
+        "curiosity": 0.94,
+        "admiration": 0.9,
+        "surprise": 0.7
+      },
+      "keywords": [
+        "sarnath",
+        "chaukhandi",
+        "brick_mound",
+        "octagonal_tower",
+        "buddhist_archaeology",
+        "landmark_silhouette"
+      ]
+    },
+    {
+      "id": "sarnath_archaeological_museum",
+      "name": "Archaeological Museum, Sarnath",
+      "type": "museum",
+      "location": "Sarnath, across the road from the main ruins",
+      "visual_description": "Sculpture galleries hold the Ashokan Lion Capital and excavated stone objects. Museum display surfaces allow closer inspection of the material than the ruins outside.",
+      "time_of_day": {
+        "morning": 0.83,
+        "afternoon": 0.96,
+        "evening": 0.54,
+        "night": 0.08
+      },
+      "emotions": {
+        "curiosity": 0.96,
+        "admiration": 0.95,
+        "pride": 0.89
+      },
+      "keywords": [
+        "sarnath",
+        "ashoka_lion_capital",
+        "stone_sculpture",
+        "museum_gallery",
+        "mauryan_art",
+        "buddhist_iconography",
+        "national_emblem"
+      ]
+    },
+    {
+      "id": "mulagandha_kuti_vihara",
+      "name": "Mulagandha Kuti Vihara",
+      "type": "monastery",
+      "location": "Near the Sarnath archaeological precinct",
+      "visual_description": "The Maha Bodhi Society temple has a stepped monumental frontage and painted interiors. The grounds connect worship, murals and the Bodhi tree precinct.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.65,
+        "evening": 0.85,
+        "night": 0.35
+      },
+      "emotions": {
+        "admiration": 0.9,
+        "gratitude": 0.88,
+        "curiosity": 0.8
+      },
+      "keywords": [
+        "sarnath",
+        "maha_bodhi_society",
+        "buddhist_murals",
+        "bodhi_tree",
+        "first_sermon",
+        "monastery_garden"
+      ]
+    },
+    {
+      "id": "sarnath_deer_park",
+      "name": "Sarnath Deer Park",
+      "type": "park",
+      "location": "Sarnath, near Mulagandha Kuti Vihara",
+      "visual_description": "Green enclosures and paths sit near the Buddhist precinct. The deer-park association links the contemporary visitor landscape with Sarnath’s pilgrimage memory.",
+      "time_of_day": {
+        "morning": 0.94,
+        "afternoon": 0.5,
+        "evening": 0.66,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.87,
+        "admiration": 0.83,
+        "caring": 0.71
+      },
+      "keywords": [
+        "sarnath",
+        "deer_park",
+        "green_enclosure",
+        "buddhist_landscape",
+        "shaded_paths",
+        "first_sermon"
+      ]
+    },
+    {
+      "id": "sarnath_tibetan_temple",
+      "name": "Tibetan Temple, Sarnath",
+      "type": "monastery",
+      "location": "Monastery precinct, Sarnath",
+      "visual_description": "Colourful Tibetan Buddhist decoration and devotional fittings are visible from the temple approach. The distinct temple compounds frame Sarnath as an active pilgrimage centre.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.65,
+        "evening": 0.85,
+        "night": 0.35
+      },
+      "emotions": {
+        "curiosity": 0.89,
+        "admiration": 0.86,
+        "gratitude": 0.75
+      },
+      "keywords": [
+        "sarnath",
+        "tibetan_buddhist",
+        "monastery_compound",
+        "prayer_wheels",
+        "painted_temple",
+        "pilgrimage"
+      ]
+    },
+    {
+      "id": "sarnath_thai_temple",
+      "name": "Thai Temple and Standing Buddha, Sarnath",
+      "type": "monastery",
+      "location": "Thai temple complex, Sarnath",
+      "visual_description": "The standing Buddha is visible from the landscaped grounds of the Thai temple. Its scale contrasts with the excavated buildings in the nearby archaeological precinct.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.65,
+        "evening": 0.85,
+        "night": 0.35
+      },
+      "emotions": {
+        "admiration": 0.92,
+        "curiosity": 0.87,
+        "gratitude": 0.75
+      },
+      "keywords": [
+        "sarnath",
+        "thai_buddhist",
+        "standing_buddha",
+        "landscaped_grounds",
+        "international_pilgrimage"
+      ]
+    },
+    {
+      "id": "sarnath_digambar_jain_temple",
+      "name": "Shri Digambar Jain Temple, Sarnath",
+      "type": "temple",
+      "location": "Beside the main Buddhist archaeological precinct, Sarnath",
+      "visual_description": "A separate Jain temple stands near the archaeological grounds. The decorated front and shrine approaches show the precinct’s layered religious geography.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.65,
+        "evening": 0.85,
+        "night": 0.35
+      },
+      "emotions": {
+        "curiosity": 0.86,
+        "gratitude": 0.81,
+        "admiration": 0.8
+      },
+      "keywords": [
+        "sarnath",
+        "jain_temple",
+        "jain_pilgrimage",
+        "shreyansanath",
+        "temple_frontage",
+        "sacred_geography"
+      ]
+    },
+    {
+      "id": "seergovardhan_ravidas_birthplace",
+      "name": "Shri Guru Ravidas Janam Asthan",
+      "type": "temple",
+      "location": "Seer Govardhanpur, near the BHU area",
+      "visual_description": "A memorial temple and congregation spaces mark the site associated with Guru Ravidas. The approach opens into an active centre of pilgrimage and community assembly.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.65,
+        "evening": 0.85,
+        "night": 0.35
+      },
+      "emotions": {
+        "gratitude": 0.95,
+        "pride": 0.87,
+        "caring": 0.75
+      },
+      "keywords": [
+        "seer_govardhanpur",
+        "guru_ravidas",
+        "birthplace_shrine",
+        "community_gathering",
+        "ravidassia_pilgrimage",
+        "devotional_verse"
+      ]
+    },
+    {
+      "id": "kabir_chaura_math",
+      "name": "Kabir Chaura Math",
+      "type": "math",
+      "location": "Kabir Chaura, north of the old-city core",
+      "visual_description": "The modest compound is associated with Kabir’s life and teachings. The lanes, entrances and gathering spaces connect the math to its surrounding neighbourhood.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.65,
+        "evening": 0.85,
+        "night": 0.35
+      },
+      "emotions": {
+        "gratitude": 0.9,
+        "curiosity": 0.9,
+        "admiration": 0.83
+      },
+      "keywords": [
+        "kabir_chaura",
+        "kabir_panth",
+        "sant_tradition",
+        "niru_tila",
+        "devotional_verse",
+        "monastic_compound"
+      ]
+    },
+    {
+      "id": "kabir_chaura_musicians_quarter",
+      "name": "Kabir Chaura Musicians’ Quarter",
+      "type": "cultural_precinct",
+      "location": "Kabir Chaura and neighbouring music lanes",
+      "visual_description": "Residential lanes hold a network of homes and institutions associated with Banaras classical music. Doorways and small gathering spaces give the quarter an intimate scale.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.19
+      },
+      "emotions": {
+        "curiosity": 0.94,
+        "admiration": 0.91,
+        "pride": 0.85
+      },
+      "keywords": [
+        "kabir_chaura",
+        "musicians_quarter",
+        "banaras_gharana",
+        "tabla_lineage",
+        "thumri",
+        "oral_history",
+        "heritage_walk"
+      ]
+    },
+    {
+      "id": "nepali_temple",
+      "name": "Nepali Temple at Lalita Ghat",
+      "type": "temple",
+      "location": "Lane above Lalita Ghat, old Varanasi",
+      "visual_description": "A pagoda-like temple with carved timber struts and projecting roofs sits above the river steps. Its carved surfaces are set close to the surrounding brick and stone streetscape.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.19
+      },
+      "emotions": {
+        "admiration": 0.93,
+        "curiosity": 0.9,
+        "surprise": 0.72
+      },
+      "keywords": [
+        "lalita_ghat",
+        "nepali_pagoda",
+        "woodcarving",
+        "roof_struts",
+        "pashupatinath_style",
+        "riverfront_architecture"
+      ]
+    },
+    {
+      "id": "alamgir_mosque",
+      "name": "Alamgir Mosque",
+      "type": "mosque",
+      "location": "Above Panchganga Ghat",
+      "visual_description": "The mosque’s domes and raised stone platform mark the skyline behind Panchganga. Its stairs and elevated terrace look across the riverfront architecture.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.19
+      },
+      "emotions": {
+        "curiosity": 0.91,
+        "admiration": 0.88,
+        "gratitude": 0.67
+      },
+      "keywords": [
+        "panchganga_ghat",
+        "alamgir_mosque",
+        "mosque_dome",
+        "elevated_platform",
+        "mughal_architecture",
+        "river_skyline"
+      ]
+    },
+    {
+      "id": "man_mandir_observatory",
+      "name": "Man Mandir Observatory",
+      "type": "observatory",
+      "location": "On the roof of Man Mahal above Man Mandir Ghat",
+      "visual_description": "Masonry instruments occupy the roof of a palace overlooking the river. Sundial surfaces and viewing angles make the terrace a study in measuring time and sky.",
+      "time_of_day": {
+        "morning": 0.83,
+        "afternoon": 0.96,
+        "evening": 0.54,
+        "night": 0.08
+      },
+      "emotions": {
+        "curiosity": 0.98,
+        "admiration": 0.92,
+        "surprise": 0.75
+      },
+      "keywords": [
+        "man_mahal",
+        "jantar_mantar",
+        "masonry_instruments",
+        "sundial",
+        "astronomical_observatory",
+        "rooftop_terrace",
+        "man_mandir_ghat"
+      ]
+    },
+    {
+      "id": "jnana_pravaha",
+      "name": "Jnana-Pravaha Centre for Cultural Studies and Research",
+      "type": "cultural_institute",
+      "location": "Samne Ghat area, south Varanasi",
+      "visual_description": "A river-edge cultural campus brings classrooms and art collections into a quieter part of the city. Access depends on the centre’s programme.",
+      "time_of_day": {
+        "morning": 0.83,
+        "afternoon": 0.96,
+        "evening": 0.54,
+        "night": 0.08
+      },
+      "emotions": {
+        "curiosity": 0.94,
+        "admiration": 0.87,
+        "relief": 0.62
+      },
+      "keywords": [
+        "samne_ghat",
+        "jnana_pravaha",
+        "cultural_research",
+        "art_collections",
+        "heritage_education",
+        "river_edge"
+      ]
+    },
+    {
+      "id": "hastkala_sankul",
+      "name": "Deendayal Hastkala Sankul",
+      "type": "museum",
+      "location": "Bada Lalpur, north Varanasi",
+      "visual_description": "The trade-facilitation centre and craft museum gather textiles, decorative objects and artisan displays. Exhibition settings make it possible to compare craft forms at close range.",
+      "time_of_day": {
+        "morning": 0.83,
+        "afternoon": 0.96,
+        "evening": 0.54,
+        "night": 0.08
+      },
+      "emotions": {
+        "curiosity": 0.96,
+        "admiration": 0.92,
+        "pride": 0.85
+      },
+      "keywords": [
+        "bada_lalpur",
+        "craft_museum",
+        "textiles",
+        "handicraft_display",
+        "trade_facilitation",
+        "artisan_demonstration",
+        "gi_crafts"
+      ]
+    },
+    {
+      "id": "rudraksh_centre",
+      "name": "Rudraksh International Cooperation and Convention Centre",
+      "type": "convention_centre",
+      "location": "Sigra, near the civic and sports precinct",
+      "visual_description": "A modern convention building uses a rounded, bead-like exterior and purpose-built event spaces. The forecourt and entrance respond to the scheduled programme.",
+      "time_of_day": {
+        "morning": 0.83,
+        "afternoon": 0.96,
+        "evening": 0.54,
+        "night": 0.08
+      },
+      "emotions": {
+        "curiosity": 0.88,
+        "admiration": 0.88,
+        "pride": 0.77
+      },
+      "keywords": [
+        "sigra",
+        "convention_centre",
+        "rudraksh_bead",
+        "modern_architecture",
+        "public_programme",
+        "india_japan_cooperation"
+      ]
+    },
+    {
+      "id": "town_hall_maidagin",
+      "name": "Town Hall, Maidagin",
+      "type": "civic_heritage",
+      "location": "Maidagin, north of Chowk",
+      "visual_description": "The historic civic building and its forecourt sit beside busy trading and approach streets. Its open frontage breaks up the tighter grain of the surrounding old city.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.19
+      },
+      "emotions": {
+        "curiosity": 0.88,
+        "admiration": 0.82,
+        "pride": 0.71
+      },
+      "keywords": [
+        "maidagin",
+        "town_hall",
+        "civic_building",
+        "public_forecourt",
+        "old_city_commerce"
+      ]
+    },
+    {
+      "id": "beniya_bagh",
+      "name": "Beniya Bagh",
+      "type": "park",
+      "location": "Beniya, along the approach to Godowlia",
+      "visual_description": "An urban open space sits above or beside organised parking and near busy streets. The lawn and open edges provide visual breathing room within the older part of the city.",
+      "time_of_day": {
+        "morning": 0.94,
+        "afternoon": 0.56,
+        "evening": 0.88,
+        "night": 0.27
+      },
+      "emotions": {
+        "relief": 0.88,
+        "joy": 0.74,
+        "curiosity": 0.72
+      },
+      "keywords": [
+        "beniya",
+        "urban_lawn",
+        "city_park",
+        "public_recreation",
+        "underground_parking",
+        "godowlia_approach"
+      ]
+    },
+    {
+      "id": "machhodari_park",
+      "name": "Machhodari Park",
+      "type": "park",
+      "location": "Machhodari, north old city",
+      "visual_description": "Paths, planted grounds and the surrounding local roads break up the dense city blocks. It is a neighbourhood park setting within the older city.",
+      "time_of_day": {
+        "morning": 0.94,
+        "afternoon": 0.56,
+        "evening": 0.88,
+        "night": 0.27
+      },
+      "emotions": {
+        "relief": 0.87,
+        "joy": 0.76,
+        "curiosity": 0.66
+      },
+      "keywords": [
+        "machhodari",
+        "neighbourhood_park",
+        "planted_paths",
+        "urban_green_space",
+        "north_old_city"
+      ]
+    },
+    {
+      "id": "shaheed_udyan",
+      "name": "Shaheed Udyan",
+      "type": "park",
+      "location": "Sigra civic precinct",
+      "visual_description": "A municipal park on a busy civic corridor was undergoing redevelopment in late 2026. The paths and planted area are local reference points and current access is unconfirmed.",
+      "time_of_day": {
+        "morning": 0.94,
+        "afternoon": 0.56,
+        "evening": 0.88,
+        "night": 0.27
+      },
+      "emotions": {
+        "relief": 0.84,
+        "joy": 0.76,
+        "caring": 0.65
+      },
+      "keywords": [
+        "sigra",
+        "public_garden",
+        "walking_path",
+        "urban_green_space",
+        "civic_precinct",
+        "park_redevelopment"
+      ]
+    },
+    {
+      "id": "sigra_stadium",
+      "name": "Sigra Sports Complex",
+      "type": "sports_venue",
+      "location": "Sigra, central Varanasi",
+      "visual_description": "A modern sports precinct brings playing surfaces, spectator facilities and road approaches together. Practice or event days change the movement at its gates.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.68,
+        "evening": 0.93,
+        "night": 0.3
+      },
+      "emotions": {
+        "excitement": 0.88,
+        "pride": 0.8,
+        "admiration": 0.76
+      },
+      "keywords": [
+        "sigra",
+        "sports_complex",
+        "playing_fields",
+        "athletics",
+        "training_facility",
+        "stadium_gates"
+      ]
+    },
+    {
+      "id": "godowlia_crossing",
+      "name": "Godowlia Crossing",
+      "type": "junction",
+      "location": "Godowlia, between Dashashwamedh Road and the old-city approaches",
+      "visual_description": "The junction funnels pedestrians and local vehicles toward market lanes, temple approaches and the river. Shopfronts and changing traffic restrictions shape movement around it.",
+      "time_of_day": {
+        "morning": 0.7,
+        "afternoon": 0.87,
+        "evening": 0.94,
+        "night": 0.46
+      },
+      "emotions": {
+        "curiosity": 0.86,
+        "excitement": 0.81,
+        "nervousness": 0.66
+      },
+      "keywords": [
+        "godowlia",
+        "old_city_junction",
+        "foot_traffic",
+        "pedestrian_approach",
+        "market_lanes",
+        "dashashwamedh_road"
+      ]
+    },
+    {
+      "id": "chowk_bazaar",
+      "name": "Chowk Bazaar",
+      "type": "market",
+      "location": "Chowk and adjoining old-city trade lanes",
+      "visual_description": "Narrow lanes contain textile shops, small confectioners and through-traffic on foot. Shop signs and stacked cloth make a dense trading streetscape.",
+      "time_of_day": {
+        "morning": 0.7,
+        "afternoon": 0.87,
+        "evening": 0.94,
+        "night": 0.46
+      },
+      "emotions": {
+        "curiosity": 0.91,
+        "excitement": 0.81,
+        "desire": 0.71
+      },
+      "keywords": [
+        "chowk",
+        "heritage_market",
+        "brocade_shops",
+        "cloth_bales",
+        "street_snacks",
+        "old_city_lanes",
+        "shopfronts"
+      ]
+    },
+    {
+      "id": "thatheri_bazaar",
+      "name": "Thatheri Bazaar",
+      "type": "market",
+      "location": "Govindpura–Chowk lanes near Maidagin",
+      "visual_description": "A compact market lane mixes metalware heritage with food counters and domestic trading. Close-set thresholds keep the movement and work visible from the lane.",
+      "time_of_day": {
+        "morning": 0.89,
+        "afternoon": 0.89,
+        "evening": 0.76,
+        "night": 0.29
+      },
+      "emotions": {
+        "curiosity": 0.92,
+        "admiration": 0.84,
+        "desire": 0.69
+      },
+      "keywords": [
+        "thatheri_bazaar",
+        "govindpura",
+        "metalware_trade",
+        "brass_utensils",
+        "breakfast_stalls",
+        "old_city_lanes"
+      ]
+    },
+    {
+      "id": "vishwanath_gali",
+      "name": "Vishwanath Gali",
+      "type": "market_street",
+      "location": "Old-city lanes near the Kashi Vishwanath Temple",
+      "visual_description": "A line of small shops sells offerings and other goods along tight walking routes. Steps, shutters and signs appear at arm’s length as the passage changes direction.",
+      "time_of_day": {
+        "morning": 0.7,
+        "afternoon": 0.87,
+        "evening": 0.94,
+        "night": 0.46
+      },
+      "emotions": {
+        "curiosity": 0.93,
+        "excitement": 0.78,
+        "gratitude": 0.64
+      },
+      "keywords": [
+        "vishwanath_gali",
+        "pilgrim_shops",
+        "narrow_lanes",
+        "offering_baskets",
+        "temple_approach",
+        "brass_souvenirs"
+      ]
+    },
+    {
+      "id": "kachori_gali",
+      "name": "Kachori Gali",
+      "type": "food_precinct",
+      "location": "Old-city Chowk and Vishwanath Gali vicinity",
+      "visual_description": "Breakfast vendors fry and serve snacks between tightly set shopfronts. Oil, spice, queues and the narrow lane make the morning food service easy to recognise.",
+      "time_of_day": {
+        "morning": 0.97,
+        "afternoon": 0.46,
+        "evening": 0.25,
+        "night": 0.12
+      },
+      "emotions": {
+        "desire": 0.95,
+        "joy": 0.84,
+        "curiosity": 0.75
+      },
+      "keywords": [
+        "kachori_gali",
+        "old_city_breakfast",
+        "kachori_sabzi",
+        "frying_station",
+        "street_counter",
+        "chowk"
+      ]
+    },
+    {
+      "id": "bansphatak_flower_market",
+      "name": "Bansphatak Flower Market",
+      "type": "market",
+      "location": "Bansphatak, near the Godowlia–Chowk approach",
+      "visual_description": "Baskets of loose flowers and strung garlands fill small trading spaces. The pace changes as vendors sort blooms for the morning demand near temples.",
+      "time_of_day": {
+        "morning": 0.98,
+        "afternoon": 0.33,
+        "evening": 0.55,
+        "night": 0.14
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "admiration": 0.82,
+        "joy": 0.76
+      },
+      "keywords": [
+        "bansphatak",
+        "flower_mandi",
+        "marigold",
+        "garland_threading",
+        "loose_flowers",
+        "pilgrimage_supply",
+        "early_loading"
+      ]
+    },
+    {
+      "id": "dalmandi_market",
+      "name": "Dalmandi Bazaar",
+      "type": "market",
+      "location": "Dalmandi lanes between Nai Sadak and the old-city core",
+      "visual_description": "Small shops and tightly packed market frontages recall the lane’s wholesale and retail role. Road-widening work changed parts of the streetscape in 2026.",
+      "time_of_day": {
+        "morning": 0.7,
+        "afternoon": 0.87,
+        "evening": 0.94,
+        "night": 0.46
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "caring": 0.79,
+        "nervousness": 0.69
+      },
+      "keywords": [
+        "dalmandi",
+        "nai_sadak",
+        "market_lanes",
+        "retail_stalls",
+        "road_widening",
+        "shopfront_change",
+        "living_heritage"
+      ]
+    },
+    {
+      "id": "madanpura_weaving",
+      "name": "Madanpura Weaving Lanes",
+      "type": "working_precinct",
+      "location": "Madanpura, between the old city and Bhelupur",
+      "visual_description": "Residential lanes contain workrooms tied to silk weaving and finishing. Cloth, bobbins and loom sounds are part of a working neighbourhood where access is by arrangement.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.91,
+        "evening": 0.64,
+        "night": 0.19
+      },
+      "emotions": {
+        "curiosity": 0.95,
+        "admiration": 0.92,
+        "caring": 0.83
+      },
+      "keywords": [
+        "madanpura",
+        "home_looms",
+        "banarasi_brocade",
+        "domestic_workshop",
+        "silk_yarn",
+        "loom_rhythm",
+        "working_neighbourhood"
+      ]
+    },
+    {
+      "id": "lallapura_weaving",
+      "name": "Lallapura Weaving Precinct",
+      "type": "working_precinct",
+      "location": "Lallapura, west of the dense riverfront core",
+      "visual_description": "Domestic workspaces and trading streets connect loom work with cloth supply and sale. Handloom and mechanised production form different scenes within the textile economy.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.91,
+        "evening": 0.64,
+        "night": 0.19
+      },
+      "emotions": {
+        "curiosity": 0.91,
+        "admiration": 0.88,
+        "caring": 0.84
+      },
+      "keywords": [
+        "lallapura",
+        "loom_workshop",
+        "silk_trade",
+        "powerloom",
+        "home_based_production",
+        "textile_supply_chain"
+      ]
+    },
+    {
+      "id": "lohta_weaving",
+      "name": "Lohta Weaving Cluster",
+      "type": "working_precinct",
+      "location": "Lohta, on the western edge of the Varanasi urban area",
+      "visual_description": "Loom work takes place near homes and local commercial streets. The cluster spreads the textile geography beyond the best-known old-city market lanes.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.91,
+        "evening": 0.64,
+        "night": 0.19
+      },
+      "emotions": {
+        "curiosity": 0.91,
+        "admiration": 0.89,
+        "caring": 0.83
+      },
+      "keywords": [
+        "lohta",
+        "western_urban_edge",
+        "weaving_cluster",
+        "home_looms",
+        "brocade_supply_chain",
+        "worker_households"
+      ]
+    },
+    {
+      "id": "khojwa_toy_precinct",
+      "name": "Khojwa Wooden-Toy Precinct",
+      "type": "working_precinct",
+      "location": "Khojwa, south Varanasi",
+      "visual_description": "Household workshops turn and paint small wooden pieces. Open doorways sometimes reveal the separate work of shaping, colouring and drying toys.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.91,
+        "evening": 0.64,
+        "night": 0.19
+      },
+      "emotions": {
+        "curiosity": 0.94,
+        "admiration": 0.92,
+        "caring": 0.78
+      },
+      "keywords": [
+        "khojwa",
+        "wooden_toys",
+        "wood_lathe",
+        "lacquerwork",
+        "painted_figures",
+        "household_craft",
+        "workshop_lanes"
+      ]
+    },
+    {
+      "id": "assi_crossing",
+      "name": "Assi Crossing and Tea Lanes",
+      "type": "junction",
+      "location": "Assi Road and the approach toward Lanka",
+      "visual_description": "Tea counters, students and residents share a compact stretch inland from Assi Ghat. Standing conversations and cups set beside shop thresholds make a neighbourhood scene.",
+      "time_of_day": {
+        "morning": 0.94,
+        "afternoon": 0.68,
+        "evening": 0.86,
+        "night": 0.38
+      },
+      "emotions": {
+        "love": 0.87,
+        "curiosity": 0.89,
+        "joy": 0.8
+      },
+      "keywords": [
+        "assi",
+        "chai_adda",
+        "student_life",
+        "street_conversation",
+        "tea_counter",
+        "assi_lanka_road"
+      ]
+    },
+    {
+      "id": "lanka_market",
+      "name": "Lanka Market",
+      "type": "market",
+      "location": "Outside the BHU gate and adjoining Lanka streets",
+      "visual_description": "Snack stalls, general stores and stationery counters serve the campus approaches. Bicycle and scooter traffic runs alongside students on foot.",
+      "time_of_day": {
+        "morning": 0.7,
+        "afternoon": 0.87,
+        "evening": 0.94,
+        "night": 0.46
+      },
+      "emotions": {
+        "joy": 0.85,
+        "curiosity": 0.86,
+        "excitement": 0.74
+      },
+      "keywords": [
+        "lanka",
+        "bhu_gate",
+        "student_market",
+        "stationery_shops",
+        "street_snacks",
+        "evening_foot_traffic"
+      ]
+    },
+    {
+      "id": "assi_ghat",
+      "name": "Assi Ghat",
+      "type": "ghat",
+      "location": "South end of the main west-bank ghat sequence",
+      "visual_description": "Broad steps and a forecourt meet the Ganga near Assi. Dawn brings music, worship and movement around the stage, while later activity extends into the inland tea streets.",
+      "time_of_day": {
+        "morning": 0.95,
+        "afternoon": 0.48,
+        "evening": 0.86,
+        "night": 0.3
+      },
+      "emotions": {
+        "joy": 0.88,
+        "relief": 0.89,
+        "admiration": 0.86
+      },
+      "keywords": [
+        "assi_ghat",
+        "subah_e_banaras",
+        "dawn_music",
+        "ghat_steps",
+        "open_forecourt",
+        "yoga_by_the_river",
+        "boat_landing"
+      ]
+    },
+    {
+      "id": "dashashwamedh_ghat",
+      "name": "Dashashwamedh Ghat",
+      "type": "ghat",
+      "location": "River end of Dashashwamedh Road, below Godowlia",
+      "visual_description": "Wide stone stairs focus movement from the old city onto the water. Evening lamp platforms and the boats offshore create several vantage points for the daily aarti.",
+      "time_of_day": {
+        "morning": 0.4,
+        "afternoon": 0.33,
+        "evening": 0.99,
+        "night": 0.68
+      },
+      "emotions": {
+        "admiration": 0.95,
+        "gratitude": 0.88,
+        "excitement": 0.88
+      },
+      "keywords": [
+        "dashashwamedh_ghat",
+        "ganga_aarti",
+        "ritual_platforms",
+        "brass_lamps",
+        "boat_audience",
+        "godowlia",
+        "ghat_steps"
+      ]
+    },
+    {
+      "id": "rajendra_prasad_ghat",
+      "name": "Rajendra Prasad Ghat",
+      "type": "ghat",
+      "location": "Immediately north of Dashashwamedh Ghat",
+      "visual_description": "The landing adjoins the main aarti precinct and is used as a meeting point for river and city outings. Open steps give clear views across the channel.",
+      "time_of_day": {
+        "morning": 0.4,
+        "afternoon": 0.33,
+        "evening": 0.99,
+        "night": 0.68
+      },
+      "emotions": {
+        "curiosity": 0.85,
+        "admiration": 0.85,
+        "excitement": 0.75
+      },
+      "keywords": [
+        "rajendra_prasad_ghat",
+        "ganga_aarti",
+        "boat_pickup",
+        "waterfront_meeting_point",
+        "ghat_steps"
+      ]
+    },
+    {
+      "id": "tulsi_ghat",
+      "name": "Tulsi Ghat",
+      "type": "ghat",
+      "location": "North of Assi Ghat, near Bhadaini",
+      "visual_description": "Steps and terraces rise through a quieter stretch of the riverfront associated with Tulsidas. The upper edge connects to the local akhara and neighbourhood lanes.",
+      "time_of_day": {
+        "morning": 0.95,
+        "afternoon": 0.48,
+        "evening": 0.86,
+        "night": 0.3
+      },
+      "emotions": {
+        "admiration": 0.9,
+        "curiosity": 0.88,
+        "gratitude": 0.76
+      },
+      "keywords": [
+        "tulsi_ghat",
+        "tulsidas",
+        "bhadaini",
+        "akhara",
+        "ghat_steps",
+        "neighbourhood_riverfront"
+      ]
+    },
+    {
+      "id": "bhadaini_ghat",
+      "name": "Bhadaini Ghat",
+      "type": "ghat",
+      "location": "Bhadaini stretch near the southern ghats",
+      "visual_description": "Stone steps and retaining walls meet the river below the neighbourhood. The terrace and water infrastructure help distinguish this stretch of the waterfront.",
+      "time_of_day": {
+        "morning": 0.98,
+        "afternoon": 0.33,
+        "evening": 0.55,
+        "night": 0.14
+      },
+      "emotions": {
+        "curiosity": 0.83,
+        "admiration": 0.76,
+        "relief": 0.72
+      },
+      "keywords": [
+        "bhadaini",
+        "river_infrastructure",
+        "stone_retaining_wall",
+        "southern_ghats",
+        "ghat_steps"
+      ]
+    },
+    {
+      "id": "shivala_ghat",
+      "name": "Shivala Ghat",
+      "type": "ghat",
+      "location": "Below the Shivala neighbourhood",
+      "visual_description": "Large retaining walls and tall river-facing buildings frame the steps. The approach rises quickly into the residential fabric above the bank.",
+      "time_of_day": {
+        "morning": 0.95,
+        "afternoon": 0.48,
+        "evening": 0.86,
+        "night": 0.3
+      },
+      "emotions": {
+        "admiration": 0.87,
+        "curiosity": 0.85,
+        "relief": 0.67
+      },
+      "keywords": [
+        "shivala_ghat",
+        "riverfront_masonry",
+        "tall_facades",
+        "terraced_steps",
+        "residential_waterfront"
+      ]
+    },
+    {
+      "id": "chet_singh_ghat_fort",
+      "name": "Chet Singh Ghat and Fort Frontage",
+      "type": "ghat_precinct",
+      "location": "Shivala waterfront, south of the central ghats",
+      "visual_description": "The riverside fort presents a strong wall and projecting balconies above the landing. Its fortified look stands out against the neighbouring steps.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.19
+      },
+      "emotions": {
+        "admiration": 0.91,
+        "curiosity": 0.9,
+        "pride": 0.72
+      },
+      "keywords": [
+        "chet_singh",
+        "shivala",
+        "fort_frontage",
+        "river_palace",
+        "projecting_balconies",
+        "stone_bastion"
+      ]
+    },
+    {
+      "id": "harishchandra_ghat",
+      "name": "Harishchandra Ghat",
+      "type": "ghat",
+      "location": "Between Kedar and Shivala on the west bank",
+      "visual_description": "A working cremation and remembrance space faces the river. The built steps and neighbouring streets connect everyday movement to a place of private grief.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.68,
+        "evening": 0.79,
+        "night": 0.32
+      },
+      "emotions": {
+        "sadness": 0.9,
+        "caring": 0.85,
+        "grief": 0.77
+      },
+      "keywords": [
+        "harishchandra_ghat",
+        "cremation_ground",
+        "remembrance",
+        "funerary_work",
+        "riverfront_ritual",
+        "privacy"
+      ]
+    },
+    {
+      "id": "kedar_ghat",
+      "name": "Kedar Ghat and Temple Approach",
+      "type": "ghat",
+      "location": "Bengali Tola–Kedar waterfront",
+      "visual_description": "Striped temple colours and steep stairs distinguish a compact riverfront stretch. The approach connects river bathing and the upper neighbourhood lanes.",
+      "time_of_day": {
+        "morning": 0.98,
+        "afternoon": 0.33,
+        "evening": 0.55,
+        "night": 0.14
+      },
+      "emotions": {
+        "admiration": 0.91,
+        "gratitude": 0.85,
+        "curiosity": 0.8
+      },
+      "keywords": [
+        "kedar_ghat",
+        "kedareshwar",
+        "striped_temple",
+        "steep_steps",
+        "pilgrimage_bathing",
+        "bengali_tola"
+      ]
+    },
+    {
+      "id": "darbhanga_ghat",
+      "name": "Darbhanga Ghat",
+      "type": "ghat",
+      "location": "Adjacent to Munshi Ghat, central Varanasi riverfront",
+      "visual_description": "A tall palace frontage rises above steps at the waterline. Balconies and projections read as a continuous façade when viewed from the river.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.19
+      },
+      "emotions": {
+        "admiration": 0.94,
+        "curiosity": 0.86,
+        "surprise": 0.74
+      },
+      "keywords": [
+        "darbhanga_ghat",
+        "river_palace",
+        "stone_facade",
+        "balconies",
+        "central_ghats",
+        "waterfront_architecture"
+      ]
+    },
+    {
+      "id": "man_mandir_ghat",
+      "name": "Man Mandir Ghat",
+      "type": "ghat",
+      "location": "Immediately north of the Dashashwamedh precinct",
+      "visual_description": "The steps sit below the palace that carries the roof observatory. River-level views bring together carved frontage, stairs and passing boats.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.19
+      },
+      "emotions": {
+        "admiration": 0.91,
+        "curiosity": 0.86
+      },
+      "keywords": [
+        "man_mandir_ghat",
+        "man_mahal",
+        "river_palace",
+        "carved_facade",
+        "boat_view",
+        "stone_steps"
+      ]
+    },
+    {
+      "id": "lalita_ghat",
+      "name": "Lalita Ghat",
+      "type": "ghat",
+      "location": "Below Nepali Temple and near the Kashi Vishwanath river approach",
+      "visual_description": "The stepped landing sits beneath heritage buildings and the Nepali temple approach. Pilgrimage movement has a different scale near the broader Ganga Dwar entrance.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.65,
+        "evening": 0.85,
+        "night": 0.35
+      },
+      "emotions": {
+        "curiosity": 0.89,
+        "admiration": 0.88,
+        "gratitude": 0.78
+      },
+      "keywords": [
+        "lalita_ghat",
+        "nepali_temple",
+        "ganga_dwar",
+        "boat_landing",
+        "temple_approach",
+        "old_city_transitions"
+      ]
+    },
+    {
+      "id": "manikarnika_ghat",
+      "name": "Manikarnika Ghat",
+      "type": "ghat",
+      "location": "Old-city waterfront, north of Lalita Ghat",
+      "visual_description": "The long-used cremation precinct sits against a steep built riverfront. Timber, steps and processions are part of everyday funerary work and mourning.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.68,
+        "evening": 0.79,
+        "night": 0.32
+      },
+      "emotions": {
+        "grief": 0.95,
+        "sadness": 0.92,
+        "caring": 0.85
+      },
+      "keywords": [
+        "manikarnika_ghat",
+        "funerary_work",
+        "cremation_ground",
+        "remembrance",
+        "ritual_privacy",
+        "working_riverfront"
+      ]
+    },
+    {
+      "id": "scindia_ghat",
+      "name": "Scindia Ghat",
+      "type": "ghat",
+      "location": "Immediately north of Manikarnika",
+      "visual_description": "A partially submerged shrine is visible when river conditions allow. Steps and tall stone walls make the relationship between masonry and changing water level clear.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.68,
+        "evening": 0.79,
+        "night": 0.32
+      },
+      "emotions": {
+        "curiosity": 0.93,
+        "admiration": 0.86,
+        "surprise": 0.78
+      },
+      "keywords": [
+        "scindia_ghat",
+        "submerged_shrine",
+        "waterline",
+        "river_level",
+        "stone_steps",
+        "monsoon_variation"
+      ]
+    },
+    {
+      "id": "panchganga_ghat",
+      "name": "Panchganga Ghat",
+      "type": "ghat",
+      "location": "Below Alamgir Mosque, northern ghats",
+      "visual_description": "Broad flights of old stone steps rise to one of the most distinctive skylines on the northern riverfront. The mosque above and small riverside shrines give the view layers.",
+      "time_of_day": {
+        "morning": 0.95,
+        "afternoon": 0.48,
+        "evening": 0.86,
+        "night": 0.3
+      },
+      "emotions": {
+        "admiration": 0.92,
+        "curiosity": 0.89,
+        "gratitude": 0.75
+      },
+      "keywords": [
+        "panchganga_ghat",
+        "alamgir_mosque",
+        "northern_ghats",
+        "stone_stairs",
+        "pilgrimage_riverfront",
+        "terraced_architecture"
+      ]
+    },
+    {
+      "id": "rajghat",
+      "name": "Rajghat Riverfront",
+      "type": "ghat",
+      "location": "Northern Varanasi near Malviya Bridge",
+      "visual_description": "The riverfront opens near the road–rail crossing and the northern edge of the old city. Bridge spans, water and a less enclosed skyline change the character of the bank.",
+      "time_of_day": {
+        "morning": 0.95,
+        "afternoon": 0.48,
+        "evening": 0.86,
+        "night": 0.3
+      },
+      "emotions": {
+        "curiosity": 0.91,
+        "admiration": 0.85,
+        "relief": 0.72
+      },
+      "keywords": [
+        "rajghat",
+        "malviya_bridge",
+        "north_waterfront",
+        "river_crossing",
+        "open_horizon",
+        "birdwatching"
+      ]
+    },
+    {
+      "id": "namo_ghat",
+      "name": "Namo Ghat",
+      "type": "ghat",
+      "location": "Khidkiya Ghat precinct, north Varanasi",
+      "visual_description": "A redeveloped promenade and folded-hands sculptures sit near the open riverbank. Broad paving and organised arrival space make it visually distinct from the older flights of steps.",
+      "time_of_day": {
+        "morning": 0.94,
+        "afternoon": 0.56,
+        "evening": 0.88,
+        "night": 0.27
+      },
+      "emotions": {
+        "admiration": 0.89,
+        "joy": 0.82,
+        "curiosity": 0.82
+      },
+      "keywords": [
+        "namo_ghat",
+        "folded_hands_sculpture",
+        "redeveloped_promenade",
+        "public_space",
+        "north_waterfront"
+      ]
+    },
+    {
+      "id": "ravidas_ghat_park",
+      "name": "Sant Ravidas Ghat and Park",
+      "type": "waterfront_park",
+      "location": "Nagwa waterfront, south of Assi",
+      "visual_description": "An open memorial park and river landing occupy a wider stretch of the southern bank. Grass, paths and the waterline provide distinct layers in the view.",
+      "time_of_day": {
+        "morning": 0.94,
+        "afternoon": 0.56,
+        "evening": 0.88,
+        "night": 0.27
+      },
+      "emotions": {
+        "relief": 0.87,
+        "gratitude": 0.86,
+        "admiration": 0.8
+      },
+      "keywords": [
+        "nagwa",
+        "ravidas_ghat",
+        "memorial_park",
+        "south_waterfront",
+        "open_lawn",
+        "boat_embarkation"
+      ]
+    },
+    {
+      "id": "lolark_kund",
+      "name": "Lolark Kund",
+      "type": "water_tank",
+      "location": "Near Tulsi Ghat, Bhadaini",
+      "visual_description": "A steep rectangular stepped tank sits below a crowded lane. The depth, stone stairways and shadows make it a striking example of a sacred urban water structure.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.19
+      },
+      "emotions": {
+        "curiosity": 0.94,
+        "admiration": 0.92,
+        "gratitude": 0.79
+      },
+      "keywords": [
+        "lolark_kund",
+        "bhadaini",
+        "stepped_tank",
+        "deep_stairway",
+        "sacred_water",
+        "urban_hydrology"
+      ]
+    },
+    {
+      "id": "ganga_darpan_centre",
+      "name": "Ganga Darpan Centre",
+      "type": "learning_centre",
+      "location": "Varanasi river education precinct",
+      "visual_description": "Biodiversity displays connect everyday river views to species, habitats and conservation. The centre presents a public education setting centred on the Ganga.",
+      "time_of_day": {
+        "morning": 0.83,
+        "afternoon": 0.96,
+        "evening": 0.54,
+        "night": 0.08
+      },
+      "emotions": {
+        "curiosity": 0.94,
+        "caring": 0.92,
+        "admiration": 0.84
+      },
+      "keywords": [
+        "ganga_darpan",
+        "river_education",
+        "biodiversity_display",
+        "conservation",
+        "ganga_ecology"
+      ]
+    },
+    {
+      "id": "malviya_bridge",
+      "name": "Malviya Bridge",
+      "type": "bridge",
+      "location": "Between Rajghat and the east bank",
+      "visual_description": "Steel trusses span the Ganga near Rajghat. Train movement and the road deck make the structure a conspicuous part of the northern river skyline.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.19
+      },
+      "emotions": {
+        "admiration": 0.92,
+        "curiosity": 0.87,
+        "pride": 0.79
+      },
+      "keywords": [
+        "malviya_bridge",
+        "rajghat",
+        "steel_truss",
+        "road_rail_bridge",
+        "ganga_crossing"
+      ]
+    },
+    {
+      "id": "varanasi_junction",
+      "name": "Varanasi Junction",
+      "type": "railway_station",
+      "location": "Cantt, northwestern transport precinct",
+      "visual_description": "Platforms, footbridges and the station forecourt gather railway passengers and road transport. The large arrival space provides a contrast to the old-city entrances.",
+      "time_of_day": {
+        "morning": 0.92,
+        "afternoon": 0.7,
+        "evening": 0.92,
+        "night": 0.56
+      },
+      "emotions": {
+        "curiosity": 0.84,
+        "excitement": 0.81,
+        "nervousness": 0.67
+      },
+      "keywords": [
+        "varanasi_junction",
+        "bsb",
+        "rail_forecourt",
+        "intercity_rail",
+        "platform_signs"
+      ]
+    },
+    {
+      "id": "banaras_station",
+      "name": "Banaras Railway Station",
+      "type": "railway_station",
+      "location": "Manduadih",
+      "visual_description": "The station forecourt and platforms form a second major city gateway. Older references to Manduadih and newer Banaras signs meet in the local geography of arrivals.",
+      "time_of_day": {
+        "morning": 0.92,
+        "afternoon": 0.7,
+        "evening": 0.92,
+        "night": 0.56
+      },
+      "emotions": {
+        "curiosity": 0.85,
+        "relief": 0.77,
+        "admiration": 0.74
+      },
+      "keywords": [
+        "banaras_station",
+        "manduadih",
+        "bsbs",
+        "rail_forecourt",
+        "intercity_rail",
+        "station_approach"
+      ]
+    },
+    {
+      "id": "sampurnanand_sanskrit_university",
+      "name": "Sampurnanand Sanskrit Vishwavidyalaya",
+      "type": "university",
+      "location": "Jagatganj and Teliyabagh precinct",
+      "visual_description": "The campus includes historic academic buildings and the Saraswati Bhavan Library. Its educational role anchors the Sanskrit and manuscript culture of the city.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.94,
+        "evening": 0.65,
+        "night": 0.26
+      },
+      "emotions": {
+        "curiosity": 0.95,
+        "pride": 0.88,
+        "admiration": 0.88
+      },
+      "keywords": [
+        "sanskrit_university",
+        "teliyabagh",
+        "manuscript_library",
+        "academic_architecture",
+        "saraswati_bhavan",
+        "historical_scholarship"
+      ]
+    },
+    {
+      "id": "bengali_tola",
+      "name": "Bengali Tola Lanes",
+      "type": "cultural_precinct",
+      "location": "Between the central ghats and inland Bhelupur approaches",
+      "visual_description": "Narrow residential lanes join shrines, old houses, small food counters and paths to the river. The spatial scale changes with each turn into an interior courtyard.",
+      "time_of_day": {
+        "morning": 0.87,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.19
+      },
+      "emotions": {
+        "curiosity": 0.95,
+        "admiration": 0.88,
+        "love": 0.78
+      },
+      "keywords": [
+        "bengali_tola",
+        "neighbourhood_shrines",
+        "vernacular_houses",
+        "heritage_walk",
+        "river_approach",
+        "courtyard"
+      ]
+    },
+    {
+      "id": "purana_durga_bari",
+      "name": "Purana Durga Bari",
+      "type": "temple",
+      "location": "Bengali Tola, old Varanasi",
+      "visual_description": "A durga shrine inside the older Bengali Tola fabric is reached on foot. Its enclosed setting contrasts with the roadside temple complex at Durgakund.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.65,
+        "evening": 0.85,
+        "night": 0.35
+      },
+      "emotions": {
+        "gratitude": 0.86,
+        "curiosity": 0.87,
+        "admiration": 0.79
+      },
+      "keywords": [
+        "bengali_tola",
+        "durga_bari",
+        "neighbourhood_shrine",
+        "residential_lane",
+        "devotional_heritage"
+      ]
+    },
+    {
+      "id": "pakka_mahal",
+      "name": "Pakka Mahal",
+      "type": "cultural_precinct",
+      "location": "Dense old-city streets above the central and northern ghats",
+      "visual_description": "Shops, homes and sacred sites share a compact lane network. Doorways, overhangs and short flights of steps link the trading fabric to the raised riverfront.",
+      "time_of_day": {
+        "morning": 0.89,
+        "afternoon": 0.89,
+        "evening": 0.76,
+        "night": 0.29
+      },
+      "emotions": {
+        "curiosity": 0.96,
+        "admiration": 0.89,
+        "excitement": 0.72
+      },
+      "keywords": [
+        "pakka_mahal",
+        "gali_network",
+        "traditional_haveli",
+        "neighbourhood_shrine",
+        "sweet_makers",
+        "heritage_walk"
+      ]
+    },
+    {
+      "id": "rajghat_besant_precinct",
+      "name": "Rajghat Besant School and Education Centre",
+      "type": "educational_precinct",
+      "location": "High bank near the Varuna–Ganga confluence",
+      "visual_description": "Groves and cultivation border an educational campus founded by Jiddu Krishnamurti. Organised visits use designated routes across habitats near the confluence.",
+      "time_of_day": {
+        "morning": 0.94,
+        "afternoon": 0.5,
+        "evening": 0.66,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.93,
+        "relief": 0.85,
+        "admiration": 0.82
+      },
+      "keywords": [
+        "rajghat",
+        "besant_school",
+        "krishnamurti",
+        "groves",
+        "confluence",
+        "educational_landscape",
+        "riverbank_birds"
+      ]
+    },
+    {
+      "id": "man_mahal_virtual_museum",
+      "name": "Man Mahal Virtual Experiential Museum",
+      "type": "museum",
+      "location": "Man Mahal, by Man Mandir Ghat",
+      "visual_description": "Interior exhibits use projection and other interpretation to present Kashi’s history and culture. The historic palace houses the exhibition beneath the rooftop instruments.",
+      "time_of_day": {
+        "morning": 0.83,
+        "afternoon": 0.96,
+        "evening": 0.54,
+        "night": 0.08
+      },
+      "emotions": {
+        "curiosity": 0.93,
+        "admiration": 0.87,
+        "pride": 0.77
+      },
+      "keywords": [
+        "man_mahal",
+        "experiential_museum",
+        "projection_display",
+        "heritage_interpretation",
+        "observatory_precinct"
+      ]
+    },
+    {
+      "id": "kushti_tulsi_akhara",
+      "name": "Tulsi Ghat Akhara",
+      "type": "sports_venue",
+      "location": "Near Tulsi Ghat, Bhadaini",
+      "visual_description": "A traditional wrestling space centres on an earthen pit. Its dawn training rhythm belongs to the neighbourhood above the river steps.",
+      "time_of_day": {
+        "morning": 0.98,
+        "afternoon": 0.33,
+        "evening": 0.55,
+        "night": 0.14
+      },
+      "emotions": {
+        "admiration": 0.94,
+        "pride": 0.87,
+        "curiosity": 0.84
+      },
+      "keywords": [
+        "tulsi_ghat",
+        "bhadaini",
+        "kushti",
+        "earth_pit",
+        "akhara",
+        "training_routine"
+      ]
+    },
+    {
+      "id": "dharmarajika_stupa",
+      "name": "Dharmarajika Stupa Remains",
+      "type": "archaeological_site",
+      "location": "Main Sarnath archaeological enclosure",
+      "visual_description": "The circular foundations of a former stupa sit low in the excavated grounds. Their scale becomes clear in relation to the surrounding brick ruins.",
+      "time_of_day": {
+        "morning": 0.83,
+        "afternoon": 0.96,
+        "evening": 0.54,
+        "night": 0.08
+      },
+      "emotions": {
+        "curiosity": 0.95,
+        "admiration": 0.9,
+        "gratitude": 0.71
+      },
+      "keywords": [
+        "sarnath",
+        "dharmarajika",
+        "circular_foundation",
+        "buddhist_archaeology",
+        "brick_remains",
+        "unesco_world_heritage"
+      ]
+    },
+    {
+      "id": "laxmi_chai_wale",
+      "name": "Lakshmi Chai Wala",
+      "type": "tea_stall",
+      "location": "Chowk, old-city approach near Godowlia",
+      "visual_description": "Bread is toasted at a compact counter and served with tea and cream or butter. Small cups and close-set seating put tea service right against the flow of the lane.",
+      "time_of_day": {
+        "morning": 0.94,
+        "afternoon": 0.68,
+        "evening": 0.86,
+        "night": 0.38
+      },
+      "emotions": {
+        "love": 0.88,
+        "relief": 0.86,
+        "desire": 0.87
+      },
+      "keywords": [
+        "chowk",
+        "tea_counter",
+        "malai_toast",
+        "chai_adda",
+        "charcoal_toast",
+        "old_city_breakfast",
+        "kadak_chai"
+      ]
+    },
+    {
+      "id": "pappu_tea_stall",
+      "name": "Pappu Tea Stall",
+      "type": "tea_stall",
+      "location": "Assi–Lanka Road, Anandbagh, Bhelupur",
+      "visual_description": "Tea is prepared and served close to the street, where regulars can stand and talk. The shop is part of the Assi neighbourhood’s tradition of public conversation over chai.",
+      "time_of_day": {
+        "morning": 0.94,
+        "afternoon": 0.68,
+        "evening": 0.86,
+        "night": 0.38
+      },
+      "emotions": {
+        "love": 0.89,
+        "curiosity": 0.86,
+        "joy": 0.79
+      },
+      "keywords": [
+        "assi",
+        "anandbagh",
+        "chai_adda",
+        "street_conversation",
+        "tea_counter",
+        "student_neighbourhood"
+      ]
+    },
+    {
+      "id": "radhey_shyam_hajmola_tea",
+      "name": "Radhey Shyam Maurya’s Tea Stall",
+      "type": "tea_stall",
+      "location": "Assi Ghat vicinity",
+      "visual_description": "A riverfront-area tea stall is associated with a tangy spiced lemon brew made with crushed Hajmola. The precise trading pitch can vary.",
+      "time_of_day": {
+        "morning": 0.94,
+        "afternoon": 0.68,
+        "evening": 0.86,
+        "night": 0.38
+      },
+      "emotions": {
+        "curiosity": 0.92,
+        "surprise": 0.87,
+        "desire": 0.75
+      },
+      "keywords": [
+        "assi_ghat",
+        "hajmola_chai",
+        "nimbu_chai",
+        "tea_counter",
+        "riverfront_snack"
+      ]
+    },
+    {
+      "id": "the_ram_bhandar",
+      "name": "The Ram Bhandar, Thatheri Bazaar",
+      "type": "food_eatery",
+      "location": "Katra Ratanlal, Thatheri Bazaar, Govindpura",
+      "visual_description": "A busy breakfast counter serves kachori and sabzi with sweets such as jalebi. Frying, counter service and the pinch of the surrounding lane define the scene.",
+      "time_of_day": {
+        "morning": 0.97,
+        "afternoon": 0.46,
+        "evening": 0.25,
+        "night": 0.12
+      },
+      "emotions": {
+        "desire": 0.95,
+        "joy": 0.87,
+        "curiosity": 0.79
+      },
+      "keywords": [
+        "thatheri_bazaar",
+        "kachori_sabzi",
+        "jalebi",
+        "breakfast_counter",
+        "govindpura",
+        "ghee_frying"
+      ]
+    },
+    {
+      "id": "chachi_ki_dukaan",
+      "name": "Chachi Ki Dukaan",
+      "type": "food_stall",
+      "location": "Lanka market area, near BHU",
+      "visual_description": "Kachori and jalebi are paired at an early-morning snack counter in the student market. Food is served in quick portions for people stopping on foot.",
+      "time_of_day": {
+        "morning": 0.97,
+        "afternoon": 0.46,
+        "evening": 0.25,
+        "night": 0.12
+      },
+      "emotions": {
+        "desire": 0.93,
+        "joy": 0.86,
+        "love": 0.77
+      },
+      "keywords": [
+        "lanka",
+        "bhu",
+        "kachori_sabzi",
+        "jalebi",
+        "morning_queue",
+        "street_breakfast"
+      ]
+    },
+    {
+      "id": "madhur_milan",
+      "name": "Madhur Milan",
+      "type": "food_eatery",
+      "location": "Dashashwamedh Road, Godowlia river approach",
+      "visual_description": "A breakfast stop in the rear-to-river stream of pedestrians serves kachori and other fried snacks. Its scene belongs to the waking street around the ghat approach.",
+      "time_of_day": {
+        "morning": 0.97,
+        "afternoon": 0.46,
+        "evening": 0.25,
+        "night": 0.12
+      },
+      "emotions": {
+        "desire": 0.89,
+        "joy": 0.82,
+        "curiosity": 0.72
+      },
+      "keywords": [
+        "dashashwamedh_road",
+        "kachori_sabzi",
+        "breakfast_counter",
+        "godowlia",
+        "hot_snacks"
+      ]
+    },
+    {
+      "id": "deena_chaat_bhandar",
+      "name": "Deena Chaat Bhandar",
+      "type": "food_eatery",
+      "location": "Godowlia–Dashashwamedh market area",
+      "visual_description": "A compact chaat counter is associated with winter chooda matar, greens and chutneys. Bowls pass quickly from the preparation area to customers in front.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.77,
+        "evening": 0.96,
+        "night": 0.73
+      },
+      "emotions": {
+        "desire": 0.94,
+        "joy": 0.85,
+        "curiosity": 0.82
+      },
+      "keywords": [
+        "godowlia",
+        "chooda_matar",
+        "palak_chaat",
+        "chaat_counter",
+        "winter_peas",
+        "leaf_bowl"
+      ]
+    },
+    {
+      "id": "kashi_chaat_bhandar",
+      "name": "Kashi Chaat Bhandar",
+      "type": "food_eatery",
+      "location": "Godowlia market approach",
+      "visual_description": "A street-facing specialist assembles warm and cold chaat at a quick-service counter. Tamatar chaat gives the menu a distinctly local flavour anchor.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.77,
+        "evening": 0.96,
+        "night": 0.73
+      },
+      "emotions": {
+        "desire": 0.95,
+        "excitement": 0.86,
+        "joy": 0.85
+      },
+      "keywords": [
+        "godowlia",
+        "tamatar_chaat",
+        "aloo_tikki",
+        "street_counter",
+        "chaat_preparation",
+        "quick_service"
+      ]
+    },
+    {
+      "id": "blue_lassi_shop",
+      "name": "Blue Lassi Shop",
+      "type": "food_eatery",
+      "location": "Kachori Gali–Manikarnika approach, old Varanasi",
+      "visual_description": "The shop makes thick lassi portions with fruit and other toppings. A small, often photographed frontage looks onto a lane used for many everyday purposes.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.87,
+        "evening": 0.91,
+        "night": 0.49
+      },
+      "emotions": {
+        "desire": 0.92,
+        "joy": 0.86,
+        "curiosity": 0.79
+      },
+      "keywords": [
+        "manikarnika_approach",
+        "fruit_lassi",
+        "kulhad",
+        "lassi_churning",
+        "old_city_snack",
+        "travel_food"
+      ]
+    },
+    {
+      "id": "pahalwan_lassi",
+      "name": "Pahalwan Lassi",
+      "type": "food_eatery",
+      "location": "Lanka market area near BHU",
+      "visual_description": "Thick lassi is served at a counter on the campus-side market streets. A clay cup and a malai topping are recurring service details.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.87,
+        "evening": 0.91,
+        "night": 0.49
+      },
+      "emotions": {
+        "desire": 0.93,
+        "joy": 0.85,
+        "relief": 0.84
+      },
+      "keywords": [
+        "lanka",
+        "bhu",
+        "lassi",
+        "malai_topping",
+        "kulhad",
+        "student_market"
+      ]
+    },
+    {
+      "id": "shiv_prasad_lassi",
+      "name": "Shiv Prasad Lassi Bhandar",
+      "type": "food_eatery",
+      "location": "Ramnagar, east bank town market",
+      "visual_description": "A Ramnagar sweet-and-lassi stop offers a town-market alternative to the west-bank stalls. Thick curd drinks and a small counter define the setting.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.87,
+        "evening": 0.91,
+        "night": 0.49
+      },
+      "emotions": {
+        "desire": 0.91,
+        "relief": 0.83,
+        "curiosity": 0.82
+      },
+      "keywords": [
+        "ramnagar",
+        "east_bank",
+        "lassi",
+        "kulhad",
+        "town_market",
+        "dairy_counter"
+      ]
+    },
+    {
+      "id": "rajaram_lassi",
+      "name": "Rajaram Lassi",
+      "type": "food_eatery",
+      "location": "Old-city trading streets, Varanasi",
+      "visual_description": "Fresh curd drinks are served at an established old-city counter. The texture of set yoghurt and the earthen cup shape the street-side experience.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.87,
+        "evening": 0.91,
+        "night": 0.49
+      },
+      "emotions": {
+        "desire": 0.91,
+        "relief": 0.84,
+        "joy": 0.8
+      },
+      "keywords": [
+        "old_city",
+        "lassi",
+        "set_yoghurt",
+        "dairy_counter",
+        "kulhad",
+        "summer_cooler"
+      ]
+    },
+    {
+      "id": "baba_thandai",
+      "name": "Baba Thandai",
+      "type": "drink_shop",
+      "location": "Godowlia area, old Varanasi",
+      "visual_description": "Prepared milk drinks pass from a compact counter into cups. Nut, spice and saffron flavours distinguish the shop’s thandai association.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.87,
+        "evening": 0.91,
+        "night": 0.49
+      },
+      "emotions": {
+        "desire": 0.9,
+        "relief": 0.88,
+        "curiosity": 0.8
+      },
+      "keywords": [
+        "godowlia",
+        "banarasi_thandai",
+        "spiced_milk",
+        "drink_counter",
+        "saffron",
+        "summer_cooler"
+      ]
+    },
+    {
+      "id": "shreeji_malaiyo",
+      "name": "Shreeji Sweets and Malaiyo",
+      "type": "sweet_shop",
+      "location": "Chowk–Thatheri Bazaar old-city precinct",
+      "visual_description": "A winter dairy counter is associated with light saffron milk foam served from shallow vessels. Early availability depends on the season and that day’s batch.",
+      "time_of_day": {
+        "morning": 0.97,
+        "afternoon": 0.46,
+        "evening": 0.25,
+        "night": 0.12
+      },
+      "emotions": {
+        "desire": 0.96,
+        "joy": 0.88,
+        "curiosity": 0.86
+      },
+      "keywords": [
+        "chowk",
+        "malaiyo",
+        "winter_milk_foam",
+        "kulhad",
+        "saffron",
+        "seasonal_counter"
+      ]
+    },
+    {
+      "id": "sri_narayan_misthan",
+      "name": "Sri Narayan Misthan Bhandar",
+      "type": "sweet_shop",
+      "location": "Thatheri Bazaar, old Varanasi",
+      "visual_description": "A mithai counter in the market is associated with traditional milk sweets and sweets carried home. Trays and boxes give the small storefront its changing colour.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.87,
+        "evening": 0.91,
+        "night": 0.49
+      },
+      "emotions": {
+        "desire": 0.9,
+        "curiosity": 0.82,
+        "joy": 0.8
+      },
+      "keywords": [
+        "thatheri_bazaar",
+        "lal_peda",
+        "tiranga_barfi",
+        "sweet_counter",
+        "packed_mithai",
+        "khoya"
+      ]
+    },
+    {
+      "id": "ksheer_sagar",
+      "name": "Ksheer Sagar",
+      "type": "sweet_shop",
+      "location": "Varanasi sweet-shop branches, including the old-city area",
+      "visual_description": "A local mithai business displays milk-based sweets in rows. Use the particular branch for neighbourhood and opening-hour details.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.87,
+        "evening": 0.91,
+        "night": 0.49
+      },
+      "emotions": {
+        "desire": 0.89,
+        "joy": 0.84,
+        "curiosity": 0.73
+      },
+      "keywords": [
+        "mithai_counter",
+        "regional_sweets",
+        "milk_solids",
+        "boxed_sweets",
+        "varanasi_sweet_shop"
+      ]
+    },
+    {
+      "id": "pizzeria_vaatika",
+      "name": "Pizzeria Vaatika Café",
+      "type": "cafe",
+      "location": "Assi Ghat waterfront",
+      "visual_description": "Tables look out over the water beside the busy Assi steps. Oven-baked pizza and apple pie add a café scene distinct from the tea counters on Assi Road.",
+      "time_of_day": {
+        "morning": 0.4,
+        "afternoon": 0.86,
+        "evening": 0.93,
+        "night": 0.74
+      },
+      "emotions": {
+        "joy": 0.86,
+        "relief": 0.82,
+        "desire": 0.86
+      },
+      "keywords": [
+        "assi_ghat",
+        "river_view_cafe",
+        "apple_pie",
+        "wood_fired_pizza",
+        "terrace_seating",
+        "student_meeting"
+      ]
+    },
+    {
+      "id": "brown_bread_bakery",
+      "name": "Brown Bread Bakery",
+      "type": "cafe",
+      "location": "Bengali Tola, old-city lanes",
+      "visual_description": "Bread, baked goods and café tables sit among narrow lanes south of the main ghat market. The place reflects the guesthouse and café layer of the neighbourhood.",
+      "time_of_day": {
+        "morning": 0.4,
+        "afternoon": 0.86,
+        "evening": 0.93,
+        "night": 0.74
+      },
+      "emotions": {
+        "relief": 0.84,
+        "curiosity": 0.84,
+        "desire": 0.79
+      },
+      "keywords": [
+        "bengali_tola",
+        "bakery_cafe",
+        "loaves",
+        "old_city_lanes",
+        "guesthouse_precinct"
+      ]
+    },
+    {
+      "id": "kerala_cafe_bhelupur",
+      "name": "Kerala Café",
+      "type": "food_eatery",
+      "location": "Bhelupur crossing area",
+      "visual_description": "A South Indian food counter serves griddled and steamed snacks among the traffic of a residential shopping junction.",
+      "time_of_day": {
+        "morning": 0.4,
+        "afternoon": 0.86,
+        "evening": 0.93,
+        "night": 0.74
+      },
+      "emotions": {
+        "desire": 0.88,
+        "curiosity": 0.81,
+        "relief": 0.78
+      },
+      "keywords": [
+        "bhelupur",
+        "south_indian_tiffin",
+        "dosa_griddle",
+        "idli_sambar",
+        "neighbourhood_restaurant"
+      ]
+    },
+    {
+      "id": "baati_chokha_teliyabagh",
+      "name": "Baati Chokha Restaurant",
+      "type": "food_eatery",
+      "location": "Teliyabagh area",
+      "visual_description": "A dining room serves baati with smoky vegetable mash and accompaniments. Its table setting offers a distinct version of a dish also sold from street grills.",
+      "time_of_day": {
+        "morning": 0.4,
+        "afternoon": 0.86,
+        "evening": 0.93,
+        "night": 0.74
+      },
+      "emotions": {
+        "desire": 0.94,
+        "curiosity": 0.88,
+        "pride": 0.78
+      },
+      "keywords": [
+        "teliyabagh",
+        "baati_chokha",
+        "regional_thali",
+        "smoked_vegetables",
+        "coal_cooked_bread",
+        "regional_dining"
+      ]
+    },
+    {
+      "id": "chowk_taj_ganges",
+      "name": "Chowk at Taj Ganges",
+      "type": "food_eatery",
+      "location": "Taj Ganges hotel precinct, Nadesar",
+      "visual_description": "A restaurant serves elements of Banarasi home cooking in a seated hotel setting. Seasonal vegetables and regional seasonings distinguish the local menu thread.",
+      "time_of_day": {
+        "morning": 0.4,
+        "afternoon": 0.86,
+        "evening": 0.93,
+        "night": 0.74
+      },
+      "emotions": {
+        "curiosity": 0.87,
+        "desire": 0.88,
+        "admiration": 0.73
+      },
+      "keywords": [
+        "nadesar",
+        "regional_dining",
+        "banarasi_home_cooking",
+        "seasonal_produce",
+        "hotel_restaurant"
+      ]
+    },
+    {
+      "id": "sha_chicken_hut",
+      "name": "Sha Chicken Hut",
+      "type": "food_eatery",
+      "location": "Nai Sadak, Varanasi",
+      "visual_description": "A small Nai Sadak food business represents the cooked-meat trade around the old market streets. Verify the current menu and operating location locally.",
+      "time_of_day": {
+        "morning": 0.4,
+        "afternoon": 0.86,
+        "evening": 0.93,
+        "night": 0.74
+      },
+      "emotions": {
+        "curiosity": 0.83,
+        "desire": 0.81,
+        "excitement": 0.65
+      },
+      "keywords": [
+        "nai_sadak",
+        "meat_eatery",
+        "old_city_food",
+        "market_frontage",
+        "takeaway_service"
+      ]
+    },
+    {
+      "id": "adi_keshav_temple",
+      "name": "Adi Keshav Temple",
+      "type": "temple",
+      "location": "North of Rajghat at the Varuna–Ganga confluence",
+      "visual_description": "The Vishnu temple overlooks the confluence at the northern end of the city’s historic waterfront. Its approach combines a pilgrimage stop with open views of the two rivers.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.65,
+        "evening": 0.85,
+        "night": 0.35
+      },
+      "emotions": {
+        "gratitude": 0.92,
+        "admiration": 0.88,
+        "curiosity": 0.84
+      },
+      "keywords": [
+        "adi_keshav",
+        "varuna_confluence",
+        "rajghat",
+        "vishnu_temple",
+        "northern_pilgrimage",
+        "river_junction"
+      ]
+    }
+  ]
+}

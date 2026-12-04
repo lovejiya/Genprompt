@@ -13,6 +13,28 @@ CONCEPTNET_API = 'https://gateway.pipeworx.io/v1/tools/conceptnet_lookup'
 CONCEPTNET_RELATIONS = {'Synonym', 'SimilarTo', 'RelatedTo', 'HasProperty', 'SymbolOf', 'IsA', 'AtLocation'}
 
 
+# City coordinates and selected hour in IST -> weather context when available
+def get_weather(latitude, longitude, selected_date, selected_time):
+    hour = f'{selected_date}T{selected_time[:2]}:00'
+    fields = ('temperature_2m', 'cloud_cover', 'precipitation')
+    try:
+        response = requests.get(
+            'https://api.open-meteo.com/v1/forecast',
+            params={
+                'latitude': latitude, 'longitude': longitude, 'timezone': 'Asia/Kolkata',
+                'start_date': selected_date, 'end_date': selected_date, 'hourly': ','.join(fields),
+            },
+            timeout=3,
+        )
+        response.raise_for_status()
+        hourly = response.json()['hourly']
+        index = hourly['time'].index(hour)
+        weather = {field: hourly[field][index] for field in fields}
+        return {field: value for field, value in weather.items() if value is not None} or None
+    except (requests.RequestException, KeyError, ValueError, TypeError, IndexError):
+        return None
+
+
 # Keyword text -> case folding and whitespace cleanup -> normalized match key
 def normalize_keyword(text):
     return ' '.join(text.casefold().replace('_', ' ').split())

@@ -9,7 +9,8 @@ import context
 import feedback
 import generator
 from daily_god import get_daily_deities
-from landmark import LOCATION_KEY, LOCATION_NAME, rank_landmarks
+from varanasi_rituals import get_matching_rituals
+from landmark import LOCATION_KEY, LOCATIONS, rank_landmarks
 
 
 app = Flask(__name__, static_folder='public/assets', static_url_path='/assets')
@@ -50,27 +51,38 @@ QUOTES = (
 
     'मुंबई की ऊँची इमारतों की तरह अपने सपनों को भी नई ऊँचाइयों तक पहुँचने दीजिए।',
 
-    'सुबह की पहली किरण जब समंदर को छूती है, तो हर अधूरा सपना फिर से जाग उठता है।'
+    'सुबह की पहली किरण जब समंदर को छूती है, तो हर अधूरा सपना फिर से जाग उठता है।',
 
-    'मुंबई की बारिश हो या ज़िंदगी की मुश्किलें, मुस्कुराकर आगे बढ़ने का अपना ही आनंद है। सुप्रभात!'
+    'मुंबई की बारिश हो या ज़िंदगी की मुश्किलें, मुस्कुराकर आगे बढ़ने का अपना ही आनंद है। सुप्रभात!',
 
-    'सिद्धिविनायक के आशीर्वाद से आपके जीवन की हर सुबह सुख, शांति और समृद्धि लेकर आए।'
+    'सिद्धिविनायक के आशीर्वाद से आपके जीवन की हर सुबह सुख, शांति और समृद्धि लेकर आए।',
 
     'सपनों के इस शहर में हर नई सुबह एक खाली पन्ना है, जिस पर आप अपनी सफलता की कहानी लिख सकते हैं।'
 )
+QUOTES_BY_CITY = {
+    'mumbai': QUOTES,
+    'varanasi': (
+        'अस्सी घाट की पहली किरण कहती है कि हर दिन फिर से शुरू हो सकता है।',
+        'गंगा की तरह चलते रहो, रास्ते अपने आप खुलते जाएँगे।',
+        'बनारस के करघे की तरह धैर्य भी धागे-धागे से सुंदरता बुनता है।',
+        'काशी की गलियों में धीमे चलो, हर मोड़ पर एक नई कहानी है।',
+        'विश्वनाथ के आशीर्वाद से मन में शांति और कदमों में साहस बना रहे।',
+    ),
+}
 LIGHTING_PERIODS = (
     (5, 'pre-dawn'), (7, 'dawn'), (9, 'morning'), (12, 'late-morning'),
     (16, 'afternoon'), (18, 'evening'), (20, 'dusk'), (24, 'night'),
 )
 
 
-# Web or CLI form values -> Mumbai, language, date and time checks -> normalized inputs and lighting period
+# Web or CLI form values -> city, language, date and time checks -> normalized inputs and lighting period
 def parse_inputs(fields):
     quote = fields.get('custom_quote', '').strip() or fields.get('preset_quote', '').strip()
     if not quote:
         raise ValueError('Choose a preset or enter a quote.')
-    if fields.get('location_key') != LOCATION_KEY:
-        raise ValueError('Choose Mumbai as the location.')
+    location_key = fields.get('location_key')
+    if location_key not in LOCATIONS:
+        raise ValueError('Choose Mumbai or Varanasi as the location.')
     language = fields.get('language')
     if language not in LANGUAGES:
         raise ValueError('Choose a supported quote language.')
@@ -80,9 +92,11 @@ def parse_inputs(fields):
         raise ValueError('Enter a valid date and time, then retry.') from exc
 
     return {
-        'quote': quote, 'language': language, 'location_key': LOCATION_KEY, 'location': LOCATION_NAME,
+        'quote': quote, 'language': language, 'location_key': location_key,
+        'location': LOCATIONS[location_key]['name'],
         'date': selected.date().isoformat(), 'time': selected.strftime('%H:%M'),
         'devotional': fields.get('devotional') == 'on',
+        'include_ritual': fields.get('include_ritual') == 'on',
         'solid_color_background': fields.get('solid_color_background') == 'on',
         'time_of_day': next(label for cutoff, label in LIGHTING_PERIODS if selected.hour < cutoff),
     }
@@ -131,34 +145,40 @@ def pipeline_stages(inputs, checkpoint=None):
         yield 'context', quote_context
 
         stage = 'shortlist'
+        city = inputs['location_key']
         solid_color = inputs.get('solid_color_background', False)
         shortlist = {'landmarks': []}
         if not solid_color:
-            # Load and rank Mumbai landmarks only for scenic backgrounds.
             ranking_inputs = {
-                'time_of_day': inputs['time_of_day'],
+                'city': city, 'time_of_day': inputs['time_of_day'],
                 'keywords': direct_keywords, 'expansions': expansions, 'emotions': emotions,
             }
-            yield 'trace', ('Mumbai landmark ranking', 'Input', ranking_inputs)
+            ranking_label = f"{inputs['location']} landmark ranking"
+            yield 'trace', (ranking_label, 'Input', ranking_inputs)
             ranked = rank_landmarks(**ranking_inputs)
             shortlist['landmarks'] = ranked[:3]
-            yield 'trace', ('Mumbai landmark ranking', 'Output', {
+            yield 'trace', (ranking_label, 'Output', {
                 'top_three_ids': [item['id'] for item in shortlist['landmarks']], 'ranked': ranked,
             })
+            latitude, longitude = LOCATIONS[city]['coordinates']
+            shortlist['weather'] = context.get_weather(latitude, longitude, inputs['date'], inputs['time'])
 
-        # Date and devotional mode -> daily_deities.json weekday lookup -> deity options
         yield 'trace', ('Weekday deities', 'Input', inputs['date'])
         weekday, deities = (
-            get_daily_deities(date.fromisoformat(inputs['date'])) if inputs['devotional'] else (None, [])
+            get_daily_deities(date.fromisoformat(inputs['date']), city, shortlist['landmarks'])
+            if inputs['devotional'] else (None, [])
         )
         shortlist.update(weekday=weekday, deities=deities)
+        if city == 'varanasi' and inputs.get('include_ritual') and shortlist['landmarks']:
+            shortlist['rituals'] = get_matching_rituals(inputs['date'], inputs['time'], shortlist['landmarks'])
         yield 'trace', ('Weekday deities', 'Output', {'weekday': weekday, 'deities': deities})
         yield 'shortlist', shortlist
 
         stage = 'gemini'
         # Quote context and shortlist -> scene instructions, layout choices and Gemini -> validated scene
-        menu, schema = generator.build_scene_request(inputs, quote_context, shortlist)
-        instructions = generator.scene_instructions(inputs)
+        scene_inputs = {**inputs, 'devotional': bool(deities)}
+        menu, schema = generator.build_scene_request(scene_inputs, quote_context, shortlist)
+        instructions = generator.scene_instructions(scene_inputs)
         yield 'trace', ('Gemini scene composition', 'Input', {
             'model': generator.GEMINI_MODEL, 'system_instruction': instructions,
             'contents': menu, 'response_schema': schema,
@@ -192,7 +212,7 @@ def pipeline_stages(inputs, checkpoint=None):
             'scene': scene['chosen_subject'] if solid_color else scene['full_prompt'],
             'layout': layout_id, 'original_quote': inputs['quote'],
         })
-        yield 'final', generator.build_final_prompt(scene, inputs)
+        yield 'final', generator.build_final_prompt(scene, scene_inputs)
     except RuntimeError as exc:
         yield 'error', {'stage': stage, 'message': str(exc), 'status': 503}
     except Exception:
@@ -207,14 +227,17 @@ def index():
     form = {
         'location_key': LOCATION_KEY, 'preset_quote': QUOTES[0], 'custom_quote': QUOTES[0],
         'language': 'Hindi', 'date': now.date().isoformat(), 'time': now.strftime('%H:%M'), 'devotional': '',
-        'solid_color_background': '',
+        'solid_color_background': '', 'include_ritual': '',
     }
     page = {'form': form, 'quotes': QUOTES, 'languages': LANGUAGES, 'stages': STAGES, 'results': {}}
+    page['locations'] = [(key, location['name']) for key, location in LOCATIONS.items()]
+    page['quotes_by_city'] = QUOTES_BY_CITY
     if request.method == 'GET':
         return render_template('index.html', **page)
 
     form.update({name: request.form.get(name, value) for name, value in form.items()})
     form['custom_quote'] = request.form.get('custom_quote', '')
+    page['quotes'] = QUOTES_BY_CITY.get(form['location_key'], QUOTES)
     streaming = request.headers.get('Accept') == STREAM_TYPE
     retry_id = request.form.get('attempt_id', '') if request.form.get('retry') == '1' else ''
     attempt_id = ''
@@ -235,6 +258,7 @@ def index():
                     raise ValueError('This attempt expired. Select Generate prompt to start again.')
                 saved_inputs = json.loads(saved_inputs)
                 saved_inputs.setdefault('solid_color_background', False)
+                saved_inputs.setdefault('include_ritual', False)
                 if saved_inputs != inputs:
                     raise ValueError('The inputs changed. Select Generate prompt to start a new attempt.')
                 checkpoint = {

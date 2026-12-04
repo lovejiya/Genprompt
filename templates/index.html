@@ -106,6 +106,7 @@
     {% else %}
       {{ facts([
         ('Chosen subjects', scene.chosen_subjects|join(' · ')),
+        ('Matched ritual', scene.get('ritual', {}).get('name')),
         ('Chosen backgrounds', scene.chosen_backgrounds|join(' · '))
       ]) }}
     {% endif %}
@@ -323,7 +324,14 @@
       const streamType = 'application/x-ndjson';
       let recording;
 
-      form.elements.preset_quote.addEventListener('change', (event) => {
+      const quotesByCity = {{ quotes_by_city|tojson }};
+      const presetQuote = form.elements.preset_quote;
+      form.elements.location_key.addEventListener('change', (event) => {
+        const wasUsingPreset = form.elements.custom_quote.value === presetQuote.value;
+        presetQuote.replaceChildren(...quotesByCity[event.target.value].map(quote => new Option(quote, quote)));
+        if (wasUsingPreset) presetQuote.dispatchEvent(new Event('change'));
+      });
+      presetQuote.addEventListener('change', (event) => {
         form.elements.custom_quote.value = event.target.value;
         form.elements.language.value = 'Hindi';
       });
@@ -588,7 +596,7 @@
     <form id="prompt-form" class="panel" method="post" action="/">
       <input type="hidden" name="attempt_id" value="{{ attempt_id|default('') }}">
       <div class="form-grid">
-        {{ select_field('location_key', 'Location', [('mumbai', 'Mumbai')], form.location_key) }}
+        {{ select_field('location_key', 'Location', locations, form.location_key) }}
         <label>Date <input type="date" name="date" value="{{ form.date }}"></label>
         <label>Time <input type="time" name="time" value="{{ form.time }}"></label>
         {{ select_field('language', 'Quote language', languages, form.language) }}
@@ -596,6 +604,7 @@
           <summary>Creative options</summary>
           <div class="creative-options-list">
             <label class="check"><input type="checkbox" name="devotional"{% if form.devotional %} checked{% endif %}> Devotional</label>
+            <label class="check"><input type="checkbox" name="include_ritual"{% if form.include_ritual %} checked{% endif %}> Rituals (Varanasi)</label>
             <label class="check"><input type="checkbox" name="solid_color_background"{% if form.solid_color_background %} checked{% endif %}> Solid-color background</label>
           </div>
         </details>

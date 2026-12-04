@@ -136,6 +136,7 @@ def start_run(inputs, results):
     if not configured(log_missing=True):
         return {'error': 'Feedback is currently unavailable.'}
     run_id = uuid4()
+    inputs = {**inputs, 'devotional': bool(results['shortlist']['deities'])}
     menu, schema = generator.build_scene_request(inputs, results['context'], results['shortlist'])
     run = {
         'owner': session['feedback_owner'], 'inputs': inputs, 'shortlist': results['shortlist'],

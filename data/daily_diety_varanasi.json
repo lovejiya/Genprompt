@@ -1,0 +1,750 @@
+{
+  "meta": {
+    "city": "varanasi",
+    "timezone": "Asia/Kolkata",
+    "PANCHANG_REQUIRED": "Use the listed defaults and ordinary weekday preferences for now. Lunar and seasonal observances, including Sawan Mondays, Navaratri and Lolark Shashthi, require a Varanasi Panchang for the requested date. Apply those overrides only after Panchang support is added.",
+    "landmarks_reviewed": 104,
+    "landmarks_with_options": 19,
+    "landmark_deity_pairs": 20,
+    "weekday_semantics": "IDs in weekdays are preferences within this landmark’s default options. An empty weekday list uses the defaults. An absent landmark has no assigned deity.",
+    "visual_semantics": "Forms offer shrine-inspired, symbolic or traditional artistic depictions as described. Elements include traditional attributes, offerings and local visual cues. Use elements that fit the chosen form. Named, timed ceremonies are resolved by the separate ritual catalog."
+  },
+  "landmarks": {
+    "kashi_vishwanath_temple": {
+      "default": [
+        {
+          "id": "shiva_vishwanath",
+          "name": "Shiva",
+          "aspect": "Vishwanath, Jyotirlinga of Kashi",
+          "forms": [
+            "Vishwanath as a Jyotirlinga on its yoni base beneath a stream of water, framed by bilva leaves",
+            "A lamp-lit Vishwanath shrine study with the stone lingam and flower offerings as the focus",
+            "A close view of a Rudrabhishek offering, with a light stream of milk over the lingam",
+            "A symbolic Shivling, a few bilva leaves and a small brass deepak arranged as a complete devotional subject",
+            "A stylized Vishwanath figure with a crescent in matted hair, a trident and a coiled serpent, inspired by traditional Shiva iconography",
+            "A sculptural Shiva motif paired with Nandi, with the lingam as the central emblem of Vishwanath"
+          ],
+          "elements": [
+            "stone Shivling",
+            "yoni base",
+            "bilva sprig",
+            "brass lota",
+            "water stream",
+            "milk offering",
+            "brass deepak",
+            "flower offerings",
+            "Nandi motif",
+            "trident",
+            "crescent moon",
+            "matted locks",
+            "coiled serpent"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [
+          "shiva_vishwanath"
+        ],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "kashi_vishwanath_dham": {
+      "default": [
+        {
+          "id": "shiva_vishwanath",
+          "name": "Shiva",
+          "aspect": "Vishwanath, whose temple anchors the corridor",
+          "forms": [
+            "A symbolic Shivling and brass lota as the devotional focus, with the open Dham colonnade behind",
+            "A vessel of Ganga water and a bilva sprig carried toward Vishwanath as a symbolic still life",
+            "A lamps-and-flowers devotional composition with the Dham temple spire visible beyond the courtyard",
+            "An imagined Shiva relief with crescent and trident framed by the corridor’s stone arches",
+            "A simple lingam silhouette echoed by the procession of colonnade pillars on the approach from the river"
+          ],
+          "elements": [
+            "Shivling emblem",
+            "brass lota",
+            "Ganga water",
+            "bilva sprig",
+            "oil lamp",
+            "flower garland",
+            "trident",
+            "crescent moon",
+            "golden temple spire",
+            "stone colonnade",
+            "river-facing approach"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [
+          "shiva_vishwanath"
+        ],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "sankat_mochan_temple": {
+      "default": [
+        {
+          "id": "hanuman_sankat_mochan",
+          "name": "Hanuman",
+          "aspect": "Sankat Mochan, the reliever of troubles",
+          "forms": [
+            "Sankat Mochan as the vermilion-adorned shrine figure framed by marigolds",
+            "Hanuman turned toward Rama in a devotional composition drawn from the temple’s shrine orientation",
+            "A bowed Hanuman with joined hands and a gada resting at his side in a stylized devotional portrayal",
+            "An epic illustration of Hanuman carrying the herb-covered mountain used to save Lakshmana",
+            "A symbolic gada resting beside a tray of vermilion and marigold offerings",
+            "A visual pairing of Hanuman’s gada and Rama’s bow in a compact devotional still life"
+          ],
+          "elements": [
+            "gada",
+            "vermilion",
+            "marigold garland",
+            "joined hands",
+            "Rama’s bow",
+            "curved tail",
+            "herb-covered mountain",
+            "offering tray",
+            "stone shrine frame",
+            "small oil lamp"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [
+          "hanuman_sankat_mochan"
+        ],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [
+          "hanuman_sankat_mochan"
+        ],
+        "sunday": []
+      }
+    },
+    "tulsi_manas_mandir": {
+      "default": [
+        {
+          "id": "rama_tulsi_manas",
+          "name": "Rama",
+          "aspect": "Rama of the Ramcharitmanas tradition",
+          "forms": [
+            "Rama with a bow as a temple-inspired figure framed by the white marble of Tulsi Manas Mandir",
+            "A Ram Darbar grouping with Rama, Sita, Lakshmana and devotional Hanuman",
+            "A marble relief-style vignette of Rama and Sita inspired by the temple’s epic panels",
+            "An epic miniature-inspired forest-exile scene with Rama’s bow and quiver",
+            "A symbolic bow and quiver paired with a Ramcharitmanas folio and a reading lamp",
+            "A small Rama figure against marble verse panels, with the carved lettering treated as architectural texture"
+          ],
+          "elements": [
+            "long bow",
+            "arrow quiver",
+            "white marble relief",
+            "carved Ramcharitmanas verse panel",
+            "manuscript folio",
+            "Sita figure",
+            "Lakshmana figure",
+            "kneeling Hanuman motif",
+            "reading lamp",
+            "forest-exile attire"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "durga_temple_durgakund": {
+      "default": [
+        {
+          "id": "durga_durgakund",
+          "name": "Durga",
+          "aspect": "Durga of the red Durgakund temple",
+          "forms": [
+            "A shrine-inspired Durga form framed by Durgakund’s red-ochre temple architecture and flower offerings",
+            "A classical Mahishasuramardini portrayal with multi-armed Durga overcoming the buffalo demon",
+            "A stylized Durga with a lion mount, trident and raised blessing hand",
+            "A symbolic Durga still life with a trident, red offering cloth and a small brass lamp",
+            "A vermilion-and-flower offering arranged against the red shrine surround to evoke the goddess"
+          ],
+          "elements": [
+            "red-ochre shrine surround",
+            "vermilion",
+            "red offering cloth",
+            "flower garland",
+            "trident",
+            "lion motif",
+            "sword",
+            "shield",
+            "buffalo-demon motif",
+            "brass lamp",
+            "stepped kund"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [
+          "durga_durgakund"
+        ],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "durgakund_tank": {
+      "default": [
+        {
+          "id": "durga_durgakund",
+          "name": "Durga",
+          "aspect": "Durga of the adjacent Durgakund shrine",
+          "forms": [
+            "A trident and a small lamp on the approach to the tank, with the red Durga temple beyond",
+            "A symbolic Durga offering on a dry stone landing, with flowers and red cloth beside the kund",
+            "A Durga relief motif set visually against the stepped edges and reflected red architecture",
+            "A devotional still life with a floral offering and brass vessel overlooking the stepped tank"
+          ],
+          "elements": [
+            "trident",
+            "red offering cloth",
+            "flower tray",
+            "small brass lamp",
+            "brass water vessel",
+            "stone landing",
+            "tank steps",
+            "corner watch pillar",
+            "reflected red temple"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "kaal_bhairav_temple": {
+      "default": [
+        {
+          "id": "kaal_bhairav_kotwal",
+          "name": "Kaal Bhairav",
+          "aspect": "Kotwal, guardian of Kashi",
+          "forms": [
+            "The visible silver face of Kaal Bhairav with flower garlands and a cloth-draped shrine body",
+            "A traditional full-figure Bhairav illustration holding a trident and seated on his dog mount",
+            "A symbolic Kotwal blessing with a peacock-feather danda and a coiled black protective thread",
+            "A still life of Bhairav offerings with black sesame, an oil vessel and flowers near a silver-face motif",
+            "A compact guardian emblem joining a black dog silhouette, a trident and the sacred thread",
+            "A shrine-doorway composition with the silver face illuminated by an oil flame and the draped body in shadow"
+          ],
+          "elements": [
+            "silver shrine face",
+            "draped shrine cloth",
+            "flower garlands",
+            "peacock-feather danda",
+            "black protective thread",
+            "trident",
+            "dog mount",
+            "skull garland in traditional full-figure art",
+            "black sesame",
+            "oil vessel",
+            "oil flame",
+            "sanctum doorway"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [
+          "kaal_bhairav_kotwal"
+        ],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": [
+          "kaal_bhairav_kotwal"
+        ]
+      }
+    },
+    "new_vishwanath_temple_bhu": {
+      "default": [
+        {
+          "id": "shiva_bhu_vishwanath",
+          "name": "Shiva",
+          "aspect": "Vishwanath of the BHU shrine",
+          "forms": [
+            "The BHU Shiva lingam framed by the temple’s white marble interior",
+            "A devotional view of the lingam with scriptural panels of the university shrine in soft focus",
+            "A symbolic offering of bilva leaves and water with pale marble as the material cue",
+            "A stylized Shiva relief with trident and crescent against the white-marble pavilion",
+            "An ornamental Shivling and Nandi motif in a university-temple-inspired composition"
+          ],
+          "elements": [
+            "Shivling",
+            "white marble",
+            "scriptural wall panels",
+            "pictorial carvings",
+            "bilva sprig",
+            "brass lota",
+            "small lamp",
+            "trident",
+            "crescent moon",
+            "Nandi motif"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "ramnagar_durga_temple": {
+      "default": [
+        {
+          "id": "durga_sumera_devi",
+          "name": "Durga",
+          "aspect": "Sumera Devi of Ramnagar",
+          "forms": [
+            "An adorned Sumera Devi shrine framed by the temple’s carved stone panels",
+            "A devotional Sumera Devi portrait interpreted as Durga against the Ramnagar temple’s weathered sculpture",
+            "A symbolic goddess offering with flowers, a brass lamp and red cloth against a lion-carved band",
+            "A traditional Durga-with-lion illustration echoing the temple’s lion and elephant carvings",
+            "A relief-style composition with a goddess above the temple’s layered bands of animal figures"
+          ],
+          "elements": [
+            "carved stone panel",
+            "lion register",
+            "elephant frieze",
+            "faded fresco texture",
+            "flower garland",
+            "red offering cloth",
+            "brass lamp",
+            "trident motif",
+            "adorned shrine"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "nepali_temple": {
+      "default": [
+        {
+          "id": "shiva_nepali_pashupatinath",
+          "name": "Shiva",
+          "aspect": "Pashupatinath at the Nepali Mandir",
+          "forms": [
+            "The Narmadeshvara lingam with serpent ornament, framed by the Nepali Mandir’s timber interior",
+            "A Pashupatinath devotional composition with the small Nandi guardian in front of the timber shrine",
+            "A symbolic Shiva setting with carved wood, a brass vessel and bilva leaves beneath tiered eaves",
+            "An imagined Pashupatinath relief with serpent and trident in a woodcarving style",
+            "A close view of the lingam and its serpent motif emphasizing the dark wood and warm lamp light"
+          ],
+          "elements": [
+            "Narmadeshvara lingam",
+            "serpent ornament",
+            "small Nandi statue",
+            "carved timber",
+            "tiered pagoda eaves",
+            "wooden struts",
+            "bilva sprig",
+            "brass lota",
+            "oil lamp",
+            "trident motif"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "lalita_ghat": {
+      "default": [
+        {
+          "id": "lalita_gauri",
+          "name": "Lalita Devi",
+          "aspect": "Lalita Gauri of Lalita Ghat",
+          "forms": [
+            "A small Lalita Gauri shrine set into a niche above the ghat",
+            "A symbolic Gauri composition with flowers and a lamp at the river-facing shrine niche",
+            "A stylized goddess relief inspired by the intimate scale of the Lalita Gauri shrine",
+            "A compact devotional still life with a flower tray and diya facing the river steps"
+          ],
+          "elements": [
+            "shrine niche",
+            "flower offerings",
+            "brass diya",
+            "offering tray",
+            "stone ledge",
+            "red cloth accent",
+            "river steps",
+            "Ganga backdrop"
+          ]
+        },
+        {
+          "id": "shiva_nepali_pashupatinath",
+          "name": "Shiva",
+          "aspect": "Pashupatinath of the Nepali Mandir above the ghat",
+          "forms": [
+            "A symbolic Pashupatinath lingam with the Nepali Mandir’s tiered roof above the ghat",
+            "An approach view pairing the carved timber pagoda and small Nandi guardian",
+            "A devotional still life of bilva and a water vessel with carved eaves and river steps as place cues",
+            "A serpent-decorated lingam motif with the warm timber of the upper ghat shrine"
+          ],
+          "elements": [
+            "Shivling",
+            "serpent ornament",
+            "small Nandi",
+            "carved balcony",
+            "tiered pagoda roof",
+            "bilva sprig",
+            "brass water vessel",
+            "Ganga river steps",
+            "oil lamp"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "assi_ghat": {
+      "default": [
+        {
+          "id": "ganga_assi",
+          "name": "Maa Ganga",
+          "aspect": "River goddess at Assi, associated with the morning riverfront programme",
+          "forms": [
+            "Maa Ganga represented by the current at Assi and a single diya on a stone step",
+            "A personified Ganga holding a kalasha and standing on a makara in traditional iconography",
+            "A relief-style river goddess with a makara and water vessel against the Assi river steps",
+            "A symbolic Ganga still life with a brass kalasha and petals beside rippling water",
+            "A river goddess silhouette echoed in the early light on the water at Assi"
+          ],
+          "elements": [
+            "Ganga current",
+            "brass kalasha",
+            "makara motif",
+            "single diya",
+            "flower petals",
+            "Assi stone steps",
+            "confluence shoreline",
+            "water ripples",
+            "dawn reflection"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "dashashwamedh_ghat": {
+      "default": [
+        {
+          "id": "ganga_dashashwamedh",
+          "name": "Maa Ganga",
+          "aspect": "River goddess honoured at Dashashwamedh",
+          "forms": [
+            "Maa Ganga expressed as the river itself, with a small flower offering on the stone landing",
+            "A personified Ganga holding a water pot above her crocodile-like makara mount",
+            "A traditional Ganga relief with kalasha and makara framed by the broad riverfront steps",
+            "A river-devotion still life with one diya, water vessel and petals above the Ganga reflections",
+            "A symbolic portrait of Ganga using water ripples and a makara outline in the stone border"
+          ],
+          "elements": [
+            "Ganga reflections",
+            "water pot",
+            "makara motif",
+            "flower offering",
+            "single brass diya",
+            "stone landing",
+            "broad ghat steps",
+            "water-ripple border",
+            "moored wooden boats"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "kedar_ghat": {
+      "default": [
+        {
+          "id": "shiva_kedareshwar",
+          "name": "Shiva",
+          "aspect": "Gauri Kedareshwar at Kedar Ghat",
+          "forms": [
+            "Kedareshwar as the lingam of the river-facing Shiva temple above the ghat",
+            "A devotional composition of Ganga water carried up the stone steps toward Kedar’s shrine",
+            "A symbolic Kedareshwar still life with a lingam, water vessel and bilva leaves",
+            "A trident emblem placed against the rising ghat steps, evoking Kedar’s place in sacred Kashi",
+            "A stylized Shiva-and-Nandi relief with the steep Kedar riverfront as the setting"
+          ],
+          "elements": [
+            "Kedareshwar lingam",
+            "brass water vessel",
+            "Ganga water",
+            "bilva sprig",
+            "trident emblem",
+            "Nandi motif",
+            "steep stone steps",
+            "Gauri Kund ledge",
+            "red-and-white temple frontage"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "panchganga_ghat": {
+      "default": [
+        {
+          "id": "vishnu_bindu_madhav",
+          "name": "Vishnu",
+          "aspect": "Bindu Madhav, whose temple stands above Panchganga",
+          "forms": [
+            "Bindu Madhav as the shaligram Vishnu enshrined in the stone hall above Panchganga",
+            "A shrine-inspired composition of Vishnu with Garuda and Hanuman as flanking motifs",
+            "A traditional Vishnu figure with conch and discus, with the river stairway providing the place cue",
+            "A symbolic Vishnu offering with tulsi leaves and a conch beside a dark shaligram stone",
+            "A devotional relief of Vishnu behind a single water droplet motif recalling the Bindu Madhav tradition"
+          ],
+          "elements": [
+            "shaligram stone",
+            "Garuda motif",
+            "Hanuman motif",
+            "shankha conch",
+            "chakra discus",
+            "tulsi sprig",
+            "brass lamp",
+            "water droplet",
+            "low stone hall",
+            "Panchganga stairway"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "lolark_kund": {
+      "default": [
+        {
+          "id": "surya_lolark_aditya",
+          "name": "Surya",
+          "aspect": "Lolark Aditya at the sacred sun tank",
+          "forms": [
+            "Lolark Aditya as the sun disc in a niche beside the kund stairs",
+            "A trembling sun reflection at the base of the stepwell as a symbolic form of Lolark",
+            "A devotional sun disc and brass arghya vessel outlined by steep stone steps",
+            "A traditional Surya image with raised lotuses, framed as a stylized illustration above the tank",
+            "The solar deity’s seven-horse chariot as an emblematic relief, with the Lolark sun disc as the local cue"
+          ],
+          "elements": [
+            "sun disc",
+            "stair niche",
+            "deep stone steps",
+            "water reflection",
+            "brass arghya vessel",
+            "raised lotus blossoms",
+            "radiant halo",
+            "seven-horse motif",
+            "morning light along the tank"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "purana_durga_bari": {
+      "default": [
+        {
+          "id": "durga_purana_bari",
+          "name": "Durga",
+          "aspect": "Durga of the Bengali Purana Durga Bari tradition",
+          "forms": [
+            "The permanent Bengali-style clay Durga image set within the intimate Purana Durga Bari shrine",
+            "A close devotional study of a painted clay Durga face with flowers and a warm lamp",
+            "A material-focused portrayal of the historic earthen Durga image, with a clay-and-straw texture study at the edge",
+            "A symbolic Bengali household offering with flowers, jaggery, chickpeas and a lamp before a Durga emblem",
+            "A traditional Mahishasuramardini illustration with Bengali clay-sculpture styling and an intimate shrine backdrop"
+          ],
+          "elements": [
+            "painted clay idol",
+            "straw armature motif",
+            "bamboo supports motif",
+            "flower offerings",
+            "jaggery",
+            "chickpeas",
+            "fruit offering",
+            "brass oil lamp",
+            "Bengali shrine niche",
+            "Mahishasuramardini motif"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "adi_keshav_temple": {
+      "default": [
+        {
+          "id": "vishnu_adi_keshav",
+          "name": "Vishnu",
+          "aspect": "Adi Keshav at the Varuna–Ganga confluence",
+          "forms": [
+            "A traditional four-armed Vishnu with conch, discus, mace and lotus, framed by the temple’s red stone porch",
+            "A Vishnu devotional figure with shankha and chakra, with the Varuna–Ganga confluence as the local cue",
+            "A symbolic offering of tulsi before a conch and lotus on the porch of Adi Keshav",
+            "A Keshav relief-style composition with Garuda and a chakra medallion in the border",
+            "A close devotional still life of a conch, tulsi sprig and brass lamp set into a red-stone frame"
+          ],
+          "elements": [
+            "shankha conch",
+            "chakra discus",
+            "gada mace",
+            "lotus",
+            "tulsi sprig",
+            "Garuda motif",
+            "red stone porch pillars",
+            "brass lamp",
+            "Varuna–Ganga confluence"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    "rajghat": {
+      "default": [
+        {
+          "id": "vishnu_adi_keshav",
+          "name": "Vishnu",
+          "aspect": "Adi Keshav at the Varuna–Ganga end of Rajghat",
+          "forms": [
+            "A conch and lotus set above the Varuna–Ganga confluence as a Keshav emblem",
+            "A symbolic tulsi and lamp offering on a stone landing near the Adi Keshav end of Rajghat",
+            "A traditional Vishnu silhouette with chakra and conch in a riverfront devotional composition",
+            "A carved conch-disc motif with converging water currents as the backdrop"
+          ],
+          "elements": [
+            "shankha conch",
+            "chakra discus",
+            "lotus flower",
+            "tulsi sprig",
+            "small oil lamp",
+            "confluence currents",
+            "stone landing",
+            "riverbank shrine approach"
+          ]
+        }
+      ],
+      "weekdays": {
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [],
+        "thursday": [],
+        "friday": [],
+        "saturday": [],
+        "sunday": []
+      }
+    }
+  }
+}

@@ -4,22 +4,28 @@ from pathlib import Path
 from context import normalize_keyword
 
 
-LANDMARK_DATA = Path(__file__).resolve().parent / 'data' / 'landmark_db.json'
+DATA_DIR = Path(__file__).resolve().parent / 'data'
 LOCATION_NAME = 'Mumbai'
 LOCATION_KEY = 'mumbai'
+LOCATIONS = {
+    LOCATION_KEY: {'name': LOCATION_NAME, 'coordinates': (19.0760, 72.8777)},
+    'varanasi': {'name': 'Varanasi', 'coordinates': (25.3176, 83.0068)},
+}
 # The landmark data scores four periods, so map the other lighting periods onto them.
 SCORED_PERIODS = {'pre-dawn': 'night', 'dawn': 'morning', 'late-morning': 'morning', 'dusk': 'evening'}
 
 
-# Time of day, keywords and emotions -> landmark_db.json and scoring weights -> ranked Mumbai landmarks
-def rank_landmarks(time_of_day, keywords, expansions, emotions):
+# City catalog and quote context -> ranked landmarks
+def rank_landmarks(time_of_day, keywords, expansions, emotions, city=LOCATION_KEY):
+    city_name = LOCATIONS[city]['name']
+    filename = f'landmark_db_{city}.json'
     try:
-        landmarks = json.loads(LANDMARK_DATA.read_text(encoding='utf-8'))['landmarks']
+        landmarks = json.loads((DATA_DIR / filename).read_text(encoding='utf-8'))['landmarks']
     except (OSError, ValueError, KeyError) as exc:
-        raise RuntimeError('Mumbai landmark data could not be loaded.') from exc
+        raise RuntimeError(f'{city_name} landmark data could not be loaded.') from exc
 
     if len(landmarks) < 3:
-        raise RuntimeError('At least three Mumbai landmarks are needed to generate a scene.')
+        raise RuntimeError(f'At least three {city_name} landmarks are needed to generate a scene.')
 
     direct = set(keywords)
     expanded = {term['keyword'] for term in expansions}

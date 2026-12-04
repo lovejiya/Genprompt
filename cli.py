@@ -1,8 +1,9 @@
+import argparse
 import json
 from datetime import datetime
 
-from app import INDIA_TIMEZONE, LANGUAGES, QUOTES, parse_inputs, pipeline_stages
-from landmark import LOCATION_KEY, LOCATION_NAME
+from app import INDIA_TIMEZONE, LANGUAGES, QUOTES_BY_CITY, parse_inputs, pipeline_stages
+from landmark import LOCATION_KEY, LOCATIONS
 
 
 # Operation name, direction and value -> plain text or indented JSON -> terminal output
@@ -13,14 +14,19 @@ def show_step(operation, direction, value):
 
 # Terminal answers -> shared input parser and prompt pipeline -> trace, final prompt or retry
 def main():
-    print(f'Vibzee Image Prompt Generator\nLocation: {LOCATION_NAME}')
+    parser = argparse.ArgumentParser(description='Vibzee Image Prompt Generator')
+    parser.add_argument('--city', choices=LOCATIONS, default=LOCATION_KEY)
+    parser.add_argument('--rituals', action='store_true', help='Include a matching Varanasi ritual')
+    args = parser.parse_args()
+    print(f"Vibzee Image Prompt Generator\nLocation: {LOCATIONS[args.city]['name']}")
+    quotes = QUOTES_BY_CITY[args.city]
     print('\nPreset quotes')
-    for index, quote in enumerate(QUOTES, 1):
+    for index, quote in enumerate(quotes, 1):
         print(f'{index}. {quote}')
 
     choice = input('\nPreset number or custom quote [1]: ').strip() or '1'
-    is_preset = choice.isascii() and choice.isdecimal() and 1 <= int(choice) <= len(QUOTES)
-    quote = QUOTES[int(choice) - 1] if is_preset else choice
+    is_preset = choice.isascii() and choice.isdecimal() and 1 <= int(choice) <= len(quotes)
+    quote = quotes[int(choice) - 1] if is_preset else choice
     default_language = 'Hindi' if is_preset else 'English'
     print(f'Languages: {", ".join(LANGUAGES)}')
     language = input(f'Quote language [{default_language}]: ').strip().title() or default_language
@@ -28,7 +34,8 @@ def main():
     default_date = now.date().isoformat()
     default_time = now.strftime('%H:%M')
     fields = {
-        'custom_quote': quote, 'language': language, 'location_key': LOCATION_KEY,
+        'custom_quote': quote, 'language': language, 'location_key': args.city,
+        'include_ritual': 'on' if args.rituals else '',
         'date': input(f'Date in IST [{default_date}]: ').strip() or default_date,
         'time': input(f'Time in IST [{default_time}]: ').strip() or default_time,
     }

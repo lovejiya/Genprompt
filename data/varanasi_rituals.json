@@ -1,0 +1,92 @@
+{
+  "timezone": "Asia/Kolkata",
+  "solar_windows": "Approximate scene-selection windows. The offsets do not specify official ceremony start or end times.",
+  "PANCHANG_REQUIRED": "Lunar and seasonal observances require Panchang or organizer date overrides.",
+  "rituals": [
+    {
+      "landmark_id": "kashi_vishwanath_temple",
+      "name": "Mangala Aarti",
+      "start": "03:00",
+      "end": "04:00",
+      "elements": [
+        "oil lamps",
+        "flowers"
+      ]
+    },
+    {
+      "landmark_id": "kashi_vishwanath_temple",
+      "name": "Midday Bhog Aarti",
+      "start": "11:30",
+      "end": "12:30",
+      "elements": [
+        "food offerings",
+        "brass trays"
+      ]
+    },
+    {
+      "landmark_id": "kashi_vishwanath_temple",
+      "name": "Sapta Rishi Aarti",
+      "start": "19:00",
+      "end": "20:15",
+      "elements": [
+        "brass aarti lamps",
+        "flower offerings"
+      ]
+    },
+    {
+      "landmark_id": "kashi_vishwanath_temple",
+      "name": "Shringar Bhog Aarti",
+      "start": "21:00",
+      "end": "22:15",
+      "elements": [
+        "flower adornments",
+        "offering trays"
+      ]
+    },
+    {
+      "landmark_id": "kashi_vishwanath_temple",
+      "name": "Shayan Aarti",
+      "start": "22:30",
+      "end": "23:00",
+      "elements": [
+        "oil lamps",
+        "flower offerings"
+      ]
+    },
+    {
+      "landmark_id": "assi_ghat",
+      "name": "Subah-e-Banaras morning aarti and yajna",
+      "solar_event": "sunrise",
+      "start_offset_minutes": -30,
+      "end_offset_minutes": 45,
+      "elements": [
+        "oil lamps",
+        "ritual fire altar",
+        "conch"
+      ]
+    },
+    {
+      "landmark_id": "dashashwamedh_ghat",
+      "name": "Morning Vedic yajna",
+      "solar_event": "sunrise",
+      "start_offset_minutes": 0,
+      "end_offset_minutes": 30,
+      "elements": [
+        "ritual fire altar",
+        "offering vessels"
+      ]
+    },
+    {
+      "landmark_id": "dashashwamedh_ghat",
+      "name": "Evening Ganga Aarti",
+      "solar_event": "sunset",
+      "start_offset_minutes": 0,
+      "end_offset_minutes": 60,
+      "elements": [
+        "tiered brass lamps",
+        "offering trays",
+        "reflections on the Ganga"
+      ]
+    }
+  ]
+}
