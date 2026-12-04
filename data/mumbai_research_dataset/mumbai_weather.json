@@ -1,0 +1,608 @@
+{
+  "meta": {
+    "version": "2.0",
+    "city": "mumbai",
+    "category": "weather_and_seasons",
+    "total": 23,
+    "format": "goemotions_sparse"
+  },
+  "entries": [
+    {
+      "id": "weather_monsoon_onset",
+      "name": "Southwest Monsoon Onset",
+      "location": "Mumbai coast and streets citywide",
+      "visual_description": "The first sustained rains darken roads, brighten tree cover and bring out umbrellas. The date varies by year.",
+      "time_of_day": {
+        "morning": 0.71,
+        "afternoon": 0.8,
+        "evening": 0.75,
+        "night": 0.55
+      },
+      "emotions": {
+        "relief": 0.85,
+        "joy": 0.8,
+        "excitement": 0.75
+      },
+      "keywords": [
+        "southwest_monsoon",
+        "first_rain",
+        "petrichor",
+        "wet_asphalt",
+        "umbrella",
+        "marine_lines",
+        "worli"
+      ]
+    },
+    {
+      "id": "weather_peak_monsoon_deluge",
+      "name": "Heavy Monsoon Rain and Waterlogging",
+      "location": "Low-lying roads and transport underpasses across Mumbai",
+      "visual_description": "Intense rainfall can flood low-lying streets and underpasses and alter rail or road service. Hindmata and Milan Subway are useful local scene anchors.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "nervousness": 0.9,
+        "fear": 0.69,
+        "sadness": 0.62
+      },
+      "keywords": [
+        "cloudburst",
+        "waterlogging",
+        "hindmata",
+        "milan_subway",
+        "monsoon_disruption",
+        "low_lying_road",
+        "sion",
+        "dadar_east",
+        "andheri_west",
+        "santacruz_west"
+      ]
+    },
+    {
+      "id": "weather_monsoon_marine_drive_waves",
+      "name": "Marine Drive Monsoon Swell",
+      "location": "Marine Drive and adjacent Back Bay seawall",
+      "visual_description": "Monsoon swell breaks against the seawall and tetrapods. Tide, wind and rainfall govern the visible scene and can lead to restricted access.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "admiration": 0.85,
+        "nervousness": 0.8,
+        "surprise": 0.7
+      },
+      "keywords": [
+        "monsoon_swell",
+        "sea_spray",
+        "high_tide",
+        "tetrapods",
+        "back_bay",
+        "marine_lines",
+        "churchgate",
+        "nariman_point"
+      ]
+    },
+    {
+      "id": "weather_monsoon_romance",
+      "name": "Rainy Seafront Walks",
+      "location": "Bandra waterfront, Marine Drive and Juhu",
+      "visual_description": "Fine rain and low cloud soften distant buildings along the waterfront. Umbrellas and reflections animate the paved walkways.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "love": 0.9,
+        "admiration": 0.75,
+        "relief": 0.65
+      },
+      "keywords": [
+        "drizzle",
+        "shared_umbrella",
+        "wet_promenade",
+        "grey_sea",
+        "street_reflection",
+        "bandra_west",
+        "marine_lines",
+        "juhu"
+      ]
+    },
+    {
+      "id": "weather_monsoon_chai_pakora",
+      "name": "Chai and Bhajiya in the Rains",
+      "location": "Tea stalls and homes across Mumbai",
+      "visual_description": "Rain outside and hot tea beside freshly fried bhajiya form a familiar local monsoon pairing.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "relief": 0.94,
+        "love": 0.83,
+        "joy": 0.81,
+        "desire": 0.8
+      },
+      "keywords": [
+        "cutting_chai",
+        "kanda_bhajiya",
+        "tea_tapri",
+        "monsoon_snack",
+        "steam"
+      ]
+    },
+    {
+      "id": "weather_summer_scorching",
+      "name": "Pre-Monsoon Heat",
+      "location": "Across Mumbai, with station and neighbourhood differences",
+      "visual_description": "Hot spells before the monsoon intensify the contrast between sunny streets, shaded shops and the coast.",
+      "time_of_day": {
+        "morning": 0.71,
+        "afternoon": 0.8,
+        "evening": 0.75,
+        "night": 0.55
+      },
+      "emotions": {
+        "annoyance": 0.76,
+        "nervousness": 0.6,
+        "desire": 0.55
+      },
+      "keywords": [
+        "premonsoon_heat",
+        "afternoon_glare",
+        "humidity",
+        "urban_heat",
+        "shade",
+        "colaba",
+        "santacruz_west"
+      ]
+    },
+    {
+      "id": "weather_winter_pleasant",
+      "name": "Mumbai’s Cooler Season",
+      "location": "Mumbai city and suburbs",
+      "visual_description": "Cooler mornings and comparatively drier intervals can make outdoor activity feel different from the humid monsoon. Conditions vary by year.",
+      "time_of_day": {
+        "morning": 0.71,
+        "afternoon": 0.8,
+        "evening": 0.75,
+        "night": 0.55
+      },
+      "emotions": {
+        "relief": 0.93,
+        "joy": 0.78,
+        "love": 0.72
+      },
+      "keywords": [
+        "cool_morning",
+        "dry_season",
+        "winter_walk",
+        "lower_humidity",
+        "bandra_west",
+        "marine_lines"
+      ]
+    },
+    {
+      "id": "weather_december_chill",
+      "name": "Cool December Nights",
+      "location": "Mumbai, with exposed waterfront and suburban variation",
+      "visual_description": "December night conditions vary by station and can feel cooler along a breezy shoreline or early in the morning.",
+      "time_of_day": {
+        "morning": 0.44,
+        "afternoon": 0.26,
+        "evening": 0.81,
+        "night": 0.96
+      },
+      "emotions": {
+        "relief": 0.84,
+        "love": 0.72
+      },
+      "keywords": [
+        "december",
+        "night_breeze",
+        "winter_morning",
+        "station_variation",
+        "powai",
+        "marine_lines"
+      ]
+    },
+    {
+      "id": "weather_post_monsoon_clear",
+      "name": "Post-Monsoon Drying and Heat",
+      "location": "Across Mumbai",
+      "visual_description": "As the rainy season recedes, dry intervals and sharper afternoon light return. Heat can persist well beyond monsoon withdrawal.",
+      "time_of_day": {
+        "morning": 0.71,
+        "afternoon": 0.8,
+        "evening": 0.75,
+        "night": 0.55
+      },
+      "emotions": {
+        "relief": 0.75,
+        "admiration": 0.65,
+        "annoyance": 0.58
+      },
+      "keywords": [
+        "monsoon_withdrawal",
+        "october_heat",
+        "dry_interval",
+        "sunlit_skyline",
+        "colaba",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "weather_monsoon_waterfall_trek",
+      "name": "Monsoon Streams Around Mumbai’s Forest Edge",
+      "location": "Mumbai-accessible Sanjay Gandhi National Park routes",
+      "visual_description": "Rain feeds seasonal runoff and cascades in the park’s rocky terrain. Specific trails and access depend on current park notices and conditions.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "admiration": 0.9,
+        "curiosity": 0.84,
+        "nervousness": 0.72
+      },
+      "keywords": [
+        "seasonal_stream",
+        "monsoon_runoff",
+        "forest_trail",
+        "park_access",
+        "borivali_east"
+      ]
+    },
+    {
+      "id": "weather_arabian_sea_sunset",
+      "name": "Arabian Sea Sunset",
+      "location": "West-facing Mumbai shore and promenades",
+      "visual_description": "An open sea horizon frames the evening light on clear days. Cloud and haze can alter both colour and visibility.",
+      "time_of_day": {
+        "morning": 0.78,
+        "afternoon": 0.55,
+        "evening": 0.94,
+        "night": 0.61
+      },
+      "emotions": {
+        "admiration": 0.93,
+        "love": 0.88,
+        "relief": 0.82
+      },
+      "keywords": [
+        "arabian_sea",
+        "western_horizon",
+        "golden_hour",
+        "evening_silhouette",
+        "marine_lines",
+        "juhu",
+        "bandra_west",
+        "worli"
+      ]
+    },
+    {
+      "id": "weather_cyclone_season",
+      "name": "Arabian Sea Cyclone Exposure",
+      "location": "Mumbai coastline and harbour",
+      "visual_description": "Cyclone bulletins can bring wind, rain and coastal warnings. The scene depends on the individual storm and the official advisory.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "nervousness": 0.91,
+        "fear": 0.78,
+        "caring": 0.65
+      },
+      "keywords": [
+        "arabian_sea_cyclone",
+        "marine_warning",
+        "storm_swell",
+        "strong_wind",
+        "imd_bulletin",
+        "mumbai_harbour"
+      ]
+    },
+    {
+      "id": "weather_foggy_morning_harbour",
+      "name": "Low Visibility Over Mumbai Harbour",
+      "location": "Harbour approaches around Colaba",
+      "visual_description": "Haze or mist can mute the outlines of boats and jetties. Visibility varies with local conditions.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "curiosity": 0.7,
+        "nervousness": 0.57,
+        "admiration": 0.56
+      },
+      "keywords": [
+        "harbour_haze",
+        "low_visibility",
+        "boat_silhouette",
+        "harbour_jetty",
+        "mumbai_harbour",
+        "colaba"
+      ]
+    },
+    {
+      "id": "weather_diwali_pollution",
+      "name": "Diwali-Period Air Quality Episodes",
+      "location": "Monitoring areas across Mumbai",
+      "visual_description": "Smoke and haze may rise around firecracker activity. Station-level air readings varied over the evening during a November 2026 episode.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "annoyance": 0.83,
+        "nervousness": 0.79,
+        "caring": 0.74
+      },
+      "keywords": [
+        "diwali_smoke",
+        "firecrackers",
+        "air_quality_index",
+        "station_readings",
+        "low_dispersion",
+        "andheri_east",
+        "bandra_east",
+        "chembur",
+        "malad_west"
+      ]
+    },
+    {
+      "id": "weather_holi_colours_water",
+      "name": "Holi-Season Heat and Water Play",
+      "location": "Mumbai housing compounds and programmed venues",
+      "visual_description": "By the date of Holi, neighbourhood celebrations can combine colour powder and water play under strengthening early-summer sun.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "joy": 0.87,
+        "amusement": 0.84,
+        "excitement": 0.74
+      },
+      "keywords": [
+        "holi",
+        "gulal",
+        "pre_monsoon_sun",
+        "water_play",
+        "neighbourhood_event"
+      ]
+    },
+    {
+      "id": "weather_sea_breeze_evening",
+      "name": "Sea Breeze on Mumbai’s West Coast",
+      "location": "Exposed western shore, from Marine Drive to Versova",
+      "visual_description": "Onshore air can move along the exposed promenade and shore, changing how street heat feels. The effect depends on local wind conditions.",
+      "time_of_day": {
+        "morning": 0.78,
+        "afternoon": 0.55,
+        "evening": 0.94,
+        "night": 0.61
+      },
+      "emotions": {
+        "relief": 0.9,
+        "love": 0.78,
+        "admiration": 0.68
+      },
+      "keywords": [
+        "sea_breeze",
+        "western_shore",
+        "evening_walk",
+        "coastal_microclimate",
+        "marine_lines",
+        "worli",
+        "juhu",
+        "versova"
+      ]
+    },
+    {
+      "id": "weather_rainbow_monsoon",
+      "name": "Rainbow After a Mumbai Shower",
+      "location": "Open sky and waterfront sightlines",
+      "visual_description": "Sunlight after a shower can create a short-lived rainbow where there is an open view across a rain curtain.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "surprise": 0.89,
+        "joy": 0.86,
+        "admiration": 0.83
+      },
+      "keywords": [
+        "rainbow",
+        "passing_shower",
+        "sun_break",
+        "open_sky",
+        "monsoon_light",
+        "juhu",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "weather_night_humidity",
+      "name": "Humid Monsoon Nights",
+      "location": "Mumbai city and suburbs",
+      "visual_description": "Humid air can persist after dark during rainy-season periods. Damp walls and slow-drying clothes are possible scene cues.",
+      "time_of_day": {
+        "morning": 0.44,
+        "afternoon": 0.26,
+        "evening": 0.81,
+        "night": 0.96
+      },
+      "emotions": {
+        "annoyance": 0.73,
+        "nervousness": 0.5,
+        "relief": 0.4
+      },
+      "keywords": [
+        "humidity",
+        "tropical_night",
+        "damp_surfaces",
+        "monsoon_air",
+        "indoor_comfort"
+      ]
+    },
+    {
+      "id": "weather_colaba_santacruz_contrast",
+      "name": "Colaba and Santacruz Weather Stations",
+      "location": "Colaba and Santacruz reference stations",
+      "visual_description": "Two station records can describe the same day differently. Keep station names alongside the reading when comparing Mumbai’s coastal core and suburbs.",
+      "time_of_day": {
+        "morning": 0.71,
+        "afternoon": 0.8,
+        "evening": 0.75,
+        "night": 0.55
+      },
+      "emotions": {
+        "curiosity": 0.83,
+        "realization": 0.72
+      },
+      "keywords": [
+        "colaba_station",
+        "santacruz_station",
+        "weather_observation",
+        "station_variation",
+        "temperature_range",
+        "colaba",
+        "santacruz_west"
+      ]
+    },
+    {
+      "id": "weather_november_heat_2026",
+      "name": "November 2026 Hot Spell",
+      "location": "Colaba and Santacruz monitoring areas",
+      "visual_description": "On 8 November 2026, afternoon temperatures reached 37°C in Colaba and 36.3°C in Santacruz.",
+      "time_of_day": {
+        "morning": 0.71,
+        "afternoon": 0.8,
+        "evening": 0.75,
+        "night": 0.55
+      },
+      "emotions": {
+        "surprise": 0.8,
+        "annoyance": 0.73,
+        "nervousness": 0.63
+      },
+      "keywords": [
+        "november_heat",
+        "post_monsoon_heat",
+        "colaba_station",
+        "santacruz_station",
+        "2026_weather",
+        "colaba",
+        "santacruz_west"
+      ]
+    },
+    {
+      "id": "weather_post_monsoon_aqi",
+      "name": "Post-Monsoon Air Quality and Haze",
+      "location": "Local monitoring areas in Mumbai",
+      "visual_description": "Post-monsoon haze and pollutant levels vary by monitoring site and time. A late-November 2026 report described multi-day poor readings in several pockets.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "nervousness": 0.84,
+        "annoyance": 0.83,
+        "caring": 0.79
+      },
+      "keywords": [
+        "air_quality_index",
+        "particulate_matter",
+        "construction_dust",
+        "monitoring_station",
+        "navy_nagar",
+        "post_monsoon_haze",
+        "colaba",
+        "bandra_east",
+        "malad_west",
+        "marine_lines"
+      ]
+    },
+    {
+      "id": "weather_high_tide_rain_overlap",
+      "name": "Heavy Rain Near High Tide",
+      "location": "Low-lying drainage outlets, creeks and seafronts",
+      "visual_description": "Heavy rain coinciding with high tide can complicate drainage. Where the two align, waterfront conditions and inland waterlogging can occur together.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "nervousness": 0.9,
+        "caring": 0.73,
+        "fear": 0.65
+      },
+      "keywords": [
+        "high_tide",
+        "stormwater_drainage",
+        "monsoon_runoff",
+        "tidal_backflow",
+        "coastal_flooding",
+        "mahim",
+        "worli"
+      ]
+    },
+    {
+      "id": "weather_urban_heat_shade",
+      "name": "Street-Level Heat and Shade",
+      "location": "Mumbai street canyons, parks and exposed road crossings",
+      "visual_description": "Shade from buildings and trees changes exposure across a single walk. Reflective surfaces, road width and air movement shape the heat people experience.",
+      "time_of_day": {
+        "morning": 0.71,
+        "afternoon": 0.8,
+        "evening": 0.75,
+        "night": 0.55
+      },
+      "emotions": {
+        "relief": 0.76,
+        "caring": 0.73,
+        "realization": 0.7
+      },
+      "keywords": [
+        "urban_heat_island",
+        "tree_canopy",
+        "shade_gap",
+        "street_microclimate",
+        "thermal_comfort",
+        "fort",
+        "malabar_hill",
+        "dadar_east"
+      ]
+    }
+  ]
+}

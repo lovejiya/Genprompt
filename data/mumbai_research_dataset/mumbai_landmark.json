@@ -1,0 +1,3379 @@
+{
+  "meta": {
+    "version": "2.0",
+    "city": "mumbai",
+    "total": 130,
+    "format": "goemotions_sparse",
+    "note": "Emotions use GoEmotions 27+neutral labels. Only non-zero scores listed. time_of_day scores 0.0-1.0 indicate suitability."
+  },
+  "landmarks": [
+    {
+      "id": "gateway_of_india",
+      "name": "Gateway of India",
+      "type": "monument",
+      "location": "Apollo Bunder, Colaba",
+      "visual_description": "A basalt ceremonial arch opens onto a harbour plaza with ferry jetties and a view back to the Taj. The stone details read clearly from the plaza and the morning ferry scene adds a working-waterfront layer.",
+      "time_of_day": {
+        "morning": 0.78,
+        "afternoon": 0.55,
+        "evening": 0.94,
+        "night": 0.61
+      },
+      "emotions": {
+        "admiration": 0.9,
+        "pride": 0.75,
+        "curiosity": 0.65
+      },
+      "keywords": [
+        "indo_saracenic",
+        "basalt",
+        "stone_arch",
+        "apollo_bunder",
+        "harbour_plaza",
+        "ferry_jetty",
+        "waterfront_photography",
+        "colaba"
+      ]
+    },
+    {
+      "id": "marine_drive",
+      "name": "Marine Drive",
+      "type": "promenade",
+      "location": "Netaji Subhash Chandra Bose Road, from Nariman Point to Girgaon Chowpatty",
+      "visual_description": "A seafront arc edged with tetrapods, benches and Art Deco apartments. At dusk the string of streetlights traces the Queen’s Necklace around Back Bay.",
+      "time_of_day": {
+        "morning": 0.78,
+        "afternoon": 0.55,
+        "evening": 0.94,
+        "night": 0.61
+      },
+      "emotions": {
+        "admiration": 0.85,
+        "love": 0.8,
+        "relief": 0.75
+      },
+      "keywords": [
+        "queens_necklace",
+        "back_bay",
+        "art_deco",
+        "tetrapods",
+        "seafront_promenade",
+        "evening_walk",
+        "arabian_sea",
+        "sea_breeze",
+        "marine_lines",
+        "churchgate",
+        "nariman_point",
+        "girgaon"
+      ]
+    },
+    {
+      "id": "taj_mahal_palace",
+      "name": "Taj Mahal Palace Hotel",
+      "type": "heritage_building",
+      "location": "Apollo Bunder, Colaba",
+      "visual_description": "The domed hotel stands opposite the Gateway, with arched openings and a façade best read across the waterfront plaza.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.85,
+        "pride": 0.65,
+        "curiosity": 0.6
+      },
+      "keywords": [
+        "heritage_hotel",
+        "apollo_bunder",
+        "waterfront_facade",
+        "central_dome",
+        "harbour_view",
+        "colaba"
+      ]
+    },
+    {
+      "id": "cst_terminus",
+      "name": "Chhatrapati Shivaji Maharaj Terminus",
+      "type": "transit",
+      "location": "Dr Dadabhai Naoroji Road, Fort",
+      "visual_description": "Pointed arches, carved stone and an elaborate dome distinguish the working rail terminus. Commuter movement gives the building a different visual rhythm from the forecourt.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "admiration": 0.9,
+        "pride": 0.8,
+        "curiosity": 0.7
+      },
+      "keywords": [
+        "victorian_gothic",
+        "railway_terminus",
+        "indian_architectural_motifs",
+        "stone_carving",
+        "suburban_railway",
+        "unesco_world_heritage",
+        "fort"
+      ]
+    },
+    {
+      "id": "elephanta_caves",
+      "name": "Elephanta Caves",
+      "type": "cave",
+      "location": "Gharapuri Island, Mumbai Harbour, reached from Colaba",
+      "visual_description": "Rock-cut halls on Gharapuri hold carved pillars and monumental reliefs. A harbour ferry and a walk uphill are distinct parts of the visit.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "admiration": 0.95,
+        "curiosity": 0.9,
+        "pride": 0.65
+      },
+      "keywords": [
+        "rock_cut_caves",
+        "gharapuri",
+        "basalt",
+        "stone_relief",
+        "trimurti",
+        "mumbai_harbour",
+        "unesco_world_heritage",
+        "colaba"
+      ]
+    },
+    {
+      "id": "siddhivinayak_temple",
+      "name": "Siddhivinayak Temple",
+      "type": "temple",
+      "location": "S. K. Bole Marg, Prabhadevi",
+      "visual_description": "A busy neighbourhood temple with a formal darshan queue, flower offerings and carved shrine doors. Festival and weekly schedules change the experience.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "gratitude": 0.85,
+        "admiration": 0.75,
+        "love": 0.65
+      },
+      "keywords": [
+        "darshan",
+        "prabhadevi",
+        "temple_offerings",
+        "ganesh_chaturthi",
+        "carved_doors"
+      ]
+    },
+    {
+      "id": "haji_ali_dargah",
+      "name": "Haji Ali Dargah",
+      "type": "shrine",
+      "location": "Off Lala Lajpat Rai Marg, Haji Ali waterfront",
+      "visual_description": "A white shrine sits out in the water at the end of a low causeway. The approach shifts in appearance with the tide and can be cut off by the sea.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "admiration": 0.85,
+        "gratitude": 0.75,
+        "curiosity": 0.65
+      },
+      "keywords": [
+        "tidal_causeway",
+        "indo_islamic_architecture",
+        "white_dome",
+        "arabian_sea",
+        "pilgrimage",
+        "haji_ali"
+      ]
+    },
+    {
+      "id": "chowpatty_beach",
+      "name": "Girgaon Chowpatty Beach",
+      "type": "beach",
+      "location": "Northern end of Marine Drive, Girgaon",
+      "visual_description": "A sandy urban bay with a snack strip and a view down Marine Drive. The beach also serves as an immersion site during Ganesh festivities.",
+      "time_of_day": {
+        "morning": 0.78,
+        "afternoon": 0.55,
+        "evening": 0.94,
+        "night": 0.61
+      },
+      "emotions": {
+        "joy": 0.8,
+        "love": 0.7,
+        "excitement": 0.65
+      },
+      "keywords": [
+        "girgaon_chowpatty",
+        "back_bay",
+        "chaat_stalls",
+        "ganesh_immersion",
+        "sunset",
+        "beachfront",
+        "girgaon"
+      ]
+    },
+    {
+      "id": "bandra_worli_sealink",
+      "name": "Bandra-Worli Sea Link",
+      "type": "bridge",
+      "location": "Across Mahim Bay between Bandra and Worli",
+      "visual_description": "Cable fans rise over Mahim Bay where the road bridge links Bandra and Worli. The structure reads well from the shore around both ends.",
+      "time_of_day": {
+        "morning": 0.78,
+        "afternoon": 0.55,
+        "evening": 0.94,
+        "night": 0.61
+      },
+      "emotions": {
+        "admiration": 0.85,
+        "pride": 0.75
+      },
+      "keywords": [
+        "cable_stayed_bridge",
+        "mahim_bay",
+        "coastal_skyline",
+        "bridge_pylons",
+        "bandra_west",
+        "worli"
+      ]
+    },
+    {
+      "id": "crawford_market",
+      "name": "Crawford Market (Mahatma Jyotiba Phule Mandai)",
+      "type": "market",
+      "location": "Lokmanya Tilak Marg, Fort and south of Masjid Bunder",
+      "visual_description": "A heritage market building frames fruit, produce and wholesale trade near the old commercial core. Loading and market activity vary across the surrounding streets.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.82,
+        "evening": 0.55,
+        "night": 0.13
+      },
+      "emotions": {
+        "curiosity": 0.85,
+        "excitement": 0.6
+      },
+      "keywords": [
+        "jyotiba_phule_mandai",
+        "covered_market",
+        "fruit_stalls",
+        "wholesale",
+        "market_loading",
+        "fort",
+        "masjid_bunder"
+      ]
+    },
+    {
+      "id": "banganga_tank",
+      "name": "Banganga Tank",
+      "type": "sacred_tank",
+      "location": "Walkeshwar precinct, Malabar Hill",
+      "visual_description": "Broad steps frame a rectangular tank set below the neighbourhood’s narrow lanes. Temple structures and everyday use make this a living precinct.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.8,
+        "curiosity": 0.75,
+        "gratitude": 0.5
+      },
+      "keywords": [
+        "stepped_tank",
+        "walkeshwar",
+        "water_ritual",
+        "temple_precinct",
+        "malabar_hill"
+      ]
+    },
+    {
+      "id": "wankhede_stadium",
+      "name": "Wankhede Stadium",
+      "type": "stadium",
+      "location": "D Road, Churchgate",
+      "visual_description": "A cricket stadium set just inland of Marine Drive. On scheduled match days the gates, team colours and concourse movement dominate the surrounding streets.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "excitement": 0.95,
+        "pride": 0.85,
+        "joy": 0.75
+      },
+      "keywords": [
+        "cricket",
+        "match_day",
+        "stadium_gates",
+        "marine_drive",
+        "team_colours",
+        "churchgate"
+      ]
+    },
+    {
+      "id": "hanging_gardens",
+      "name": "Hanging Gardens (Pherozeshah Mehta Gardens)",
+      "type": "garden",
+      "location": "Malabar Hill ridge, opposite Kamala Nehru Park",
+      "visual_description": "Formal paths and clipped planting sit on the Malabar Hill ridge near the reservoir. Contemporary reservoir work makes tree cover here a civic issue as well as a visual feature.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.75,
+        "relief": 0.7,
+        "caring": 0.65
+      },
+      "keywords": [
+        "formal_garden",
+        "malabar_hill",
+        "reservoir",
+        "topiary",
+        "urban_canopy"
+      ]
+    },
+    {
+      "id": "sgnp",
+      "name": "Sanjay Gandhi National Park",
+      "type": "forest",
+      "location": "Main entrance in Borivali East",
+      "visual_description": "A forested park inside the urban footprint, with slopes, walking routes and access to the Kanheri rock-cut caves. The park continues beyond the municipal boundary.",
+      "time_of_day": {
+        "morning": 0.95,
+        "afternoon": 0.53,
+        "evening": 0.45,
+        "night": 0.08
+      },
+      "emotions": {
+        "admiration": 0.9,
+        "curiosity": 0.85,
+        "relief": 0.75
+      },
+      "keywords": [
+        "urban_forest",
+        "kanheri",
+        "forest_canopy",
+        "protected_area",
+        "nature_trail",
+        "borivali_east"
+      ]
+    },
+    {
+      "id": "dhobi_ghat",
+      "name": "Dhobi Ghat",
+      "type": "open_laundry",
+      "location": "Near Mahalaxmi railway station, Mahalaxmi",
+      "visual_description": "Rows of open-air wash pens and drying lines form a working laundry site. A view from the station side makes its wash, sorting and drying infrastructure legible.",
+      "time_of_day": {
+        "morning": 0.95,
+        "afternoon": 0.53,
+        "evening": 0.45,
+        "night": 0.08
+      },
+      "emotions": {
+        "curiosity": 0.85,
+        "admiration": 0.8
+      },
+      "keywords": [
+        "open_air_laundry",
+        "dhobi",
+        "stone_wash_pens",
+        "drying_lines",
+        "linen_work",
+        "mahalaxmi"
+      ]
+    },
+    {
+      "id": "colaba_causeway",
+      "name": "Colaba Causeway",
+      "type": "street",
+      "location": "Shahid Bhagat Singh Road, Colaba",
+      "visual_description": "Shopfronts and pavement stalls line a commercial street just south of Fort. Jewellery, clothing and everyday foot traffic fill the narrow frontage.",
+      "time_of_day": {
+        "morning": 0.64,
+        "afternoon": 0.87,
+        "evening": 0.89,
+        "night": 0.35
+      },
+      "emotions": {
+        "curiosity": 0.7,
+        "excitement": 0.7,
+        "amusement": 0.55
+      },
+      "keywords": [
+        "street_shopping",
+        "costume_jewellery",
+        "pavement_stalls",
+        "shahid_bhagat_singh_road",
+        "colaba"
+      ]
+    },
+    {
+      "id": "worli_fort",
+      "name": "Worli Fort",
+      "type": "fort",
+      "location": "Worli Koliwada, Worli",
+      "visual_description": "Stone fortification sits above the fishing settlement at the north end of Worli. Its setting connects the shoreline, village lanes and views over Mahim Bay.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.85,
+        "admiration": 0.75
+      },
+      "keywords": [
+        "coastal_fort",
+        "stone_bastion",
+        "mahim_bay",
+        "koliwada",
+        "maritime_defence",
+        "worli_koliwada",
+        "worli"
+      ]
+    },
+    {
+      "id": "mount_mary_basilica",
+      "name": "Mount Mary Basilica",
+      "type": "church",
+      "location": "Mount Mary Road, Bandra West",
+      "visual_description": "A hilltop basilica looks over the western shore. Steps, candles and the approach lane become especially prominent during the Bandra Fair.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.8,
+        "gratitude": 0.8,
+        "curiosity": 0.6
+      },
+      "keywords": [
+        "hilltop_basilica",
+        "candle_offerings",
+        "bandra_fair",
+        "marian_shrine",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "kala_ghoda",
+      "name": "Kala Ghoda Art District",
+      "type": "cultural_district",
+      "location": "Kala Ghoda, Fort",
+      "visual_description": "Galleries, museums, courtyards and heritage institutions sit within a walkable part of Fort. Programmed festival events add a second layer to everyday gallery visits.",
+      "time_of_day": {
+        "morning": 0.64,
+        "afternoon": 0.87,
+        "evening": 0.89,
+        "night": 0.35
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "admiration": 0.85,
+        "excitement": 0.65
+      },
+      "keywords": [
+        "gallery_hopping",
+        "public_art",
+        "arts_precinct",
+        "rampart_row",
+        "heritage_walk",
+        "kala_ghoda",
+        "fort"
+      ]
+    },
+    {
+      "id": "nehru_science_centre",
+      "name": "Nehru Science Centre",
+      "type": "museum",
+      "location": "Dr E. Moses Road, Worli",
+      "visual_description": "A science museum with hands-on exhibits and a landscaped campus off Dr E. Moses Road.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.95,
+        "joy": 0.7,
+        "admiration": 0.65
+      },
+      "keywords": [
+        "science_exhibits",
+        "educational_outing",
+        "interactive_museum",
+        "worli"
+      ]
+    },
+    {
+      "id": "babulnath_temple",
+      "name": "Babulnath Temple",
+      "type": "temple",
+      "location": "Babulnath Road above Girgaon Chowpatty",
+      "visual_description": "A hillside shrine approached above the busy street and bay. Stairways and the temple approach are the clearest public scene cues.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "gratitude": 0.8,
+        "admiration": 0.7,
+        "relief": 0.55
+      },
+      "keywords": [
+        "hill_temple",
+        "stone_steps",
+        "darshan",
+        "shiva_temple",
+        "girgaon"
+      ]
+    },
+    {
+      "id": "mahalakshmi_temple",
+      "name": "Mahalakshmi Temple",
+      "type": "temple",
+      "location": "Bhulabhai Desai Road, Mahalaxmi",
+      "visual_description": "A temple precinct close to the sea, approached through lanes with offerings and small shops. Festival attendance changes the approach and mood.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "gratitude": 0.85,
+        "admiration": 0.75,
+        "love": 0.55
+      },
+      "keywords": [
+        "temple_precinct",
+        "offering_stalls",
+        "darshan",
+        "navratri",
+        "mahalaxmi",
+        "haji_ali"
+      ]
+    },
+    {
+      "id": "juhu_beach",
+      "name": "Juhu Beach",
+      "type": "beach",
+      "location": "Juhu beachfront, western Mumbai",
+      "visual_description": "A long sandy beach with snack stalls and an open western horizon. Evening play, snack queues and public festivals bring different kinds of gathering.",
+      "time_of_day": {
+        "morning": 0.78,
+        "afternoon": 0.55,
+        "evening": 0.94,
+        "night": 0.61
+      },
+      "emotions": {
+        "joy": 0.85,
+        "amusement": 0.75,
+        "love": 0.7
+      },
+      "keywords": [
+        "sand_beach",
+        "sunset",
+        "chaat_stalls",
+        "beach_games",
+        "chhath_puja",
+        "juhu",
+        "vile_parle_west"
+      ]
+    },
+    {
+      "id": "dadar_flower_market",
+      "name": "Dadar Flower Market",
+      "type": "market",
+      "location": "Near Dadar railway station, Dadar West",
+      "visual_description": "Flowers and strings of garlands change hands along the station-side market. Sacks, baskets and bright marigolds are recurring market cues.",
+      "time_of_day": {
+        "morning": 0.95,
+        "afternoon": 0.53,
+        "evening": 0.45,
+        "night": 0.08
+      },
+      "emotions": {
+        "curiosity": 0.8,
+        "admiration": 0.75,
+        "joy": 0.65
+      },
+      "keywords": [
+        "garlands",
+        "marigold",
+        "flower_wholesale",
+        "market_loading",
+        "dadar_station",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "mohammed_ali_road",
+      "name": "Mohammed Ali Road",
+      "type": "street",
+      "location": "Mohammed Ali Road around Minara Masjid and adjoining lanes",
+      "visual_description": "A main road and adjoining lanes with a distinct Ramadan-night food scene. Griddles, grills and mithai counters cluster around the Minara Masjid area.",
+      "time_of_day": {
+        "morning": 0.43,
+        "afternoon": 0.6,
+        "evening": 0.96,
+        "night": 0.86
+      },
+      "emotions": {
+        "excitement": 0.9,
+        "desire": 0.85,
+        "curiosity": 0.8
+      },
+      "keywords": [
+        "ramadan_iftar",
+        "mohammed_ali_road",
+        "minara_masjid",
+        "street_grill",
+        "night_market",
+        "kebab",
+        "mithai",
+        "bhendi_bazaar",
+        "dongri",
+        "masjid_bunder"
+      ]
+    },
+    {
+      "id": "mumbadevi_temple",
+      "name": "Mumbadevi Temple",
+      "type": "temple",
+      "location": "Mumbadevi Road, Bhuleshwar",
+      "visual_description": "A shrine embedded in the narrow trading lanes of Bhuleshwar. The temple approach and nearby old-market streets often share a single walk.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "gratitude": 0.85,
+        "curiosity": 0.7,
+        "admiration": 0.65
+      },
+      "keywords": [
+        "market_precinct",
+        "temple_garlands",
+        "darshan",
+        "mumbadevi",
+        "bhuleshwar"
+      ]
+    },
+    {
+      "id": "mahim_dargah",
+      "name": "Mahim Dargah",
+      "type": "dargah",
+      "location": "Mahim West, near the causeway",
+      "visual_description": "The shrine complex honours Makhdum Fakih Ali Mahimi. During the annual Urs the precinct can include devotional gatherings and a fair.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "gratitude": 0.8,
+        "admiration": 0.75,
+        "love": 0.65
+      },
+      "keywords": [
+        "sufi_heritage",
+        "urs",
+        "shrine_courtyard",
+        "mahim_causeway",
+        "mahim"
+      ]
+    },
+    {
+      "id": "knesset_eliyahoo",
+      "name": "Keneseth Eliyahoo Synagogue",
+      "type": "synagogue",
+      "location": "V. B. Gandhi Marg, Kala Ghoda",
+      "visual_description": "A restored synagogue associated with Mumbai’s Baghdadi Jewish community, known for its street-facing blue façade and historic interior.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "admiration": 0.85
+      },
+      "keywords": [
+        "baghdadi_jewish_heritage",
+        "blue_facade",
+        "synagogue",
+        "restoration",
+        "kala_ghoda",
+        "fort"
+      ]
+    },
+    {
+      "id": "maneckji_seth_agiary",
+      "name": "Maneckji Seth Agiary",
+      "type": "fire_temple",
+      "location": "Perin Nariman Street, Fort",
+      "visual_description": "A Parsi fire-temple site in the historic Fort streets. The street-facing building is the appropriate public visual reference.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "curiosity": 0.8,
+        "admiration": 0.7
+      },
+      "keywords": [
+        "zoroastrian_heritage",
+        "parsi_agiary",
+        "fort_precinct",
+        "street_facade",
+        "fort"
+      ]
+    },
+    {
+      "id": "holy_name_cathedral",
+      "name": "Cathedral of the Holy Name",
+      "type": "cathedral",
+      "location": "Nathalal Parekh Marg, Colaba",
+      "visual_description": "A Catholic cathedral with a formal church frontage and an interior known for its paintings. It sits on a quieter Colaba street behind the major waterfront landmarks.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "admiration": 0.85,
+        "gratitude": 0.6,
+        "curiosity": 0.55
+      },
+      "keywords": [
+        "catholic_heritage",
+        "church_interior",
+        "cathedral_frescos",
+        "parish",
+        "colaba"
+      ]
+    },
+    {
+      "id": "afghan_church",
+      "name": "Afghan Church",
+      "type": "church",
+      "location": "Navy Nagar, Colaba",
+      "visual_description": "A tall Gothic Revival spire marks the Church of St John the Evangelist. The restored stained glass and memorial role distinguish it from nearby Colaba churches.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "admiration": 0.85,
+        "curiosity": 0.8,
+        "sadness": 0.4
+      },
+      "keywords": [
+        "gothic_revival",
+        "stained_glass",
+        "war_memorial",
+        "restored_church",
+        "navy_nagar",
+        "colaba"
+      ]
+    },
+    {
+      "id": "st_peters_bandra",
+      "name": "St Peter’s Church",
+      "type": "church",
+      "location": "Hill Road, Bandra West",
+      "visual_description": "A Jesuit parish church along Hill Road set back from the busy Bandra streets around it.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "gratitude": 0.75,
+        "admiration": 0.7,
+        "love": 0.6
+      },
+      "keywords": [
+        "jesuit_parish",
+        "hill_road",
+        "catholic_heritage",
+        "church_facade",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "guru_singh_sabha",
+      "name": "Sri Guru Singh Sabha Gurdwara",
+      "type": "gurdwara",
+      "location": "Dr Babasaheb Ambedkar Road, Dadar East",
+      "visual_description": "A Sikh congregation site in the Dadar and Naigaon area. The public scene centres on the building approach and congregation arrivals.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "gratitude": 0.8,
+        "caring": 0.75,
+        "admiration": 0.65
+      },
+      "keywords": [
+        "sikh_heritage",
+        "sangat",
+        "gurdwara",
+        "dadar_east"
+      ]
+    },
+    {
+      "id": "bandra_gurdwara",
+      "name": "Bazaar Road Gurdwara",
+      "type": "gurdwara",
+      "location": "Bazaar Road, Bandra West",
+      "visual_description": "A neighbourhood Sikh place of worship on the Bazaar Road lanes in Bandra West.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "caring": 0.7,
+        "gratitude": 0.7,
+        "curiosity": 0.55
+      },
+      "keywords": [
+        "sikh_heritage",
+        "bazaar_road",
+        "bandra_lanes",
+        "gurdwara",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "global_vipassana_pagoda",
+      "name": "Global Vipassana Pagoda",
+      "type": "meditation_centre",
+      "location": "Gorai peninsula, northwestern Mumbai",
+      "visual_description": "A large golden dome and a broad visitor approach rise beyond the Gorai waterfront. Participation and access depend on the activity.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "admiration": 0.9,
+        "curiosity": 0.8,
+        "relief": 0.65
+      },
+      "keywords": [
+        "golden_dome",
+        "vipassana",
+        "meditation_hall",
+        "gorai_creek",
+        "stupa",
+        "gorai"
+      ]
+    },
+    {
+      "id": "iskcon_juhu",
+      "name": "ISKCON Juhu",
+      "type": "temple",
+      "location": "Hare Krishna Land, Juhu",
+      "visual_description": "A temple complex with a dedicated worship hall, courtyard and daytime and evening programme windows.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "gratitude": 0.8,
+        "joy": 0.7,
+        "admiration": 0.65
+      },
+      "keywords": [
+        "hare_krishna_land",
+        "temple_courtyard",
+        "kirtan",
+        "arati",
+        "juhu"
+      ]
+    },
+    {
+      "id": "swaminarayan_mandir",
+      "name": "BAPS Shri Swaminarayan Mandir, Dadar",
+      "type": "temple",
+      "location": "Dadar East, near the railway station",
+      "visual_description": "A named Swaminarayan temple in the Dadar station precinct, represented independently from the separate Bhuleshwar temple.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "gratitude": 0.75,
+        "admiration": 0.7,
+        "curiosity": 0.55
+      },
+      "keywords": [
+        "swaminarayan",
+        "darshan",
+        "temple_precinct",
+        "dadar_station",
+        "dadar_east"
+      ]
+    },
+    {
+      "id": "swaminarayan_bhuleshwar",
+      "name": "Shree Swaminarayan Mandir, Bhuleshwar",
+      "type": "temple",
+      "location": "Bhuleshwar, Mumbai",
+      "visual_description": "A Swaminarayan temple in the market lanes of Bhuleshwar. The lane and temple frontage define the scene.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "gratitude": 0.75,
+        "admiration": 0.7,
+        "curiosity": 0.55
+      },
+      "keywords": [
+        "swaminarayan",
+        "bhuleshwar",
+        "market_precinct",
+        "temple_facade"
+      ]
+    },
+    {
+      "id": "jain_derasar_walkeshwar",
+      "name": "Babu Amichand Panalal Adishwarji Jain Temple",
+      "type": "jain_temple",
+      "location": "Walkeshwar, Malabar Hill",
+      "visual_description": "A neighbourhood Jain temple whose carefully carved stone frontage distinguishes it within the Walkeshwar precinct.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "admiration": 0.8,
+        "curiosity": 0.75,
+        "gratitude": 0.65
+      },
+      "keywords": [
+        "jain_derasar",
+        "carved_stone",
+        "walkeshwar",
+        "temple_facade",
+        "malabar_hill"
+      ]
+    },
+    {
+      "id": "jain_ghatkopar",
+      "name": "Ghatkopar Jain temple precincts",
+      "type": "religious_precinct",
+      "location": "Ghatkopar East and West",
+      "visual_description": "Neighbourhood derasars are part of the suburb’s residential and market streets. This record represents a distributed precinct.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "curiosity": 0.75,
+        "gratitude": 0.65,
+        "admiration": 0.6
+      },
+      "keywords": [
+        "jain_derasar",
+        "residential_lanes",
+        "gujarati_community",
+        "ghatkopar",
+        "ghatkopar_east",
+        "ghatkopar_west"
+      ]
+    },
+    {
+      "id": "street_shrines",
+      "name": "Neighbourhood street shrines",
+      "type": "religious_precinct",
+      "location": "Small roadside and lane-corner sites across Mumbai",
+      "visual_description": "Small public-facing shrines can be tucked against a tree or building frontage. Painted surrounds, lamps and flowers give the scene its scale.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.75,
+        "gratitude": 0.6,
+        "caring": 0.55
+      },
+      "keywords": [
+        "street_shrine",
+        "lane_corner",
+        "offering_flowers",
+        "neighbourhood_ritual"
+      ]
+    },
+    {
+      "id": "minara_masjid",
+      "name": "Minara Masjid",
+      "type": "mosque",
+      "location": "Mohammed Ali Road and Memonwada, south Mumbai",
+      "visual_description": "A mosque and neighbourhood reference point for the adjacent Ramadan-night food cluster. Its frontage is distinct from the surrounding stalls.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "curiosity": 0.8,
+        "gratitude": 0.7,
+        "admiration": 0.6
+      },
+      "keywords": [
+        "mosque_frontage",
+        "minara_masjid",
+        "memonwada",
+        "ramadan_iftar",
+        "bhendi_bazaar",
+        "masjid_bunder"
+      ]
+    },
+    {
+      "id": "khotachiwadi",
+      "name": "Khotachiwadi",
+      "type": "heritage_precinct",
+      "location": "Girgaon, near Charni Road",
+      "visual_description": "Short lanes contain low-rise houses with verandas, woodwork and street-facing balconies. It is a residential pocket within the larger Girgaon street grid.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "admiration": 0.8,
+        "love": 0.65
+      },
+      "keywords": [
+        "portuguese_influenced_houses",
+        "wooden_verandas",
+        "residential_lanes",
+        "heritage_precinct",
+        "girgaon"
+      ]
+    },
+    {
+      "id": "ranwar_village",
+      "name": "Ranwar and Chapel Road",
+      "type": "heritage_precinct",
+      "location": "Bandra West",
+      "visual_description": "Old houses and narrow residential lanes meet changing street murals around Chapel Road. The streets connect the village fabric with the busier Hill Road area.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "admiration": 0.8,
+        "love": 0.6
+      },
+      "keywords": [
+        "bandra_villages",
+        "chapel_road",
+        "painted_walls",
+        "residential_lanes",
+        "east_indian_heritage",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "five_gardens",
+      "name": "Five Gardens and Dadar Parsi Colony",
+      "type": "garden_precinct",
+      "location": "Around Five Gardens, eastern Dadar–Matunga precinct",
+      "visual_description": "A planned residential precinct of garden spaces, shaded roads and low-rise housing around Dadar Parsi Colony.",
+      "time_of_day": {
+        "morning": 0.95,
+        "afternoon": 0.53,
+        "evening": 0.45,
+        "night": 0.08
+      },
+      "emotions": {
+        "relief": 0.8,
+        "admiration": 0.75,
+        "curiosity": 0.65
+      },
+      "keywords": [
+        "garden_suburb",
+        "parsi_colony",
+        "shaded_avenue",
+        "planned_precinct",
+        "dadar_east",
+        "matunga_east"
+      ]
+    },
+    {
+      "id": "oval_maidan",
+      "name": "Oval Maidan",
+      "type": "civic_green",
+      "location": "Between Churchgate and Fort",
+      "visual_description": "Cricket pitches and an open lawn frame Victorian Gothic civic buildings on one side and a line of Art Deco blocks on the other.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.9,
+        "curiosity": 0.85,
+        "joy": 0.6
+      },
+      "keywords": [
+        "maidans",
+        "cricket",
+        "art_deco",
+        "victorian_gothic",
+        "rajabai_clock_tower",
+        "heritage_skyline",
+        "churchgate",
+        "fort"
+      ]
+    },
+    {
+      "id": "sassoon_dock",
+      "name": "Sassoon Dock",
+      "type": "working_dock",
+      "location": "Colaba, Mumbai Port waterfront",
+      "visual_description": "A commercial fishing dock where landing, sorting and selling connect city food supply to the sea. The waterfront is an active workplace.",
+      "time_of_day": {
+        "morning": 0.95,
+        "afternoon": 0.53,
+        "evening": 0.45,
+        "night": 0.08
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "admiration": 0.8,
+        "caring": 0.6
+      },
+      "keywords": [
+        "fish_landing",
+        "koli_fisherfolk",
+        "fish_auction",
+        "working_waterfront",
+        "seafood_supply",
+        "colaba"
+      ]
+    },
+    {
+      "id": "dharavi_kumbharwada",
+      "name": "Kumbharwada Pottery Precinct",
+      "type": "working_precinct",
+      "location": "Dharavi",
+      "visual_description": "Potters use kilns, wheels and drying spaces in a neighbourhood of workshops and homes. Clay pots at different stages show the sequence of work.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.89,
+        "curiosity": 0.85,
+        "caring": 0.65
+      },
+      "keywords": [
+        "pottery_kiln",
+        "earthenware",
+        "potters_wheel",
+        "workshop_lanes",
+        "terracotta",
+        "dharavi"
+      ]
+    },
+    {
+      "id": "chor_bazaar",
+      "name": "Chor Bazaar",
+      "type": "market",
+      "location": "Mutton Street and adjoining Bhendi Bazaar lanes",
+      "visual_description": "Second-hand shops display hardware, salvage and collectibles along a market street. Fragments of old interiors appear among the everyday repair and resale businesses.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.82,
+        "evening": 0.55,
+        "night": 0.13
+      },
+      "emotions": {
+        "curiosity": 0.95,
+        "admiration": 0.65,
+        "amusement": 0.65
+      },
+      "keywords": [
+        "secondhand_trade",
+        "architectural_salvage",
+        "antiques",
+        "mutton_street",
+        "repair_economy",
+        "bhendi_bazaar"
+      ]
+    },
+    {
+      "id": "sewri_fort",
+      "name": "Sewri Fort",
+      "type": "fort",
+      "location": "Sewri, eastern Mumbai waterfront",
+      "visual_description": "A low stone fort overlooks the eastern waterfront and tidal landscape. The structure records the historical relationship between coastal defence and the port.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.85,
+        "admiration": 0.7
+      },
+      "keywords": [
+        "coastal_fort",
+        "eastern_waterfront",
+        "stone_bastion",
+        "tidal_flats",
+        "sewri"
+      ]
+    },
+    {
+      "id": "bandra_fort",
+      "name": "Bandra Fort",
+      "type": "fort",
+      "location": "Land’s End, Bandra West",
+      "visual_description": "Low fort walls above the rocky shore offer a view towards the Sea Link. The site sits at the end of the Bandstand promenade.",
+      "time_of_day": {
+        "morning": 0.78,
+        "afternoon": 0.55,
+        "evening": 0.94,
+        "night": 0.61
+      },
+      "emotions": {
+        "admiration": 0.85,
+        "curiosity": 0.75,
+        "love": 0.65
+      },
+      "keywords": [
+        "castella_de_aguada",
+        "coastal_fort",
+        "rocky_shore",
+        "sea_link_view",
+        "lands_end",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "sion_fort",
+      "name": "Sion Hillock Fort",
+      "type": "fort",
+      "location": "Sion, near the Sion railway precinct",
+      "visual_description": "Fort walls sit on a hillock within the modern Sion neighbourhood, looking across a landscape shaped by former waterways and urban expansion.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "admiration": 0.75
+      },
+      "keywords": [
+        "hillock_fort",
+        "stone_ramparts",
+        "urban_hill",
+        "maritime_defence",
+        "sion"
+      ]
+    },
+    {
+      "id": "kanheri_caves",
+      "name": "Kanheri Caves",
+      "type": "heritage_archaeology",
+      "location": "Sanjay Gandhi National Park, Borivali East access",
+      "visual_description": "Dark rock-cut chambers, cisterns and stepped passages sit on a hillside inside the national park. Buddhist reliefs and forest views make distinct visual layers.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "curiosity": 0.95,
+        "admiration": 0.9
+      },
+      "keywords": [
+        "buddhist_rock_cut_caves",
+        "basalt",
+        "cisterns",
+        "forest_hillside",
+        "stone_inscriptions",
+        "borivali_east"
+      ]
+    },
+    {
+      "id": "chaityabhoomi",
+      "name": "Chaityabhoomi",
+      "type": "memorial",
+      "location": "Dadar Chowpatty, by Shivaji Park",
+      "visual_description": "A waterfront memorial to B. R. Ambedkar. The approach takes on a more ceremonial character around the annual remembrance gathering.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "gratitude": 0.9,
+        "pride": 0.85,
+        "sadness": 0.55
+      },
+      "keywords": [
+        "ambedkar_memorial",
+        "mahaparinirvan_din",
+        "public_remembrance",
+        "dadar_chowpatty",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "shivaji_park",
+      "name": "Shivaji Park",
+      "type": "civic_green",
+      "location": "Dadar West",
+      "visual_description": "An open maidan surrounded by residential streets. Cricket practice, public assemblies and everyday neighbourhood use give the ground several kinds of activity.",
+      "time_of_day": {
+        "morning": 0.95,
+        "afternoon": 0.53,
+        "evening": 0.45,
+        "night": 0.08
+      },
+      "emotions": {
+        "pride": 0.85,
+        "joy": 0.75,
+        "love": 0.7
+      },
+      "keywords": [
+        "maidans",
+        "cricket_nets",
+        "public_assembly",
+        "dadar",
+        "neighbourhood_sport",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "csmvs",
+      "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+      "type": "museum",
+      "location": "Mahatma Gandhi Road, Kala Ghoda",
+      "visual_description": "A domed museum in a landscaped compound, with collections spanning sculpture, painting, natural history and decorative arts.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "curiosity": 0.95,
+        "admiration": 0.85,
+        "pride": 0.75
+      },
+      "keywords": [
+        "indo_saracenic",
+        "museum_collections",
+        "sculpture_gallery",
+        "decorative_arts",
+        "kala_ghoda",
+        "fort"
+      ]
+    },
+    {
+      "id": "bdl_museum",
+      "name": "Dr. Bhau Daji Lad Mumbai City Museum",
+      "type": "museum",
+      "location": "Rani Baug, Byculla East",
+      "visual_description": "A restored museum interior displays objects, maps and models that trace Mumbai’s development and material culture.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "curiosity": 0.95,
+        "admiration": 0.9,
+        "pride": 0.75
+      },
+      "keywords": [
+        "mumbai_city_history",
+        "miniature_models",
+        "decorative_arts",
+        "restored_interior",
+        "rani_baug",
+        "byculla"
+      ]
+    },
+    {
+      "id": "prithvi_theatre",
+      "name": "Prithvi Theatre",
+      "type": "theatre",
+      "location": "Juhu Church Road, Juhu",
+      "visual_description": "An intimate theatre and courtyard set back from the road. The stage and gathering space make the programme visible in the neighbourhood.",
+      "time_of_day": {
+        "morning": 0.19,
+        "afternoon": 0.62,
+        "evening": 0.95,
+        "night": 0.82
+      },
+      "emotions": {
+        "admiration": 0.85,
+        "curiosity": 0.8,
+        "joy": 0.75
+      },
+      "keywords": [
+        "black_box_theatre",
+        "juhu_church_road",
+        "theatre_courtyard",
+        "live_drama",
+        "juhu"
+      ]
+    },
+    {
+      "id": "ncpa",
+      "name": "National Centre for the Performing Arts",
+      "type": "performance_complex",
+      "location": "NCPA Marg, Nariman Point",
+      "visual_description": "A cluster of performance halls at the end of the business district by the water. Theatre and concert-going shape the site around programme times.",
+      "time_of_day": {
+        "morning": 0.19,
+        "afternoon": 0.62,
+        "evening": 0.95,
+        "night": 0.82
+      },
+      "emotions": {
+        "admiration": 0.9,
+        "curiosity": 0.8,
+        "excitement": 0.7
+      },
+      "keywords": [
+        "concert_hall",
+        "performing_arts",
+        "nariman_point",
+        "recital",
+        "waterfront_culture"
+      ]
+    },
+    {
+      "id": "jehangir_art_gallery",
+      "name": "Jehangir Art Gallery",
+      "type": "gallery",
+      "location": "Mahatma Gandhi Road, Kala Ghoda",
+      "visual_description": "An exhibition venue on a busy Kala Ghoda street, with changing shows and neighbouring art institutions within walking distance.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "admiration": 0.85
+      },
+      "keywords": [
+        "art_exhibition",
+        "gallery_hopping",
+        "visual_art",
+        "kala_ghoda",
+        "fort"
+      ]
+    },
+    {
+      "id": "bandstand",
+      "name": "Bandstand Promenade",
+      "type": "waterfront",
+      "location": "Bandra West waterfront",
+      "visual_description": "A neighbourhood promenade runs beside intertidal rock shelves towards Bandra Fort. The shore changes with the tide while the paved route follows the coast.",
+      "time_of_day": {
+        "morning": 0.78,
+        "afternoon": 0.55,
+        "evening": 0.94,
+        "night": 0.61
+      },
+      "emotions": {
+        "love": 0.8,
+        "relief": 0.8,
+        "admiration": 0.75
+      },
+      "keywords": [
+        "bandstand",
+        "rocky_shore",
+        "evening_walk",
+        "tidal_pool",
+        "arabian_sea",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "carter_road_promenade",
+      "name": "Carter Road Promenade",
+      "type": "waterfront",
+      "location": "Bandra West waterfront, near Khar Danda",
+      "visual_description": "A seafront walkway beside an intertidal shoreline, with evening pedestrian activity and food lanes nearby.",
+      "time_of_day": {
+        "morning": 0.78,
+        "afternoon": 0.55,
+        "evening": 0.94,
+        "night": 0.61
+      },
+      "emotions": {
+        "relief": 0.85,
+        "love": 0.75,
+        "joy": 0.7
+      },
+      "keywords": [
+        "seafront_promenade",
+        "intertidal_shore",
+        "evening_walk",
+        "bandra_food_lanes",
+        "bandra_west",
+        "khar_west"
+      ]
+    },
+    {
+      "id": "versova_koliwada",
+      "name": "Versova Koliwada",
+      "type": "fishing_neighbourhood",
+      "location": "Versova, Andheri West",
+      "visual_description": "Fishing boats, nets and market activity mark a working creek-side settlement. The fishing calendar and tides affect what activity is visible.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "admiration": 0.8,
+        "caring": 0.65
+      },
+      "keywords": [
+        "koliwada",
+        "fishing_nets",
+        "versova_creek",
+        "fish_landing",
+        "narali_purnima",
+        "versova",
+        "andheri_west"
+      ]
+    },
+    {
+      "id": "worli_koliwada",
+      "name": "Worli Koliwada",
+      "type": "fishing_neighbourhood",
+      "location": "North end of Worli near Worli Fort",
+      "visual_description": "A working fishing neighbourhood occupies the headland below Worli Fort. Houses, narrow lanes and shore work sit close to the Sea Link approach.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "admiration": 0.8,
+        "caring": 0.65
+      },
+      "keywords": [
+        "koliwada",
+        "mahim_bay",
+        "fishing_boats",
+        "coastal_village",
+        "sea_link_view",
+        "worli",
+        "worli_koliwada"
+      ]
+    },
+    {
+      "id": "powai_lake",
+      "name": "Powai Lake",
+      "type": "lakefront",
+      "location": "Powai, near IIT Bombay",
+      "visual_description": "A broad lake beside an urban edge, with vegetation and views across to the hills. Conservation and water quality are part of its present context.",
+      "time_of_day": {
+        "morning": 0.78,
+        "afternoon": 0.55,
+        "evening": 0.94,
+        "night": 0.61
+      },
+      "emotions": {
+        "relief": 0.8,
+        "admiration": 0.75,
+        "caring": 0.7
+      },
+      "keywords": [
+        "urban_lake",
+        "waterbirds",
+        "shore_vegetation",
+        "water_quality",
+        "powai"
+      ]
+    },
+    {
+      "id": "mahim_nature_park",
+      "name": "Maharashtra Nature Park",
+      "type": "park",
+      "location": "Dharavi and Mahim Creek edge",
+      "visual_description": "A planted nature park with tree cover, walking paths and environmental education on the edge of the creek landscape.",
+      "time_of_day": {
+        "morning": 0.95,
+        "afternoon": 0.53,
+        "evening": 0.45,
+        "night": 0.08
+      },
+      "emotions": {
+        "curiosity": 0.85,
+        "relief": 0.8,
+        "caring": 0.75
+      },
+      "keywords": [
+        "mahim_creek",
+        "environmental_education",
+        "urban_regreening",
+        "canopy_walk",
+        "dharavi",
+        "mahim"
+      ]
+    },
+    {
+      "id": "malabar_hill_nature_trail",
+      "name": "Malabar Hill Elevated Nature Trail",
+      "type": "trail",
+      "location": "Malabar Hill ridge",
+      "visual_description": "A raised walkway threads through the ridge canopy. A tree fall prompted a closure in June 2026. Current public access is unconfirmed.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "admiration": 0.85,
+        "curiosity": 0.85,
+        "caring": 0.7
+      },
+      "keywords": [
+        "elevated_walkway",
+        "urban_canopy",
+        "nature_trail",
+        "malabar_hill"
+      ]
+    },
+    {
+      "id": "matunga_food_precinct",
+      "name": "Matunga South Indian Food Precinct",
+      "type": "food_precinct",
+      "location": "Around King’s Circle and Matunga East station",
+      "visual_description": "Udupi and other South Indian cafés cluster around the streets near King’s Circle. Breakfast service and filter coffee give the area a distinctive early rhythm.",
+      "time_of_day": {
+        "morning": 0.95,
+        "afternoon": 0.53,
+        "evening": 0.45,
+        "night": 0.08
+      },
+      "emotions": {
+        "joy": 0.85,
+        "curiosity": 0.8,
+        "desire": 0.8
+      },
+      "keywords": [
+        "udupi_cafes",
+        "filter_coffee",
+        "tiffin_breakfast",
+        "idli",
+        "matunga_east"
+      ]
+    },
+    {
+      "id": "rani_baug",
+      "name": "Veermata Jijabai Bhosale Botanical Udyan and Zoo",
+      "type": "zoo_garden",
+      "location": "Byculla East",
+      "visual_description": "Tree avenues and garden paths surround the Byculla zoo and the adjoining city museum. The garden is also a reference point for Mumbai’s urban tree canopy.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "curiosity": 0.85,
+        "admiration": 0.75,
+        "joy": 0.7
+      },
+      "keywords": [
+        "botanical_garden",
+        "byculla_zoo",
+        "mature_tree_canopy",
+        "rani_baug",
+        "byculla"
+      ]
+    },
+    {
+      "id": "matharpacady",
+      "name": "Matharpacady Gaothan",
+      "type": "heritage_precinct",
+      "location": "Mazgaon, near the eastern waterfront",
+      "visual_description": "Low houses, woodwork and narrow lanes preserve a residential gaothan within the changing Mazgaon skyline.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.92,
+        "admiration": 0.85,
+        "love": 0.69
+      },
+      "keywords": [
+        "gaothan",
+        "east_indian_heritage",
+        "wooden_verandas",
+        "residential_lanes",
+        "mazgaon"
+      ]
+    },
+    {
+      "id": "film_city",
+      "name": "Mumbai Film City",
+      "type": "film_industry_site",
+      "location": "Goregaon East, near Aarey",
+      "visual_description": "A studio complex with built sets and indoor stages. Visitor access depends on the operator and ongoing shoots.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "curiosity": 0.95,
+        "excitement": 0.88,
+        "admiration": 0.85
+      },
+      "keywords": [
+        "film_city",
+        "bollywood",
+        "studio_stage",
+        "set_building",
+        "production_tour",
+        "goregaon_east",
+        "aarey"
+      ]
+    },
+    {
+      "id": "zaveri_bazaar",
+      "name": "Zaveri Bazaar",
+      "type": "market",
+      "location": "Bhuleshwar, near the Mumbadevi precinct",
+      "visual_description": "A jewellery trading district dense with narrow shopfronts, show windows and nearby snack counters.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.82,
+        "evening": 0.55,
+        "night": 0.13
+      },
+      "emotions": {
+        "curiosity": 0.89,
+        "admiration": 0.79,
+        "excitement": 0.64
+      },
+      "keywords": [
+        "jewellery_market",
+        "bhuleshwar",
+        "market_lanes",
+        "gold_trade",
+        "craft_commerce"
+      ]
+    },
+    {
+      "id": "sewri_mudflats",
+      "name": "Sewri Mudflats",
+      "type": "tidal_landscape",
+      "location": "Sewri eastern waterfront",
+      "visual_description": "Exposed mud, tidal channels and an industrial waterfront place wetland habitat alongside port infrastructure.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "curiosity": 0.94,
+        "admiration": 0.89,
+        "caring": 0.83
+      },
+      "keywords": [
+        "eastern_waterfront",
+        "mudflat",
+        "shorebirds",
+        "tidal_feeding",
+        "industrial_backdrop",
+        "sewri"
+      ]
+    },
+    {
+      "id": "nmacc",
+      "name": "Nita Mukesh Ambani Cultural Centre",
+      "type": "performance_complex",
+      "location": "Bandra Kurla Complex, Bandra East",
+      "visual_description": "A contemporary indoor cultural complex with performance halls and gallery spaces reached through BKC’s wider public and commercial precinct.",
+      "time_of_day": {
+        "morning": 0.19,
+        "afternoon": 0.62,
+        "evening": 0.95,
+        "night": 0.82
+      },
+      "emotions": {
+        "admiration": 0.9,
+        "curiosity": 0.85,
+        "excitement": 0.81
+      },
+      "keywords": [
+        "nmacc",
+        "bkc",
+        "performance_hall",
+        "contemporary_design",
+        "visual_art",
+        "bandra_east"
+      ]
+    },
+    {
+      "id": "mahakali_caves",
+      "name": "Mahakali Caves",
+      "type": "heritage_archaeology",
+      "location": "Kondivita, Andheri East",
+      "visual_description": "Low ridges in Andheri hold rock-cut Buddhist chambers. In the immediate surroundings, homes and roads show how close archaeology sits to the contemporary suburb.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.95,
+        "admiration": 0.9,
+        "pride": 0.73
+      },
+      "keywords": [
+        "kondivite_caves",
+        "rock_cut_chambers",
+        "buddhist_archaeology",
+        "basalt",
+        "suburban_heritage",
+        "andheri_east"
+      ]
+    },
+    {
+      "id": "gilbert_hill",
+      "name": "Gilbert Hill",
+      "type": "geological_landmark",
+      "location": "Andheri West",
+      "visual_description": "A dark basalt outcrop rises out of dense suburban buildings. Vertical stone columns distinguish its silhouette from the surrounding built environment.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.92,
+        "admiration": 0.88,
+        "surprise": 0.83
+      },
+      "keywords": [
+        "basalt_columns",
+        "volcanic_outcrop",
+        "geological_heritage",
+        "suburban_skyline",
+        "andheri_west"
+      ]
+    },
+    {
+      "id": "chhota_kashmir",
+      "name": "Chhota Kashmir Garden and Lake",
+      "type": "garden",
+      "location": "Aarey, Goregaon East",
+      "visual_description": "Paths, planted gardens and a small lake form a recreation pocket surrounded by Aarey’s wooded landscape.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "relief": 0.84,
+        "joy": 0.78,
+        "curiosity": 0.73
+      },
+      "keywords": [
+        "garden_paths",
+        "small_lake",
+        "aarey",
+        "urban_recreation",
+        "wooded_landscape",
+        "goregaon_east"
+      ]
+    },
+    {
+      "id": "food_ashok_vada_pav",
+      "name": "Ashok Vada Pav",
+      "type": "food_stall",
+      "location": "Near Kirti College, Prabhadevi",
+      "visual_description": "A vada pav stall associated with the Kirti College lane. Fried crumbs and chutney distinguish the service style.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.82,
+        "curiosity": 0.73,
+        "love": 0.64,
+        "amusement": 0.58
+      },
+      "keywords": [
+        "college_snack",
+        "fried_crumbs",
+        "batata_vada",
+        "kirti_college",
+        "prabhadevi",
+        "vada_pav"
+      ]
+    },
+    {
+      "id": "food_aaram_vada_pav",
+      "name": "Aaram Vada Pav",
+      "type": "food_stall",
+      "location": "Capitol Cinema building, opposite CSMT, Fort",
+      "visual_description": "A station-side snack counter near CSMT, where vada pav fits a stop on a Fort walk or commuter route.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.82,
+        "curiosity": 0.73,
+        "love": 0.64,
+        "amusement": 0.58
+      },
+      "keywords": [
+        "capitol_cinema",
+        "commuter_snack",
+        "counter_service",
+        "fort_precinct",
+        "fort",
+        "vada_pav"
+      ]
+    },
+    {
+      "id": "food_graduate_vada_pav",
+      "name": "Graduate Vada Pav",
+      "type": "food_stall",
+      "location": "Near Byculla station, Byculla East",
+      "visual_description": "A longstanding vada pav stop at the Byculla rail precinct with a takeaway street-counter format.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.82,
+        "curiosity": 0.73,
+        "love": 0.64,
+        "amusement": 0.58
+      },
+      "keywords": [
+        "byculla_station",
+        "commuter_snack",
+        "pav_roll",
+        "street_counter",
+        "byculla",
+        "vada_pav"
+      ]
+    },
+    {
+      "id": "food_mama_kane",
+      "name": "Mama Kane Swatcha Upahar Griha",
+      "type": "food_eatery",
+      "location": "Senapati Bapat Marg, by Dadar station west",
+      "visual_description": "A Maharashtrian snack establishment near the Dadar station frontage, associated with batata vada and quick meals.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.82,
+        "curiosity": 0.73,
+        "love": 0.64
+      },
+      "keywords": [
+        "dadar_station",
+        "maharashtrian_snacks",
+        "batata_vada",
+        "upahar_griha",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "food_sardar_pav_bhaji",
+      "name": "Sardar Pav Bhaji",
+      "type": "food_eatery",
+      "location": "Tardeo, near Tardeo Circle",
+      "visual_description": "A Tardeo pav bhaji institution, with the butter-heavy tawa preparation central to its identity.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.89,
+        "excitement": 0.78,
+        "joy": 0.75,
+        "curiosity": 0.7
+      },
+      "keywords": [
+        "tawa_bhaji",
+        "buttered_pav",
+        "tardeo_circle",
+        "late_snack",
+        "tardeo",
+        "pav_bhaji"
+      ]
+    },
+    {
+      "id": "food_cannon_pav_bhaji",
+      "name": "Cannon Pav Bhaji",
+      "type": "food_stall",
+      "location": "Mahapalika Marg near CSMT, Fort",
+      "visual_description": "A station-side pav bhaji counter associated with the CSMT approach. Current operating details require a fresh check.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.82,
+        "curiosity": 0.73,
+        "love": 0.64,
+        "amusement": 0.58
+      },
+      "keywords": [
+        "station_frontage",
+        "tawa_bhaji",
+        "buttered_pav",
+        "takeaway_counter",
+        "fort",
+        "pav_bhaji"
+      ]
+    },
+    {
+      "id": "food_sukh_sagar",
+      "name": "Sukh Sagar",
+      "type": "food_eatery",
+      "location": "Sukh Sagar near Chowpatty, Girgaon",
+      "visual_description": "A vegetarian eatery associated with pav bhaji in the Chowpatty area, inland from the beach stalls.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.89,
+        "excitement": 0.78,
+        "joy": 0.75,
+        "curiosity": 0.7
+      },
+      "keywords": [
+        "girgaon_chowpatty",
+        "vegetarian_eatery",
+        "tawa_bhaji",
+        "buttered_pav",
+        "girgaon",
+        "pav_bhaji"
+      ]
+    },
+    {
+      "id": "food_manohar_pav_bhaji",
+      "name": "Manohar Pav Bhaji",
+      "type": "food_eatery",
+      "location": "Girgaon, south Mumbai",
+      "visual_description": "A Girgaon eatery associated with griddled vegetable bhaji and butter-toasted pav.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.89,
+        "excitement": 0.78,
+        "joy": 0.75,
+        "curiosity": 0.7
+      },
+      "keywords": [
+        "neighbourhood_eatery",
+        "tawa_bhaji",
+        "buttered_pav",
+        "girgaon",
+        "pav_bhaji"
+      ]
+    },
+    {
+      "id": "food_achija_ghatkopar",
+      "name": "Achija Pav Bhaji",
+      "type": "food_eatery",
+      "location": "Ghatkopar East",
+      "visual_description": "A Ghatkopar vegetarian establishment identified with pav bhaji and the eastern suburb’s evening snack trade.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.89,
+        "excitement": 0.78,
+        "joy": 0.75,
+        "curiosity": 0.7
+      },
+      "keywords": [
+        "vegetarian_eatery",
+        "ghatkopar_food_belt",
+        "buttered_pav",
+        "tawa_bhaji",
+        "ghatkopar_east",
+        "pav_bhaji"
+      ]
+    },
+    {
+      "id": "food_shree_siddhivinayak_juhu",
+      "name": "Shree Siddhivinayak Fast Food",
+      "type": "food_stall",
+      "location": "Juhu Beach food-stall area",
+      "visual_description": "A named fast-food counter associated with the Juhu Beach snack strip. Its exact location and current operation are unconfirmed.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.89,
+        "excitement": 0.78,
+        "joy": 0.75,
+        "curiosity": 0.7,
+        "amusement": 0.58
+      },
+      "keywords": [
+        "juhu_food_strip",
+        "beach_snacks",
+        "fast_food_counter",
+        "juhu",
+        "pav_bhaji"
+      ]
+    },
+    {
+      "id": "food_elco_pani_puri",
+      "name": "Elco Pani Puri Centre",
+      "type": "food_eatery",
+      "location": "Hill Road, Bandra West",
+      "visual_description": "A Bandra chaat stop near Elco Market associated with pani puri served one shell at a time.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.82,
+        "curiosity": 0.73,
+        "love": 0.64
+      },
+      "keywords": [
+        "elco_market",
+        "hill_road",
+        "chaat_counter",
+        "tamarind_water",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "food_aaswad_misal",
+      "name": "Aaswad",
+      "type": "food_eatery",
+      "location": "Dadar West, near Shivaji Park",
+      "visual_description": "A Maharashtrian eatery associated with misal and traditional snacks around the Shivaji Park area.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.82,
+        "curiosity": 0.73,
+        "love": 0.64
+      },
+      "keywords": [
+        "maharashtrian_snacks",
+        "misal_tarri",
+        "shivaji_park",
+        "upahar_griha",
+        "dadar_west",
+        "misal_pav"
+      ]
+    },
+    {
+      "id": "food_vinay_health_home",
+      "name": "Vinay Health Home",
+      "type": "food_eatery",
+      "location": "Fanaswadi, near Charni Road, Girgaon",
+      "visual_description": "A Maharashtrian snack eatery associated with misal, farsan and drinks such as piyush.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.82,
+        "curiosity": 0.73,
+        "love": 0.64
+      },
+      "keywords": [
+        "fanaswadi",
+        "maharashtrian_snacks",
+        "misal_tarri",
+        "piyush",
+        "girgaon",
+        "misal_pav"
+      ]
+    },
+    {
+      "id": "food_noor_mohammadi",
+      "name": "Noor Mohammadi Hotel",
+      "type": "food_eatery",
+      "location": "Abdul Hakim Noor Mohammadi Chowk, Bhendi Bazaar",
+      "visual_description": "A longstanding Bhendi Bazaar restaurant associated with slow-cooked meat dishes.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.89,
+        "excitement": 0.78,
+        "joy": 0.75,
+        "curiosity": 0.7
+      },
+      "keywords": [
+        "bhendi_bazaar",
+        "slow_cooked_stew",
+        "iftar_food_walk",
+        "restaurant_counter"
+      ]
+    },
+    {
+      "id": "food_shalimar_restaurant",
+      "name": "Shalimar Restaurant",
+      "type": "food_eatery",
+      "location": "Shalimar Corner, Bhendi Bazaar",
+      "visual_description": "A restaurant near Mohammed Ali Road associated with Mughlai meals and a busy evening precinct during Ramadan.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.89,
+        "excitement": 0.78,
+        "joy": 0.75,
+        "curiosity": 0.7
+      },
+      "keywords": [
+        "mughlai_food",
+        "bhendi_bazaar",
+        "iftar_food_walk",
+        "evening_dining"
+      ]
+    },
+    {
+      "id": "food_bademiyan",
+      "name": "Bademiya",
+      "type": "food_eatery",
+      "location": "Tulloch Road, Colaba",
+      "visual_description": "The Colaba kebab and roll stop is behind the Taj. Seasonal stalls can also appear around Mohammed Ali Road during Ramadan.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.89,
+        "excitement": 0.78,
+        "joy": 0.75,
+        "curiosity": 0.7
+      },
+      "keywords": [
+        "street_grill",
+        "seekh_kebab",
+        "tulloch_road",
+        "late_night_food",
+        "colaba"
+      ]
+    },
+    {
+      "id": "food_noorani_milk_centre",
+      "name": "Noorani Milk Centre",
+      "type": "food_eatery",
+      "location": "Memonwada Road, near Minara Masjid",
+      "visual_description": "A milk and sweets counter on the Ramadan trail, where chilled dairy drinks provide a pause from the adjoining grill stalls.",
+      "time_of_day": {
+        "morning": 0.43,
+        "afternoon": 0.6,
+        "evening": 0.96,
+        "night": 0.86
+      },
+      "emotions": {
+        "desire": 0.9,
+        "excitement": 0.87,
+        "joy": 0.82,
+        "curiosity": 0.8
+      },
+      "keywords": [
+        "memonwada",
+        "chilled_milk",
+        "iftar_food_walk",
+        "sweet_counter",
+        "masjid_bunder",
+        "bhendi_bazaar"
+      ]
+    },
+    {
+      "id": "food_diamond_samosawala",
+      "name": "Diamond Samosawala",
+      "type": "food_stall",
+      "location": "Bohri Mohalla, Bhendi Bazaar",
+      "visual_description": "A small Saifee Jubilee Road shop associated with minced-meat samosas. Current operation is unconfirmed.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.82,
+        "curiosity": 0.73,
+        "love": 0.64,
+        "amusement": 0.58
+      },
+      "keywords": [
+        "bohri_mohalla",
+        "samosa_counter",
+        "iftar_food_walk",
+        "bhendi_bazaar"
+      ]
+    },
+    {
+      "id": "food_imam_sharbatwala",
+      "name": "Imam Sharbatwala",
+      "type": "food_stall",
+      "location": "Bohri Mohalla, Bhendi Bazaar",
+      "visual_description": "A Khara Tank Road sharbat seller associated with a cold watermelon and milk drink prepared in steel vessels.",
+      "time_of_day": {
+        "morning": 0.43,
+        "afternoon": 0.6,
+        "evening": 0.96,
+        "night": 0.86
+      },
+      "emotions": {
+        "desire": 0.9,
+        "excitement": 0.87,
+        "joy": 0.82,
+        "curiosity": 0.8,
+        "amusement": 0.58
+      },
+      "keywords": [
+        "bohri_mohalla",
+        "sharbat_counter",
+        "iftar_drink",
+        "ice",
+        "bhendi_bazaar"
+      ]
+    },
+    {
+      "id": "food_tawakkal_sweets",
+      "name": "Tawakkal Sweets",
+      "type": "food_eatery",
+      "location": "Khara Tank Road, Bohri Mohalla",
+      "visual_description": "A sweets shop on the Bohri Mohalla food trail, associated with phirni and other Ramadan dessert lines.",
+      "time_of_day": {
+        "morning": 0.43,
+        "afternoon": 0.6,
+        "evening": 0.96,
+        "night": 0.86
+      },
+      "emotions": {
+        "desire": 0.9,
+        "excitement": 0.87,
+        "joy": 0.82,
+        "curiosity": 0.8
+      },
+      "keywords": [
+        "bohri_mohalla",
+        "mithai_counter",
+        "iftar_dessert",
+        "earthen_bowls",
+        "bhendi_bazaar"
+      ]
+    },
+    {
+      "id": "food_taj_ice_cream",
+      "name": "Taj Ice Cream",
+      "type": "food_eatery",
+      "location": "Bohri Mohalla, Bhendi Bazaar",
+      "visual_description": "An ice cream shop associated with hand-churned sancha ice cream and a small-lane setting near the Bohri Mohalla sweets trail.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.82,
+        "curiosity": 0.73,
+        "love": 0.64
+      },
+      "keywords": [
+        "bohri_mohalla",
+        "sancha_ice_cream",
+        "hand_churning",
+        "fruit_dessert",
+        "bhendi_bazaar"
+      ]
+    },
+    {
+      "id": "food_k_rustom",
+      "name": "K Rustom Ice Cream",
+      "type": "food_eatery",
+      "location": "Veer Nariman Road, Churchgate",
+      "visual_description": "A Churchgate ice cream shop known for serving a slab of ice cream between wafer sheets.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.82,
+        "curiosity": 0.73,
+        "love": 0.64
+      },
+      "keywords": [
+        "wafer_sandwich",
+        "ice_cream_counter",
+        "churchgate",
+        "old_bombay_food"
+      ]
+    },
+    {
+      "id": "food_bachelorrs",
+      "name": "Bachelorr's",
+      "type": "food_eatery",
+      "location": "Near Girgaon Chowpatty and Charni Road",
+      "visual_description": "A snack-and-dessert stop along the Chowpatty stretch associated with juices, ice cream and roadside service.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.89,
+        "excitement": 0.78,
+        "joy": 0.75,
+        "curiosity": 0.7
+      },
+      "keywords": [
+        "girgaon_chowpatty",
+        "dessert_counter",
+        "late_night_food",
+        "fruit_cream",
+        "girgaon"
+      ]
+    },
+    {
+      "id": "food_haji_ali_juice",
+      "name": "Haji Ali Juice Centre",
+      "type": "food_eatery",
+      "location": "Tardeo and Haji Ali junction",
+      "visual_description": "A junction-side juice counter associated with fruit creams, milkshakes and blended fruit.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.82,
+        "curiosity": 0.73,
+        "love": 0.64
+      },
+      "keywords": [
+        "juice_counter",
+        "fruit_cream",
+        "haji_ali_junction",
+        "sitaphal",
+        "tardeo",
+        "haji_ali"
+      ]
+    },
+    {
+      "id": "food_naturals_ice_cream",
+      "name": "Naturals Ice Cream, Juhu origin",
+      "type": "food_eatery",
+      "location": "Juhu, western Mumbai",
+      "visual_description": "A Mumbai ice cream brand with a Juhu origin in the local guide. The record describes that local origin and the fruit ice-cream format.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.82,
+        "curiosity": 0.73,
+        "love": 0.64
+      },
+      "keywords": [
+        "fruit_ice_cream",
+        "seasonal_fruit",
+        "juhu",
+        "dessert_counter"
+      ]
+    },
+    {
+      "id": "food_kyani_bakery",
+      "name": "Kyani & Co",
+      "type": "cafe",
+      "location": "Jer Mahal precinct near Metro Cinema, Marine Lines",
+      "visual_description": "An Irani café and bakery with bentwood seating, bakery counters and café tea.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "desire": 0.85,
+        "love": 0.79,
+        "relief": 0.74,
+        "curiosity": 0.65
+      },
+      "keywords": [
+        "irani_cafe",
+        "bakery_counter",
+        "bentwood_chairs",
+        "jer_mahal",
+        "marine_lines"
+      ]
+    },
+    {
+      "id": "food_britannia_co",
+      "name": "Britannia & Co",
+      "type": "cafe",
+      "location": "Sprott Road, Ballard Estate",
+      "visual_description": "A Parsi restaurant in Ballard Estate known for berry pulao. The port-district setting is part of the experience.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.96,
+        "evening": 0.76,
+        "night": 0.4
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.77,
+        "admiration": 0.74,
+        "curiosity": 0.74
+      },
+      "keywords": [
+        "ballard_estate",
+        "parsi_restaurant",
+        "berry_pulao",
+        "heritage_dining",
+        "fort"
+      ]
+    },
+    {
+      "id": "food_cafe_excelsior",
+      "name": "Cafe Excelsior",
+      "type": "cafe",
+      "location": "Near New Excelsior Cinema, Fort",
+      "visual_description": "An old café in the Fort cinema precinct with Irani and Parsi café associations.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.96,
+        "evening": 0.76,
+        "night": 0.4
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.77,
+        "admiration": 0.74,
+        "curiosity": 0.74
+      },
+      "keywords": [
+        "irani_cafe",
+        "cinema_precinct",
+        "parsi_food",
+        "old_bombay_food",
+        "fort"
+      ]
+    },
+    {
+      "id": "food_jimmy_boy",
+      "name": "Jimmy Boy",
+      "type": "food_eatery",
+      "location": "Fort, around the Bank Street precinct",
+      "visual_description": "A Parsi restaurant historically associated with Fort. Check the branch and its current operating status before use as a venue recommendation.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.96,
+        "evening": 0.76,
+        "night": 0.4
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.77,
+        "admiration": 0.74,
+        "curiosity": 0.74
+      },
+      "keywords": [
+        "parsi_restaurant",
+        "fort_precinct",
+        "parsi_food",
+        "heritage_dining",
+        "fort"
+      ]
+    },
+    {
+      "id": "food_koolar_co",
+      "name": "Koolar & Co",
+      "type": "cafe",
+      "location": "King’s Circle, Matunga East",
+      "visual_description": "An Irani café with a prominent street corner near King’s Circle, traditionally associated with café breakfasts.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "desire": 0.85,
+        "love": 0.79,
+        "relief": 0.74,
+        "curiosity": 0.65
+      },
+      "keywords": [
+        "irani_cafe",
+        "matunga_east",
+        "bentwood_chairs",
+        "breakfast_counter"
+      ]
+    },
+    {
+      "id": "food_sassanian_boulangerie",
+      "name": "Sassanian Boulangerie",
+      "type": "cafe",
+      "location": "Dhobi Talao, Marine Lines",
+      "visual_description": "An old bakery and cafe associated with the Dhobi Talao stretch. Its bakery counter and café furniture are distinct scene cues.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "desire": 0.85,
+        "love": 0.79,
+        "relief": 0.74,
+        "curiosity": 0.65
+      },
+      "keywords": [
+        "dhobi_talao",
+        "irani_cafe",
+        "bakery_counter",
+        "bun_maska",
+        "marine_lines"
+      ]
+    },
+    {
+      "id": "food_dosa_ghatkopar",
+      "name": "Ghatkopar East Khau Galli",
+      "type": "food_precinct",
+      "location": "Ghatkopar East station-side lanes",
+      "visual_description": "A vegetarian food-lane cluster known for griddled fusion dosas alongside Gujarati snacks and pav bhaji.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.89,
+        "curiosity": 0.84,
+        "excitement": 0.78,
+        "joy": 0.75
+      },
+      "keywords": [
+        "vegetarian_food_lane",
+        "cheese_dosa",
+        "khau_galli",
+        "tawa_cooking",
+        "ghatkopar_east"
+      ]
+    },
+    {
+      "id": "food_usman_mithaiwala",
+      "name": "Suleman Usman Mithaiwala",
+      "type": "food_eatery",
+      "location": "Mohammed Ali Road near Minara Masjid",
+      "visual_description": "A sweets shop identified with Ramadan malpua and other mithai, near the mosque and iftar stalls.",
+      "time_of_day": {
+        "morning": 0.43,
+        "afternoon": 0.6,
+        "evening": 0.96,
+        "night": 0.86
+      },
+      "emotions": {
+        "desire": 0.9,
+        "excitement": 0.87,
+        "joy": 0.82,
+        "curiosity": 0.8
+      },
+      "keywords": [
+        "mithai_counter",
+        "malpua",
+        "iftar_dessert",
+        "minara_masjid",
+        "bhendi_bazaar",
+        "masjid_bunder"
+      ]
+    },
+    {
+      "id": "food_chinese_grill_nihari",
+      "name": "Chinese and Grill",
+      "type": "food_eatery",
+      "location": "I. M. Merchant Road area near Minara Masjid",
+      "visual_description": "A restaurant near Minara Masjid associated with nihari and takeaway skewers. Current service details may vary.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.89,
+        "excitement": 0.78,
+        "joy": 0.75,
+        "curiosity": 0.7
+      },
+      "keywords": [
+        "mughlai_food",
+        "iftar_food_walk",
+        "slow_cooked_stew",
+        "bhendi_bazaar"
+      ]
+    },
+    {
+      "id": "food_mahim_khau_galli",
+      "name": "Mahim food lanes near the dargah",
+      "type": "food_precinct",
+      "location": "Mahim West, around the dargah and adjoining lanes",
+      "visual_description": "Evening grill and snack trade gives the dargah-side lanes a food scene distinct from the shrine itself.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.89,
+        "curiosity": 0.84,
+        "excitement": 0.78,
+        "joy": 0.75
+      },
+      "keywords": [
+        "mahim_dargah",
+        "street_grill",
+        "kebab",
+        "khau_galli",
+        "mahim"
+      ]
+    },
+    {
+      "id": "food_zaveri_bazaar_chaat",
+      "name": "Zaveri Bazaar snack lanes",
+      "type": "food_precinct",
+      "location": "Zaveri Bazaar, Bhuleshwar",
+      "visual_description": "Snack counters in the trading lanes provide a food layer within the jewellery district.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.86,
+        "curiosity": 0.84,
+        "joy": 0.82,
+        "love": 0.64
+      },
+      "keywords": [
+        "jewellery_district",
+        "gujarati_snacks",
+        "chaat_counter",
+        "market_lanes",
+        "bhuleshwar"
+      ]
+    },
+    {
+      "id": "food_carter_road_shawarma",
+      "name": "Carter Road food strip",
+      "type": "food_precinct",
+      "location": "Carter Road and nearby lanes, Bandra West",
+      "visual_description": "Small takeaway counters and evening snacks sit a short walk from the seafront promenade.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.89,
+        "curiosity": 0.84,
+        "excitement": 0.78,
+        "joy": 0.75
+      },
+      "keywords": [
+        "takeaway_counter",
+        "bandra_food_lanes",
+        "evening_snack",
+        "shawarma",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "food_acharekar_malvani",
+      "name": "Acharekar's Malvan Katta",
+      "type": "food_eatery",
+      "location": "Dadar West",
+      "visual_description": "A Malvani restaurant with fish thalis and coastal preparations including fried seafood and kokum-coconut accompaniments.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.96,
+        "evening": 0.76,
+        "night": 0.4
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.77,
+        "admiration": 0.74,
+        "curiosity": 0.74
+      },
+      "keywords": [
+        "malvani_food",
+        "fish_thali",
+        "coastal_cuisine",
+        "sol_kadhi",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "food_gajalee",
+      "name": "Gajalee",
+      "type": "food_eatery",
+      "location": "Vile Parle East",
+      "visual_description": "A seafood restaurant associated with Vile Parle East, where coastal fish preparations and fried seafood help define the menu.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.96,
+        "evening": 0.76,
+        "night": 0.4
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.77,
+        "admiration": 0.74,
+        "curiosity": 0.74
+      },
+      "keywords": [
+        "coastal_restaurant",
+        "fish_thali",
+        "bombil_fry",
+        "seafood_service",
+        "vile_parle_east"
+      ]
+    },
+    {
+      "id": "food_soul_fry_bandra",
+      "name": "Soul Fry",
+      "type": "food_eatery",
+      "location": "Pali market area, Bandra West",
+      "visual_description": "A Bandra restaurant associated with coastal and Goan dining. Current hours and exact offerings require a fresh check.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.89,
+        "excitement": 0.78,
+        "joy": 0.75,
+        "curiosity": 0.7
+      },
+      "keywords": [
+        "goan_cuisine",
+        "coastal_restaurant",
+        "pali_market",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "food_prakash_dadar",
+      "name": "Prakash Shakahari Upahaar Kendra",
+      "type": "food_eatery",
+      "location": "Dadar West",
+      "visual_description": "A Marathi snack eatery associated with sabudana preparations, thalipeeth and piyush in the Dadar food district.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.82,
+        "curiosity": 0.73,
+        "love": 0.64
+      },
+      "keywords": [
+        "maharashtrian_snacks",
+        "piyush",
+        "upahar_griha",
+        "fasting_food",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "food_juhu_beach_pav_bhaji",
+      "name": "Juhu Beach snack strip",
+      "type": "food_precinct",
+      "location": "Main beachfront snack stalls, Juhu",
+      "visual_description": "Counter rows near the beach serve pav bhaji and chaat. Tawa service, paper plates and a seaside evening snack define this part of Juhu.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.89,
+        "curiosity": 0.84,
+        "excitement": 0.78,
+        "joy": 0.75
+      },
+      "keywords": [
+        "juhu_food_strip",
+        "beach_snacks",
+        "chaat_counter",
+        "tawa_bhaji",
+        "juhu",
+        "pav_bhaji",
+        "bhel_puri"
+      ]
+    },
+    {
+      "id": "food_silver_beach_dosa",
+      "name": "Silver Beach dosa-stall area",
+      "type": "food_precinct",
+      "location": "Northern Juhu beachfront",
+      "visual_description": "Mobile dosa stands associated with the Silver Beach stretch of Juhu. The current location and regularity of stalls are unconfirmed.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.86,
+        "curiosity": 0.84,
+        "joy": 0.82,
+        "love": 0.64
+      },
+      "keywords": [
+        "beach_snacks",
+        "dosa_griddle",
+        "north_juhu",
+        "juhu"
+      ]
+    },
+    {
+      "id": "food_chembur_sindhi_punjabi",
+      "name": "Chembur Camp snack lanes",
+      "type": "food_precinct",
+      "location": "Chembur Camp",
+      "visual_description": "Sindhi and Punjabi food shops offer breakfast and snacks in a neighbourhood linked to post-Partition resettlement. Dal pakwan and sweets anchor the food walk.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "desire": 0.85,
+        "curiosity": 0.84,
+        "love": 0.79,
+        "relief": 0.74
+      },
+      "keywords": [
+        "sindhi_food",
+        "punjabi_snacks",
+        "partition_foodways",
+        "dal_pakwan",
+        "chembur"
+      ]
+    },
+    {
+      "id": "yazdani_bakery",
+      "name": "Yazdani Bakery",
+      "type": "cafe",
+      "location": "Cawasji Patel Street, Fort",
+      "visual_description": "A heritage bakery associated with wood-fired baking, bun maska and café tea.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "desire": 0.85,
+        "love": 0.79,
+        "relief": 0.74,
+        "curiosity": 0.65
+      },
+      "keywords": [
+        "irani_bakery",
+        "bread_oven",
+        "heritage_bakery",
+        "bun_maska",
+        "fort"
+      ]
+    },
+    {
+      "id": "cafe_madras",
+      "name": "Café Madras",
+      "type": "cafe",
+      "location": "King’s Circle, Matunga East",
+      "visual_description": "A Matunga eatery known for South Indian tiffin, with steamed snacks, dosas and filter coffee anchoring the breakfast setting.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "desire": 0.85,
+        "love": 0.79,
+        "relief": 0.74,
+        "curiosity": 0.65
+      },
+      "keywords": [
+        "udupi_cafe",
+        "matunga_east",
+        "breakfast_counter",
+        "south_indian_tiffin"
+      ]
+    },
+    {
+      "id": "ram_ashraya",
+      "name": "Ram Ashraya",
+      "type": "food_eatery",
+      "location": "Matunga East, near the station",
+      "visual_description": "A Matunga station-area breakfast restaurant associated with South Indian tiffin and early service.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "desire": 0.85,
+        "love": 0.79,
+        "relief": 0.74,
+        "curiosity": 0.65
+      },
+      "keywords": [
+        "matunga_station",
+        "south_indian_tiffin",
+        "breakfast_counter",
+        "filter_coffee",
+        "matunga_east"
+      ]
+    },
+    {
+      "id": "vig_refreshments",
+      "name": "Vig Refreshments",
+      "type": "food_eatery",
+      "location": "Chembur Camp",
+      "visual_description": "A local stop on Chembur’s Sindhi food trail. Plates of dal and crisp pakwan make a distinctive breakfast reference.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "desire": 0.85,
+        "love": 0.79,
+        "relief": 0.74,
+        "curiosity": 0.65
+      },
+      "keywords": [
+        "sindhi_breakfast",
+        "chembur_camp",
+        "dal_pakwan",
+        "shared_tables",
+        "chembur"
+      ]
+    },
+    {
+      "id": "jhama_sweets",
+      "name": "Jhama Sweets, Chembur",
+      "type": "food_eatery",
+      "location": "Chembur Camp",
+      "visual_description": "A neighbourhood sweet shop in Chembur Camp known for gulab jamun.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.82,
+        "curiosity": 0.73,
+        "love": 0.64
+      },
+      "keywords": [
+        "mithai_counter",
+        "sindhi_food",
+        "chembur_camp",
+        "gulab_jamun",
+        "chembur"
+      ]
+    },
+    {
+      "id": "food_lucky_bandra",
+      "name": "Lucky Restaurant, Bandra",
+      "type": "food_eatery",
+      "location": "Near Bandra West station, junction of Hill Road and S. V. Road",
+      "visual_description": "A Bandra breakfast and Mughlai restaurant associated with kheema, eggs and black tea with lime and mint.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "desire": 0.85,
+        "love": 0.79,
+        "relief": 0.74,
+        "curiosity": 0.65
+      },
+      "keywords": [
+        "bandra_station",
+        "irani_restaurant",
+        "kheema_pav",
+        "black_tea",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "food_lashkara",
+      "name": "Lashkara at Punjab Sweets",
+      "type": "food_eatery",
+      "location": "Pali Naka, Bandra West",
+      "visual_description": "A Punjabi vegetarian stop on a Bandra food walk, with samosa chhole and seasonal aamras puri noted by the local writer.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.96,
+        "evening": 0.76,
+        "night": 0.4
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.77,
+        "admiration": 0.74,
+        "curiosity": 0.74
+      },
+      "keywords": [
+        "pali_naka",
+        "punjabi_snacks",
+        "samosa_chhole",
+        "partition_foodways",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "food_candies_bandra",
+      "name": "Candies, Bandra",
+      "type": "cafe",
+      "location": "Bandra West café and bakery setting",
+      "visual_description": "A local breakfast-walk stop where potato chops and pan rolls illustrate the influence of Goan Catholic foodways in Bandra.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "desire": 0.85,
+        "love": 0.79,
+        "relief": 0.74,
+        "curiosity": 0.65
+      },
+      "keywords": [
+        "bandra_breakfast",
+        "goan_catholic_food",
+        "potato_chop",
+        "pan_roll",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "food_taj_mahal_tea_house",
+      "name": "Taj Mahal Tea House",
+      "type": "cafe",
+      "location": "Bandra West",
+      "visual_description": "A dedicated sit-down tea room in Bandra. Tea selection and table service give it a different street presence from a tapri.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.86,
+        "joy": 0.82,
+        "curiosity": 0.73,
+        "love": 0.64
+      },
+      "keywords": [
+        "tea_house",
+        "tea_service",
+        "bandra_cafe",
+        "sit_down_tea",
+        "bandra_west"
+      ]
+    }
+  ]
+}

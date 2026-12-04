@@ -1,0 +1,861 @@
+{
+  "meta": {
+    "version": "2.0",
+    "city": "mumbai",
+    "category": "people_and_commerce",
+    "total": 34,
+    "format": "goemotions_sparse"
+  },
+  "entries": [
+    {
+      "id": "people_dabbawala",
+      "name": "Dabbawala (Tiffin Carrier)",
+      "location": "Suburban station approaches and office destinations",
+      "visual_description": "Carriers sort marked tiffins into batches for transfers and lunch delivery. Cases, bicycles and station-side sorting are different parts of the route.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.96,
+        "evening": 0.76,
+        "night": 0.4
+      },
+      "emotions": {
+        "admiration": 0.97,
+        "pride": 0.88,
+        "curiosity": 0.82,
+        "caring": 0.7
+      },
+      "keywords": [
+        "tiffin_delivery",
+        "dabba",
+        "batch_sorting",
+        "home_cooked_lunch",
+        "last_mile",
+        "bicycle",
+        "churchgate",
+        "dadar_west",
+        "fort"
+      ]
+    },
+    {
+      "id": "people_dhobi_ghat_washerman",
+      "name": "Dhobi Ghat Laundry Workers",
+      "location": "Mahalaxmi Dhobi Ghat",
+      "visual_description": "Workers wash, sort and dry textiles in a system of wash pens and drying space. The site is a workplace with many tasks and roles.",
+      "time_of_day": {
+        "morning": 0.95,
+        "afternoon": 0.53,
+        "evening": 0.45,
+        "night": 0.08
+      },
+      "emotions": {
+        "admiration": 0.88,
+        "curiosity": 0.81,
+        "caring": 0.76
+      },
+      "keywords": [
+        "open_air_laundry",
+        "wash_pens",
+        "drying_lines",
+        "linen_sorting",
+        "dhobi",
+        "mahalaxmi"
+      ]
+    },
+    {
+      "id": "people_koli_fisherwoman",
+      "name": "Koli Fish Sellers",
+      "location": "Sassoon Dock and fishing neighbourhood markets",
+      "visual_description": "Fish vendors sort the catch and sell by basket, tray or weight. Their work links landing places with neighbourhood markets and households.",
+      "time_of_day": {
+        "morning": 0.95,
+        "afternoon": 0.53,
+        "evening": 0.45,
+        "night": 0.08
+      },
+      "emotions": {
+        "admiration": 0.9,
+        "curiosity": 0.82,
+        "pride": 0.78,
+        "caring": 0.73
+      },
+      "keywords": [
+        "koli_fisherfolk",
+        "working_waterfront",
+        "fish_vendor",
+        "catch_sorting",
+        "basket_trade",
+        "colaba",
+        "versova"
+      ]
+    },
+    {
+      "id": "people_ear_cleaner",
+      "name": "Kaan Saaf Wala (Street Ear Cleaner)",
+      "location": "Historically recorded in South Mumbai street settings",
+      "visual_description": "A historic street service represented by a worker carrying a portable kit. Present-day availability is unconfirmed.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.88,
+        "surprise": 0.73,
+        "caring": 0.58
+      },
+      "keywords": [
+        "street_trade",
+        "portable_kit",
+        "historical_occupation",
+        "footpath_work",
+        "fort",
+        "churchgate"
+      ]
+    },
+    {
+      "id": "people_flute_seller",
+      "name": "Bansuri Seller",
+      "location": "Mumbai public spaces and streets",
+      "visual_description": "A portable display of bamboo flutes combines street vending with short demonstrations. No fixed operating location is assigned.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "curiosity": 0.84,
+        "joy": 0.72,
+        "admiration": 0.68
+      },
+      "keywords": [
+        "bamboo_flute",
+        "pedestrian_vending",
+        "portable_display",
+        "street_music"
+      ]
+    },
+    {
+      "id": "people_roadside_barber",
+      "name": "Footpath Barber",
+      "location": "Mumbai market and station neighbourhoods",
+      "visual_description": "A chair, a mirror and a small set of tools can form a roadside haircut stand. The location and availability vary.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.83,
+        "admiration": 0.7,
+        "caring": 0.63
+      },
+      "keywords": [
+        "footpath_work",
+        "portable_mirror",
+        "street_barber",
+        "informal_service"
+      ]
+    },
+    {
+      "id": "people_head_massager",
+      "name": "Malishwala (Street Head Massager)",
+      "location": "Legacy observations around Mumbai public spaces",
+      "visual_description": "A mobile street service represented by its vendor and minimal equipment. Individual locations and current availability remain unverified.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.82,
+        "relief": 0.7,
+        "caring": 0.55
+      },
+      "keywords": [
+        "malishwala",
+        "street_trade",
+        "portable_service",
+        "public_space",
+        "girgaon",
+        "juhu"
+      ]
+    },
+    {
+      "id": "people_knife_sharpener",
+      "name": "Mobile Knife and Scissors Sharpener",
+      "location": "Residential lanes across Mumbai",
+      "visual_description": "A travelling service uses a portable grinding setup and takes trades directly to customers in their lanes.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.87,
+        "admiration": 0.84,
+        "surprise": 0.64
+      },
+      "keywords": [
+        "grinding_wheel",
+        "tool_repair",
+        "mobile_trade",
+        "residential_lanes",
+        "girgaon",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "people_dabba_gola_wala",
+      "name": "Gola Vendor",
+      "location": "Seasonal carts around beaches and streets",
+      "visual_description": "The vendor shaves ice, packs it around a stick and pours syrup over the shape in front of the customer.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "joy": 0.9,
+        "amusement": 0.8,
+        "curiosity": 0.75
+      },
+      "keywords": [
+        "shaved_ice",
+        "street_cart",
+        "beach_vendor",
+        "syrup_bottles",
+        "girgaon",
+        "juhu"
+      ]
+    },
+    {
+      "id": "people_jadi_booti_seller",
+      "name": "Jadi-Booti Vendor",
+      "location": "Legacy street-trade context in Mumbai",
+      "visual_description": "A mobile street seller displays dried herbs and signs at a portable setup. Present-day locations remain unconfirmed.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.81,
+        "surprise": 0.58
+      },
+      "keywords": [
+        "mobile_vendor",
+        "dried_herbs",
+        "street_trade",
+        "portable_display"
+      ]
+    },
+    {
+      "id": "people_ratman_bmc",
+      "name": "Municipal Rat-Control Worker",
+      "location": "Municipal work sites across Mumbai",
+      "visual_description": "Municipal rat-control work is a civic sanitation role carried out at work sites across Mumbai.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "curiosity": 0.8,
+        "caring": 0.72,
+        "admiration": 0.62
+      },
+      "keywords": [
+        "municipal_crew",
+        "pest_control",
+        "night_shift",
+        "public_sanitation"
+      ]
+    },
+    {
+      "id": "people_lottery_wala",
+      "name": "Lottery Ticket Vendor",
+      "location": "Mumbai footpath and market trade contexts",
+      "visual_description": "Paper ticket displays and compact sidewalk stands form the visual reference. Local operating locations remain unverified.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.72,
+        "surprise": 0.55
+      },
+      "keywords": [
+        "ticket_display",
+        "footpath_work",
+        "portable_stand",
+        "street_trade"
+      ]
+    },
+    {
+      "id": "people_raddiwala",
+      "name": "Raddiwala (Scrap Collector)",
+      "location": "Mumbai housing and office districts",
+      "visual_description": "Collectors purchase or collect paper and other recyclable goods and transfer sorted material into the resale chain.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.85,
+        "caring": 0.79,
+        "curiosity": 0.77
+      },
+      "keywords": [
+        "scrap_collection",
+        "paper_bundles",
+        "material_sorting",
+        "recycling_chain",
+        "doorstep_service",
+        "dharavi"
+      ]
+    },
+    {
+      "id": "people_bse_trader",
+      "name": "Dalal Street Market Professionals",
+      "location": "Fort, around the Bombay Stock Exchange",
+      "visual_description": "Securities work and financial offices shape the Dalal Street setting. Digital trading is compatible with a street-level scene around the exchange building.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "curiosity": 0.82,
+        "excitement": 0.68,
+        "nervousness": 0.6
+      },
+      "keywords": [
+        "dalal_street",
+        "bombay_stock_exchange",
+        "financial_district",
+        "trading_screen",
+        "fort"
+      ]
+    },
+    {
+      "id": "people_bollywood_extra",
+      "name": "Film and Television Junior Artist",
+      "location": "Studio locations and sets, including Goregaon East",
+      "visual_description": "Background performers move through costume, waiting and takes on working sets. Set access and filming depend on the production.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "curiosity": 0.89,
+        "admiration": 0.8,
+        "caring": 0.67
+      },
+      "keywords": [
+        "junior_artist",
+        "background_performance",
+        "bollywood",
+        "film_set",
+        "on_set_waiting",
+        "goregaon_east",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "people_cycle_chai_wala",
+      "name": "Mobile Cycle Chai Vendor",
+      "location": "Legacy mobile routes in Mumbai commercial areas",
+      "visual_description": "A bicycle-based tea setup uses portable containers and cups to serve workers on the move. A fixed stand and operating schedule are unverified.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "relief": 0.84,
+        "curiosity": 0.8,
+        "love": 0.8
+      },
+      "keywords": [
+        "cutting_chai",
+        "mobile_vendor",
+        "tea_thermos",
+        "bicycle_vendor",
+        "office_tea_break",
+        "bandra_east",
+        "lower_parel"
+      ]
+    },
+    {
+      "id": "people_bone_setter",
+      "name": "Traditional Bone-Setter (Legacy Observation)",
+      "location": "Legacy street-trade material from central Mumbai",
+      "visual_description": "Small premises with signs and waiting areas provide an older street setting for this traditional service.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.75,
+        "caring": 0.7,
+        "nervousness": 0.59
+      },
+      "keywords": [
+        "traditional_practitioner",
+        "street_trade",
+        "waiting_area",
+        "legacy_occupation",
+        "bhendi_bazaar",
+        "dongri"
+      ]
+    },
+    {
+      "id": "people_death_shop_owner",
+      "name": "Funeral Supplies Shopkeeper",
+      "location": "Near funeral-service precincts in Mumbai",
+      "visual_description": "Small shops carry objects and supplies needed for funeral rites. The scene centres on quiet, practical work near a ritual precinct.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "caring": 0.87,
+        "sadness": 0.72,
+        "gratitude": 0.59
+      },
+      "keywords": [
+        "funeral_supplies",
+        "ritual_objects",
+        "neighbourhood_shop",
+        "bereavement_services",
+        "girgaon"
+      ]
+    },
+    {
+      "id": "people_corn_remover",
+      "name": "Footpath Corn Remover (Legacy Observation)",
+      "location": "Historic street-service context in Mumbai",
+      "visual_description": "A compact historical footpath service with portable equipment. A current operating location is unconfirmed.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.75,
+        "caring": 0.65,
+        "nervousness": 0.58
+      },
+      "keywords": [
+        "footpath_work",
+        "legacy_occupation",
+        "portable_service",
+        "street_trade"
+      ]
+    },
+    {
+      "id": "people_weight_wala",
+      "name": "Street Weighing-Scale Operator",
+      "location": "Legacy station-exit and public street scenes",
+      "visual_description": "An operator offers a small paid street service beside a freestanding weighing scale. Present-day availability is unconfirmed.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "curiosity": 0.81,
+        "amusement": 0.66,
+        "caring": 0.61
+      },
+      "keywords": [
+        "weighing_scale",
+        "station_exit",
+        "legacy_occupation",
+        "street_trade"
+      ]
+    },
+    {
+      "id": "people_textile_mill_worker",
+      "name": "Girangaon Textile Mill Workers",
+      "location": "Former mill neighbourhoods around Parel, Lalbaug and Worli",
+      "visual_description": "Oral histories trace labour, home life and organising through mill compounds and chawls. The record describes historical and intergenerational memory.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "pride": 0.9,
+        "admiration": 0.87,
+        "caring": 0.82,
+        "sadness": 0.7
+      },
+      "keywords": [
+        "girangaon",
+        "textile_mill",
+        "collective_bargaining",
+        "chawl_life",
+        "oral_history",
+        "1982_mill_strike",
+        "parel",
+        "lower_parel",
+        "lalbaug",
+        "worli"
+      ]
+    },
+    {
+      "id": "people_crawford_market_vendor",
+      "name": "Crawford Market Vendor",
+      "location": "Mahatma Jyotiba Phule Mandai, Fort",
+      "visual_description": "Crates, shop counters and loading points shape the work of produce vendors in and around the market.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.82,
+        "evening": 0.55,
+        "night": 0.13
+      },
+      "emotions": {
+        "curiosity": 0.85,
+        "admiration": 0.74,
+        "caring": 0.64
+      },
+      "keywords": [
+        "produce_vendor",
+        "wholesale",
+        "crate_loading",
+        "covered_market",
+        "fort",
+        "masjid_bunder"
+      ]
+    },
+    {
+      "id": "people_dharavi_recycler",
+      "name": "Dharavi Recycling Workers",
+      "location": "Dharavi workshop clusters",
+      "visual_description": "Workshops sort, grade and process reusable materials. The skills of the workers and movement between workshops define the scene.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.92,
+        "curiosity": 0.85,
+        "caring": 0.84
+      },
+      "keywords": [
+        "material_recovery",
+        "scrap_sorting",
+        "plastic_recycling",
+        "workshop_clusters",
+        "circular_economy",
+        "dharavi"
+      ]
+    },
+    {
+      "id": "people_fisherman_worli",
+      "name": "Worli Koliwada Fishing Workers",
+      "location": "Worli Koliwada",
+      "visual_description": "Boats, nets and catch-handling infrastructure bring fishing work into the shoreline lanes. Timing depends on tide, season and trip.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "admiration": 0.89,
+        "pride": 0.82,
+        "caring": 0.8
+      },
+      "keywords": [
+        "koli_fisherfolk",
+        "fishing_nets",
+        "net_mending",
+        "koliwada",
+        "seasonal_fishing",
+        "worli",
+        "worli_koliwada"
+      ]
+    },
+    {
+      "id": "people_papad_wadi_women",
+      "name": "Lijjat Papad Cooperative Workers",
+      "location": "Mumbai branch and cooperative context",
+      "visual_description": "Lijjat began as a women’s collective in Mumbai. Papad preparation and coordination are work scenes grounded in the group’s own institutional history.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.93,
+        "pride": 0.89,
+        "caring": 0.85
+      },
+      "keywords": [
+        "lijjat",
+        "womens_cooperative",
+        "papad_rolling",
+        "home_based_work",
+        "food_enterprise",
+        "girgaon"
+      ]
+    },
+    {
+      "id": "people_chawl_resident",
+      "name": "BDD Chawl Residents and Girangaon Memory",
+      "location": "BDD precincts including Worli and Lower Parel",
+      "visual_description": "Shared corridors and close-set rooms are part of chawl architecture. Resident accounts and redevelopment shape present-day meaning of the precincts.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "caring": 0.88,
+        "love": 0.84,
+        "pride": 0.77,
+        "sadness": 0.55
+      },
+      "keywords": [
+        "bdd_chawl",
+        "shared_corridor",
+        "chawl_life",
+        "redevelopment",
+        "girangaon",
+        "worli",
+        "lower_parel"
+      ]
+    },
+    {
+      "id": "people_autowala_kaali_peeli",
+      "name": "Taxi and Auto-Rickshaw Drivers",
+      "location": "Ranks and suburban pickups across Mumbai",
+      "visual_description": "Queueing, pickups and short feeder journeys give street transport workers distinctive station-side roles. Taxi and auto service contexts vary by zone.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "admiration": 0.78,
+        "curiosity": 0.74,
+        "relief": 0.68
+      },
+      "keywords": [
+        "taxi_rank",
+        "auto_rickshaw",
+        "kaali_peeli",
+        "station_pickup",
+        "last_mile",
+        "fort",
+        "andheri_west",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "people_mumbai_sandwich_wala",
+      "name": "Street Sandwich Vendor",
+      "location": "Market and commuter streets across Mumbai",
+      "visual_description": "A compact counter holds stacks of sliced bread, chutney and pre-cut vegetables. Some vendors toast orders in view of the customer.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.87,
+        "joy": 0.83,
+        "curiosity": 0.75
+      },
+      "keywords": [
+        "sandwich_counter",
+        "green_chutney",
+        "grilled_toast",
+        "station_snack"
+      ]
+    },
+    {
+      "id": "people_dadar_garland_makers",
+      "name": "Dadar Flower and Garland Vendors",
+      "location": "Dadar West station-side market",
+      "visual_description": "Workers thread flowers into garlands and sort loose blooms into baskets, with demand changing around ritual and festival dates.",
+      "time_of_day": {
+        "morning": 0.95,
+        "afternoon": 0.53,
+        "evening": 0.45,
+        "night": 0.08
+      },
+      "emotions": {
+        "admiration": 0.86,
+        "curiosity": 0.8,
+        "joy": 0.77
+      },
+      "keywords": [
+        "dadar_flower_market",
+        "garland_threading",
+        "marigold",
+        "flower_wholesale",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "people_pottery_workers",
+      "name": "Kumbharwada Potters",
+      "location": "Dharavi",
+      "visual_description": "Potters shape, dry and fire earthen objects in workshops near residential lanes. The work varies by vessel, season and orders.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.94,
+        "curiosity": 0.88,
+        "pride": 0.79
+      },
+      "keywords": [
+        "potters_wheel",
+        "terracotta",
+        "kiln_firing",
+        "hand_thrown_pots",
+        "kumbharwada",
+        "dharavi"
+      ]
+    },
+    {
+      "id": "people_iftar_grill_workers",
+      "name": "Ramadan Grill and Sweet Counter Workers",
+      "location": "Bhendi Bazaar and Mohammed Ali Road",
+      "visual_description": "Crew members prepare skewers, fill orders and staff sweets counters during the evening iftar trade. Oven, grill and counter work overlap.",
+      "time_of_day": {
+        "morning": 0.43,
+        "afternoon": 0.6,
+        "evening": 0.96,
+        "night": 0.86
+      },
+      "emotions": {
+        "admiration": 0.84,
+        "excitement": 0.82,
+        "curiosity": 0.81
+      },
+      "keywords": [
+        "iftar_trade",
+        "street_grill",
+        "sweet_counter",
+        "food_service",
+        "memonwada",
+        "bhendi_bazaar",
+        "masjid_bunder"
+      ]
+    },
+    {
+      "id": "people_shore_naturalists",
+      "name": "Mumbai Shore-Walk Naturalists",
+      "location": "Mumbai’s intertidal shores and observation sites",
+      "visual_description": "Local volunteers document marine life and share observations through shoreline walks and citizen-science records.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "admiration": 0.93,
+        "caring": 0.91,
+        "curiosity": 0.9
+      },
+      "keywords": [
+        "citizen_science",
+        "shore_walk",
+        "intertidal_survey",
+        "biodiversity_record",
+        "bandra_west",
+        "worli",
+        "juhu"
+      ]
+    },
+    {
+      "id": "people_versova_cleanup_volunteers",
+      "name": "Versova Beach Cleanup Volunteers",
+      "location": "Versova Beach",
+      "visual_description": "Volunteers collect and sort litter on organised beach cleanups. The physical work reconnects the shore scene with the city’s waste routes.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "caring": 0.96,
+        "admiration": 0.89,
+        "optimism": 0.84
+      },
+      "keywords": [
+        "coastal_cleanup",
+        "plastic_waste",
+        "volunteer_collective",
+        "beach_stewardship",
+        "versova"
+      ]
+    },
+    {
+      "id": "people_irani_cafe_staff",
+      "name": "Irani Café and Bakery Staff",
+      "location": "Fort, Marine Lines and Matunga café precincts",
+      "visual_description": "Servers and bakery workers manage breakfast rounds, tea service and takeaway counters across café rooms.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "admiration": 0.83,
+        "love": 0.81,
+        "curiosity": 0.76
+      },
+      "keywords": [
+        "irani_cafe",
+        "tea_service",
+        "bakery_staff",
+        "bun_maska",
+        "heritage_dining",
+        "fort",
+        "marine_lines",
+        "matunga_east"
+      ]
+    }
+  ]
+}

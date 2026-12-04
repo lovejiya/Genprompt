@@ -1,0 +1,854 @@
+{
+  "meta": {
+    "version": "2.0",
+    "city": "mumbai",
+    "category": "festivals",
+    "total": 33,
+    "format": "goemotions_sparse"
+  },
+  "entries": [
+    {
+      "id": "fest_ganpati_sthapana",
+      "name": "Ganpati Sthapana (Installation Day)",
+      "location": "Homes and public pandals across Mumbai",
+      "visual_description": "Households and mandals install Ganpati idols. Carrying cloth, garlands, lamps, dhol-tasha and modak give the arrivals distinct cues. The time varies by household and organiser.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "joy": 0.9,
+        "excitement": 0.85,
+        "gratitude": 0.85,
+        "love": 0.8
+      },
+      "keywords": [
+        "ganesh_chaturthi",
+        "ganpati_sthapana",
+        "mandal",
+        "garlands",
+        "modak",
+        "dhol_tasha",
+        "lalbaug"
+      ]
+    },
+    {
+      "id": "fest_ganpati_pandal_hopping",
+      "name": "Ganpati Pandal Hopping",
+      "location": "Lalbaug, Chinchpokli, King’s Circle and other mandals",
+      "visual_description": "Temporary pandals, queue railings, decorated streets and locally run mandals connect a series of neighbourhood visits during Ganeshotsav.",
+      "time_of_day": {
+        "morning": 0.43,
+        "afternoon": 0.6,
+        "evening": 0.96,
+        "night": 0.86
+      },
+      "emotions": {
+        "excitement": 0.93,
+        "joy": 0.87,
+        "admiration": 0.84
+      },
+      "keywords": [
+        "ganesh_chaturthi",
+        "pandal_hopping",
+        "lalbaugcha_raja",
+        "ganesh_galli",
+        "mandal",
+        "lalbaug",
+        "chinchpokli",
+        "matunga_east",
+        "andheri_west"
+      ]
+    },
+    {
+      "id": "fest_ganpati_visarjan",
+      "name": "Ganpati Visarjan (Immersion Day)",
+      "location": "Girgaon Chowpatty and designated immersion sites across Mumbai",
+      "visual_description": "Idols travel from mandals toward immersion sites with drums and large route-side gatherings. Processions can stretch beyond the calendar day.",
+      "time_of_day": {
+        "morning": 0.43,
+        "afternoon": 0.6,
+        "evening": 0.96,
+        "night": 0.86
+      },
+      "emotions": {
+        "excitement": 0.9,
+        "love": 0.85,
+        "pride": 0.8,
+        "sadness": 0.55
+      },
+      "keywords": [
+        "ganesh_immersion",
+        "anant_chaturdashi",
+        "lalbaugcha_raja",
+        "dhol_tasha",
+        "procession_route",
+        "girgaon",
+        "lalbaug",
+        "juhu",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "fest_navratri_dandiya",
+      "name": "Navratri Dandiya Raas & Garba",
+      "location": "Programmed grounds and society events in Mumbai",
+      "visual_description": "Garba circles and paired dandiya steps fill society grounds or ticketed halls. Music, costume and venue programming shape the scene.",
+      "time_of_day": {
+        "morning": 0.19,
+        "afternoon": 0.62,
+        "evening": 0.95,
+        "night": 0.82
+      },
+      "emotions": {
+        "excitement": 0.92,
+        "joy": 0.9,
+        "admiration": 0.75
+      },
+      "keywords": [
+        "garba",
+        "dandiya_raas",
+        "navratri",
+        "circle_dance",
+        "folk_costume",
+        "worli",
+        "goregaon_east",
+        "borivali_west",
+        "ghatkopar_east"
+      ]
+    },
+    {
+      "id": "fest_diwali_lakshmi_puja",
+      "name": "Diwali Lakshmi Puja Night",
+      "location": "Homes and trading streets across Mumbai",
+      "visual_description": "Lamps, rangoli and offerings mark Lakshmi Puja in households and businesses. Sounds and air conditions vary across streets and years.",
+      "time_of_day": {
+        "morning": 0.43,
+        "afternoon": 0.6,
+        "evening": 0.96,
+        "night": 0.86
+      },
+      "emotions": {
+        "joy": 0.85,
+        "gratitude": 0.83,
+        "love": 0.8
+      },
+      "keywords": [
+        "diwali",
+        "lakshmi_puja",
+        "diyas",
+        "rangoli",
+        "faral",
+        "bhuleshwar",
+        "fort"
+      ]
+    },
+    {
+      "id": "fest_diwali_padwa",
+      "name": "Diwali Padwa (Bali Pratipada)",
+      "location": "Maharashtrian homes and markets across Mumbai",
+      "visual_description": "A Diwali observance also known as Bali Pratipada, with family visits and festive food. Public programming varies by year.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "love": 0.85,
+        "gratitude": 0.8,
+        "joy": 0.8
+      },
+      "keywords": [
+        "bali_pratipada",
+        "diwali",
+        "faral",
+        "family_visit",
+        "dadar_west",
+        "girgaon"
+      ]
+    },
+    {
+      "id": "fest_holi_rang_panchami",
+      "name": "Holi and Rang Panchami",
+      "location": "Housing compounds and neighbourhood venues across Mumbai",
+      "visual_description": "Holi bonfires and colour play mark separate moments, and the timing of Rang Panchami observance varies by community. Powder and water give public celebrations their visual signature.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "joy": 0.9,
+        "amusement": 0.85,
+        "excitement": 0.8
+      },
+      "keywords": [
+        "holi",
+        "holika_dahan",
+        "dhulivandan",
+        "rang_panchami",
+        "gulal"
+      ]
+    },
+    {
+      "id": "fest_eid_ul_fitr",
+      "name": "Eid ul-Fitr",
+      "location": "Community venues and prayer spaces across Mumbai",
+      "visual_description": "Shared meals, greetings and congregational prayers mark Eid at the end of Ramadan. The date depends on moon sighting and local announcements.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "gratitude": 0.9,
+        "joy": 0.86,
+        "love": 0.82
+      },
+      "keywords": [
+        "eid",
+        "moon_sighting",
+        "congregational_prayer",
+        "shared_meal",
+        "seviyan",
+        "bhendi_bazaar",
+        "dongri",
+        "mahim"
+      ]
+    },
+    {
+      "id": "fest_ramadan_nights",
+      "name": "Ramadan Nights at Mohammed Ali Road",
+      "location": "Mohammed Ali Road and Bohri Mohalla",
+      "visual_description": "After sunset, Ramadan food streets draw people to grills, sweets counters and chilled drink stalls. This is a seasonal streetscape with distinct meal timing.",
+      "time_of_day": {
+        "morning": 0.43,
+        "afternoon": 0.6,
+        "evening": 0.96,
+        "night": 0.86
+      },
+      "emotions": {
+        "excitement": 0.9,
+        "desire": 0.87,
+        "curiosity": 0.85
+      },
+      "keywords": [
+        "ramadan_iftar",
+        "bohri_mohalla",
+        "minara_masjid",
+        "ramadan_mithai",
+        "charcoal_grill",
+        "bhendi_bazaar",
+        "masjid_bunder",
+        "dongri"
+      ]
+    },
+    {
+      "id": "fest_christmas_bandra",
+      "name": "Christmas in Bandra",
+      "location": "Bandra West lanes and churches, with a separate Orlem cluster in Malad",
+      "visual_description": "Stars, cribs and church service schedules give Christmas a strong neighbourhood presence in Bandra and Orlem.",
+      "time_of_day": {
+        "morning": 0.43,
+        "afternoon": 0.6,
+        "evening": 0.96,
+        "night": 0.86
+      },
+      "emotions": {
+        "joy": 0.9,
+        "love": 0.86,
+        "gratitude": 0.78
+      },
+      "keywords": [
+        "christmas_star",
+        "nativity_crib",
+        "church_service",
+        "bandra_villages",
+        "orlem",
+        "bandra_west",
+        "malad_west"
+      ]
+    },
+    {
+      "id": "fest_dahi_handi",
+      "name": "Dahi Handi (Govinda Festival / Janmashtami)",
+      "location": "Organised events in Mumbai, including Worli and Dadar",
+      "visual_description": "Govinda teams form human pyramids beneath suspended pots at scheduled Janmashtami-linked events. Ground-level crowds and drums shape the arena.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "excitement": 0.95,
+        "joy": 0.85,
+        "admiration": 0.82
+      },
+      "keywords": [
+        "govinda_pathak",
+        "human_pyramid",
+        "janmashtami",
+        "suspended_handi",
+        "worli",
+        "dadar_west",
+        "ghatkopar_east"
+      ]
+    },
+    {
+      "id": "fest_gudi_padwa",
+      "name": "Gudi Padwa (Marathi New Year)",
+      "location": "Girgaon, Dadar and households across Mumbai",
+      "visual_description": "A decorated gudi stands at doorways or windows for the Marathi New Year. Girgaon has a public procession tradition associated with the festival.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "pride": 0.9,
+        "joy": 0.86,
+        "gratitude": 0.8
+      },
+      "keywords": [
+        "marathi_new_year",
+        "gudi",
+        "shobha_yatra",
+        "neem",
+        "festival_dress",
+        "girgaon",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "fest_bandra_fair",
+      "name": "Bandra Fair (Mount Mary Fair)",
+      "location": "Around Mount Mary Basilica, Bandra West",
+      "visual_description": "Novena and feast gatherings bring candles, stalls and pedestrian movement to the slope below Mount Mary. Fair arrangements are set each year.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "joy": 0.86,
+        "gratitude": 0.85,
+        "curiosity": 0.8
+      },
+      "keywords": [
+        "mount_mary",
+        "marian_feast",
+        "novena",
+        "candle_stalls",
+        "bandra_hill",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "fest_narali_pournima",
+      "name": "Narali Pournima (Coconut Day)",
+      "location": "Worli and Versova Koliwadas and other fishing settlements",
+      "visual_description": "Coconut offerings at the seafront and decorated fishing boats connect Narali Purnima with the monsoon and the seasonal fishing cycle.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "gratitude": 0.9,
+        "pride": 0.85,
+        "joy": 0.82
+      },
+      "keywords": [
+        "narali_purnima",
+        "koliwada",
+        "coconut_offering",
+        "fishing_boats",
+        "sea_ritual",
+        "worli_koliwada",
+        "versova",
+        "madh"
+      ]
+    },
+    {
+      "id": "fest_mahaparinirvan_diwas",
+      "name": "Mahaparinirvan Diwas (Ambedkar Death Anniversary)",
+      "location": "Chaityabhoomi and Shivaji Park, Dadar West",
+      "visual_description": "Visitors gather at Ambedkar’s memorial around 6 December. Temporary reception, civic support and book or community stalls shape the surrounding precinct.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "gratitude": 0.93,
+        "pride": 0.87,
+        "sadness": 0.63
+      },
+      "keywords": [
+        "ambedkar_memorial",
+        "chaityabhoomi",
+        "december_6",
+        "civic_remembrance",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "fest_ambedkar_jayanti",
+      "name": "Ambedkar Jayanti",
+      "location": "Chaityabhoomi and public venues across Mumbai",
+      "visual_description": "Public commemorations mark Ambedkar’s birth anniversary in April. Community banners and memorial visits are more relevant scene cues than a fixed route.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "pride": 0.92,
+        "gratitude": 0.87,
+        "admiration": 0.83
+      },
+      "keywords": [
+        "ambedkar_jayanti",
+        "april_14",
+        "chaityabhoomi",
+        "civic_commemoration",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "fest_maharashtra_day",
+      "name": "Maharashtra Day (Maharashtra Din)",
+      "location": "Shivaji Park and other civic venues",
+      "visual_description": "May Day marks the formation of Maharashtra. Civic ceremonies, flags and readings of regional history are recurring elements.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "pride": 0.93,
+        "admiration": 0.75,
+        "gratitude": 0.72
+      },
+      "keywords": [
+        "maharashtra_din",
+        "may_1",
+        "shivaji_park",
+        "state_formation",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "fest_durga_puja",
+      "name": "Durga Puja (Bengali Community)",
+      "location": "Organised pandals such as the Shivaji Park area and suburban venues",
+      "visual_description": "Durga Puja pandals become temporary gathering places for Mumbai’s Bengali associations. Drums, offerings, food and programme schedules frame the visit.",
+      "time_of_day": {
+        "morning": 0.43,
+        "afternoon": 0.6,
+        "evening": 0.96,
+        "night": 0.86
+      },
+      "emotions": {
+        "joy": 0.9,
+        "gratitude": 0.82,
+        "admiration": 0.8
+      },
+      "keywords": [
+        "durga_puja",
+        "bengali_associations",
+        "dhak",
+        "pandal",
+        "bhog",
+        "dadar_west",
+        "powai",
+        "andheri_west"
+      ]
+    },
+    {
+      "id": "fest_onam",
+      "name": "Onam (Malayali Community)",
+      "location": "Malayali associations, homes and restaurants in Mumbai",
+      "visual_description": "Flower designs and a banana-leaf sadya mark Onam gatherings. Mumbai activities depend on each association, household or restaurant.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "love": 0.9,
+        "joy": 0.85,
+        "gratitude": 0.78
+      },
+      "keywords": [
+        "onam",
+        "pookalam",
+        "sadya",
+        "banana_leaf",
+        "malayali_community",
+        "matunga_east",
+        "sion",
+        "chembur"
+      ]
+    },
+    {
+      "id": "fest_parsi_navroze",
+      "name": "Parsi Navroze observances",
+      "location": "Parsi homes and institutions across Mumbai",
+      "visual_description": "Parsi families and institutions mark Navroze with gatherings and meals. Use the relevant organiser’s calendar because communities observe different New Year calendars.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "love": 0.88,
+        "gratitude": 0.85,
+        "pride": 0.8
+      },
+      "keywords": [
+        "navroze",
+        "parsi_calendar",
+        "parsi_community",
+        "family_meal",
+        "dadar_east",
+        "fort",
+        "colaba"
+      ]
+    },
+    {
+      "id": "fest_muharram",
+      "name": "Muharram Processions",
+      "location": "Dongri, Bhendi Bazaar and designated routes",
+      "visual_description": "Muharram observances can include commemorative gatherings and processions. Tone, public route and programme depend on the community and current notices.",
+      "time_of_day": {
+        "morning": 0.43,
+        "afternoon": 0.6,
+        "evening": 0.96,
+        "night": 0.86
+      },
+      "emotions": {
+        "sadness": 0.85,
+        "grief": 0.75,
+        "admiration": 0.65
+      },
+      "keywords": [
+        "muharram",
+        "ashura",
+        "matam",
+        "commemorative_procession",
+        "dongri",
+        "bhendi_bazaar",
+        "masjid_bunder"
+      ]
+    },
+    {
+      "id": "fest_makarsankranti",
+      "name": "Makar Sankranti / Uttarayan (Kite Festival)",
+      "location": "Neighbourhoods and homes across Mumbai",
+      "visual_description": "Tilgul sweets and kite activity are seasonal cues around Makar Sankranti. Rooftop or open-ground activity varies across neighbourhoods.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "joy": 0.83,
+        "love": 0.81,
+        "amusement": 0.75
+      },
+      "keywords": [
+        "makar_sankranti",
+        "tilgul",
+        "kite_flying",
+        "seasonal_sweets"
+      ]
+    },
+    {
+      "id": "fest_republic_day_marine_drive",
+      "name": "Republic Day in Mumbai",
+      "location": "Mumbai civic grounds, schools and neighbourhoods",
+      "visual_description": "Flag ceremonies and school or public events mark 26 January. Public programme venues vary by year.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "pride": 0.92,
+        "gratitude": 0.8,
+        "admiration": 0.75
+      },
+      "keywords": [
+        "republic_day",
+        "january_26",
+        "flag_hoisting",
+        "civic_ceremony",
+        "dadar_west",
+        "nariman_point"
+      ]
+    },
+    {
+      "id": "fest_independence_day",
+      "name": "Independence Day",
+      "location": "Mantralaya and community venues across Mumbai",
+      "visual_description": "Flag hoisting and local programmes mark 15 August. Housing societies, schools and civic venues contribute different scales of gathering.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "pride": 0.94,
+        "gratitude": 0.83,
+        "joy": 0.75
+      },
+      "keywords": [
+        "independence_day",
+        "august_15",
+        "flag_hoisting",
+        "mantralaya",
+        "nariman_point"
+      ]
+    },
+    {
+      "id": "fest_kala_ghoda_arts",
+      "name": "Kala Ghoda Arts Festival",
+      "location": "Kala Ghoda and programmed Fort venues",
+      "visual_description": "Art installations, performances and walks use several streets and cultural venues. The organiser’s annual programme identifies the specific venues and schedule.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "curiosity": 0.92,
+        "admiration": 0.88,
+        "excitement": 0.87
+      },
+      "keywords": [
+        "kala_ghoda_arts_festival",
+        "public_art",
+        "festival_installation",
+        "heritage_walk",
+        "kala_ghoda",
+        "fort"
+      ]
+    },
+    {
+      "id": "fest_ganesh_jayanti",
+      "name": "Ganesh Jayanti (Maghi Ganpati)",
+      "location": "Ganesh temples and local mandals in Mumbai",
+      "visual_description": "Maghi Ganpati observances have a separate calendar from the larger Ganesh Chaturthi festival. Temple programmes determine the local scene.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "gratitude": 0.84,
+        "joy": 0.76,
+        "love": 0.75
+      },
+      "keywords": [
+        "ganesh_jayanti",
+        "maghi_ganpati",
+        "temple_programme",
+        "prabhadevi",
+        "girgaon"
+      ]
+    },
+    {
+      "id": "fest_pola",
+      "name": "Pola in Mumbai community settings",
+      "location": "Mumbai households or gatherings with rural Maharashtra connections",
+      "visual_description": "Pola honours working cattle in Maharashtra. Regular public gatherings in Mumbai are unconfirmed.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "gratitude": 0.8,
+        "pride": 0.75,
+        "caring": 0.74
+      },
+      "keywords": [
+        "pola",
+        "agrarian_calendar",
+        "maharashtrian_heritage",
+        "cattle_festival"
+      ]
+    },
+    {
+      "id": "fest_chhath_puja",
+      "name": "Chhath Puja (Bihari-UP Community)",
+      "location": "Juhu Beach and designated sites within Mumbai",
+      "visual_description": "Devotees gather at the water to offer prayers around sunset and sunrise. Juhu has an organiser and traffic arrangements for the 2026 observance.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "gratitude": 0.94,
+        "love": 0.86,
+        "admiration": 0.8
+      },
+      "keywords": [
+        "chhath",
+        "sandhya_arghya",
+        "usha_arghya",
+        "sun_offerings",
+        "waterfront_ritual",
+        "juhu_beach",
+        "juhu",
+        "powai"
+      ]
+    },
+    {
+      "id": "fest_mahim_urs",
+      "name": "Mahim Dargah Urs",
+      "location": "Mahim Dargah and nearby lanes",
+      "visual_description": "An annual shrine observance including ceremonial activity, congregation and a fair in the surrounding precinct. Festival dates are organiser-specific.",
+      "time_of_day": {
+        "morning": 0.43,
+        "afternoon": 0.6,
+        "evening": 0.96,
+        "night": 0.86
+      },
+      "emotions": {
+        "gratitude": 0.88,
+        "admiration": 0.8,
+        "curiosity": 0.8
+      },
+      "keywords": [
+        "urs",
+        "sufi_heritage",
+        "mahim_dargah",
+        "shrine_fair",
+        "mahim"
+      ]
+    },
+    {
+      "id": "fest_mumbai_queer_pride",
+      "name": "Mumbai Queer Pride Walk",
+      "location": "Organiser-announced route in Mumbai",
+      "visual_description": "A public march with placards and flags foregrounds Mumbai’s LGBTQIA+ organisations and communities. Use the organiser’s route and calendar for a given year.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "pride": 0.95,
+        "joy": 0.88,
+        "caring": 0.87
+      },
+      "keywords": [
+        "queer_pride",
+        "community_march",
+        "rainbow_flags",
+        "pride_calendar",
+        "public_assembly"
+      ]
+    },
+    {
+      "id": "fest_mumbai_marathon",
+      "name": "Tata Mumbai Marathon",
+      "location": "South Mumbai start areas and organiser-designated routes",
+      "visual_description": "Early runners and street-side supporters produce a distinctive public event across the route. Start times and road changes are edition-specific.",
+      "time_of_day": {
+        "morning": 0.95,
+        "afternoon": 0.53,
+        "evening": 0.45,
+        "night": 0.08
+      },
+      "emotions": {
+        "excitement": 0.95,
+        "pride": 0.9,
+        "admiration": 0.84
+      },
+      "keywords": [
+        "road_race",
+        "early_start",
+        "street_cheering",
+        "distance_running",
+        "mumbai_marathon",
+        "fort",
+        "nariman_point",
+        "worli"
+      ]
+    },
+    {
+      "id": "fest_ncpa_park",
+      "name": "NCPA@thePark",
+      "location": "Programmed outdoor venues across Mumbai",
+      "visual_description": "An outdoor performance series takes staged music and other programming to city parks. The season and venue calendar define each event.",
+      "time_of_day": {
+        "morning": 0.19,
+        "afternoon": 0.62,
+        "evening": 0.95,
+        "night": 0.82
+      },
+      "emotions": {
+        "joy": 0.88,
+        "admiration": 0.8,
+        "curiosity": 0.8
+      },
+      "keywords": [
+        "outdoor_concert",
+        "public_park",
+        "live_performance",
+        "neighbourhood_arts"
+      ]
+    },
+    {
+      "id": "fest_parsi_pateti",
+      "name": "Pateti in Mumbai",
+      "location": "Parsi community settings in Mumbai",
+      "visual_description": "A Parsi observance associated with repentance around the New Year calendar. Community calendars and institutional access determine how it is observed.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "gratitude": 0.8,
+        "love": 0.72,
+        "realization": 0.7
+      },
+      "keywords": [
+        "pateti",
+        "parsi_calendar",
+        "zoroastrian_heritage",
+        "community_observance",
+        "dadar_east",
+        "fort"
+      ]
+    }
+  ]
+}

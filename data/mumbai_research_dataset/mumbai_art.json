@@ -1,0 +1,854 @@
+{
+  "meta": {
+    "version": "2.0",
+    "city": "mumbai",
+    "category": "art_and_cultural_forms",
+    "total": 34,
+    "format": "goemotions_sparse"
+  },
+  "entries": [
+    {
+      "id": "art_lavani_performance",
+      "name": "Lavani Dance Performance",
+      "location": "Programmed Mumbai venues, including Marathi stages",
+      "visual_description": "Rhythmic footwork and expressive gesture are accompanied by percussion, with costume and musical interaction shaping the stage scene.",
+      "time_of_day": {
+        "morning": 0.19,
+        "afternoon": 0.62,
+        "evening": 0.95,
+        "night": 0.82
+      },
+      "emotions": {
+        "admiration": 0.94,
+        "excitement": 0.88,
+        "joy": 0.8
+      },
+      "keywords": [
+        "lavani",
+        "dholki",
+        "nauvari_sari",
+        "marathi_stage",
+        "expressive_gesture",
+        "dadar_west",
+        "prabhadevi"
+      ]
+    },
+    {
+      "id": "art_koli_dance",
+      "name": "Koli Dance in Mumbai Fishing Precincts",
+      "location": "Versova, Worli and programmed cultural events",
+      "visual_description": "Group movement can use rowing, net and boat gestures to evoke fishing life. Programmes and community settings shape the performance.",
+      "time_of_day": {
+        "morning": 0.19,
+        "afternoon": 0.62,
+        "evening": 0.95,
+        "night": 0.82
+      },
+      "emotions": {
+        "pride": 0.9,
+        "joy": 0.88,
+        "admiration": 0.86
+      },
+      "keywords": [
+        "koli_dance",
+        "koli_fisherfolk",
+        "movement_gesture",
+        "coastal_festival",
+        "folk_performance",
+        "versova",
+        "worli_koliwada"
+      ]
+    },
+    {
+      "id": "art_tamasha_folk_theatre",
+      "name": "Tamasha Folk Theatre",
+      "location": "Programmed folk stages and festivals in Mumbai",
+      "visual_description": "A Marathi performance tradition combining song, dance, music and comic or dramatic exchanges. The stage setting depends on the troupe.",
+      "time_of_day": {
+        "morning": 0.19,
+        "afternoon": 0.62,
+        "evening": 0.95,
+        "night": 0.82
+      },
+      "emotions": {
+        "amusement": 0.89,
+        "admiration": 0.87,
+        "excitement": 0.84
+      },
+      "keywords": [
+        "tamasha",
+        "dholki",
+        "marathi_folk_theatre",
+        "live_music",
+        "performance_troupe"
+      ]
+    },
+    {
+      "id": "art_powada_ballad",
+      "name": "Powada Ballad Performance",
+      "location": "Mumbai cultural stages and commemorations",
+      "visual_description": "A lead performer recounts a heroic narrative through emphatic sung recitation and percussion or chorus responses.",
+      "time_of_day": {
+        "morning": 0.19,
+        "afternoon": 0.62,
+        "evening": 0.95,
+        "night": 0.82
+      },
+      "emotions": {
+        "pride": 0.92,
+        "admiration": 0.91,
+        "excitement": 0.82
+      },
+      "keywords": [
+        "powada",
+        "shahir",
+        "heroic_ballad",
+        "marathi_music",
+        "oral_performance",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "art_prithvi_theatre",
+      "name": "Prithvi Theatre Productions",
+      "location": "Juhu",
+      "visual_description": "Small-stage drama, rehearsals, audiences and courtyard gathering are the cultural angle on this theatre site.",
+      "time_of_day": {
+        "morning": 0.19,
+        "afternoon": 0.62,
+        "evening": 0.95,
+        "night": 0.82
+      },
+      "emotions": {
+        "admiration": 0.88,
+        "curiosity": 0.88,
+        "joy": 0.78
+      },
+      "keywords": [
+        "intimate_theatre",
+        "stagecraft",
+        "live_drama",
+        "prithvi_programme",
+        "juhu"
+      ]
+    },
+    {
+      "id": "art_ncpa_nariman_point",
+      "name": "NCPA Performance Programme",
+      "location": "Nariman Point",
+      "visual_description": "Concerts and plays occur across several halls on an event schedule. Programming includes multiple performance traditions.",
+      "time_of_day": {
+        "morning": 0.19,
+        "afternoon": 0.62,
+        "evening": 0.95,
+        "night": 0.82
+      },
+      "emotions": {
+        "admiration": 0.93,
+        "curiosity": 0.9,
+        "excitement": 0.81
+      },
+      "keywords": [
+        "ncpa",
+        "concert_programme",
+        "recital",
+        "performance_hall",
+        "live_music",
+        "nariman_point"
+      ]
+    },
+    {
+      "id": "art_marathi_theatre_girgaon",
+      "name": "Marathi Theatre Across Girgaon and Mumbai",
+      "location": "Girgaon heritage and stages including Dadar and Prabhadevi",
+      "visual_description": "Marathi natak links Girgaon’s cultural history with programmed stages elsewhere in Mumbai. Theatre posters and public foyers frame the audience scene.",
+      "time_of_day": {
+        "morning": 0.19,
+        "afternoon": 0.62,
+        "evening": 0.95,
+        "night": 0.82
+      },
+      "emotions": {
+        "admiration": 0.89,
+        "pride": 0.88,
+        "curiosity": 0.83
+      },
+      "keywords": [
+        "marathi_natak",
+        "playbill",
+        "proscenium",
+        "marathi_stage",
+        "venue_programme",
+        "girgaon",
+        "dadar_west",
+        "prabhadevi"
+      ]
+    },
+    {
+      "id": "art_kala_ghoda_festival",
+      "name": "Art and Performance at Kala Ghoda Arts Festival",
+      "location": "Kala Ghoda, Fort",
+      "visual_description": "Installations, workshops and performances use civic and cultural precincts on the organiser’s programme. This entry represents the art formats.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "curiosity": 0.95,
+        "admiration": 0.9,
+        "excitement": 0.89
+      },
+      "keywords": [
+        "public_installation",
+        "kala_ghoda_arts_festival",
+        "arts_workshop",
+        "pop_up_performance",
+        "kala_ghoda",
+        "fort"
+      ]
+    },
+    {
+      "id": "art_jehangir_gallery",
+      "name": "Exhibitions at Jehangir Art Gallery",
+      "location": "Kala Ghoda, Fort",
+      "visual_description": "The rotating exhibition programme makes gallery lighting, hanging works and audience movement useful cues for visual-art scenes.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "curiosity": 0.92,
+        "admiration": 0.89
+      },
+      "keywords": [
+        "gallery_exhibition",
+        "visual_art",
+        "kala_ghoda",
+        "art_viewing",
+        "rotating_programme",
+        "fort"
+      ]
+    },
+    {
+      "id": "art_sassoon_dock_st_art",
+      "name": "Sassoon Dock Art Project (Archival)",
+      "location": "Sassoon Dock, Colaba",
+      "visual_description": "Temporary public-art exhibitions used the working dock as a backdrop for site-specific installations.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.92,
+        "admiration": 0.87,
+        "surprise": 0.79
+      },
+      "keywords": [
+        "sassoon_dock",
+        "st_art_india",
+        "site_specific_art",
+        "working_dock",
+        "archival_exhibition",
+        "colaba"
+      ]
+    },
+    {
+      "id": "art_bandra_street_murals",
+      "name": "Bandra Street Art & Chapel Road Murals",
+      "location": "Chapel Road and Ranwar lanes, Bandra West",
+      "visual_description": "Street murals appear amid homes, compound walls and shopfronts. Individual works can change while the mural-walk route retains its local context.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.91,
+        "admiration": 0.87,
+        "surprise": 0.76
+      },
+      "keywords": [
+        "murals",
+        "chapel_road",
+        "ranwar",
+        "public_art",
+        "painted_walls",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "art_warli_painting",
+      "name": "Warli Art in Mumbai Exhibitions",
+      "location": "Museums, galleries and community programmes in Mumbai",
+      "visual_description": "Mumbai exhibitions present Warli work from Maharashtra’s Adivasi communities. Motifs often use geometric figures and scenes of shared activity.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "admiration": 0.94,
+        "curiosity": 0.91,
+        "pride": 0.82
+      },
+      "keywords": [
+        "warli_painting",
+        "adivasi_art",
+        "geometric_figures",
+        "tribal_art",
+        "exhibition",
+        "kala_ghoda"
+      ]
+    },
+    {
+      "id": "art_dharavi_pottery",
+      "name": "Dharavi Kumbharwada Pottery",
+      "location": "Dharavi",
+      "visual_description": "Hand-shaped and wheel-thrown earthenware passes from forming to drying and firing within the pottery neighbourhood.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.94,
+        "curiosity": 0.92,
+        "pride": 0.79
+      },
+      "keywords": [
+        "kumbharwada",
+        "terracotta",
+        "potters_wheel",
+        "clay_vessels",
+        "kiln_firing",
+        "dharavi"
+      ]
+    },
+    {
+      "id": "art_dharavi_leather",
+      "name": "Dharavi Leather Workshop",
+      "location": "Dharavi workshop precincts",
+      "visual_description": "Leather work uses cutting, stitching and finishing in small workshops within Dharavi’s mixed production economy.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.88,
+        "curiosity": 0.85,
+        "caring": 0.76
+      },
+      "keywords": [
+        "leather_work",
+        "hand_stitching",
+        "small_workshop",
+        "material_craft",
+        "dharavi"
+      ]
+    },
+    {
+      "id": "art_ganpati_idol_making",
+      "name": "Ganpati Idol Workshops in Mumbai",
+      "location": "Lalbaug and other Mumbai workshop clusters",
+      "visual_description": "Figures move from forming to painting and staging before Ganesh installation. Workshop scenes include tools, pigments and idols waiting to be carried out.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.95,
+        "pride": 0.88,
+        "curiosity": 0.86
+      },
+      "keywords": [
+        "ganpati_idol",
+        "festival_craft",
+        "idol_painting",
+        "workshop",
+        "ganesh_chaturthi",
+        "lalbaug",
+        "parel"
+      ]
+    },
+    {
+      "id": "art_qawwali_haji_ali",
+      "name": "Qawwali in Mumbai Dargah Settings",
+      "location": "Legacy Haji Ali association and programme-specific Mumbai dargah events",
+      "visual_description": "A qawwali ensemble can use lead and response singing, handclaps and percussion. An ongoing Haji Ali performance schedule is unverified.",
+      "time_of_day": {
+        "morning": 0.19,
+        "afternoon": 0.62,
+        "evening": 0.95,
+        "night": 0.82
+      },
+      "emotions": {
+        "admiration": 0.91,
+        "curiosity": 0.87,
+        "gratitude": 0.76
+      },
+      "keywords": [
+        "qawwali",
+        "sufi_music",
+        "call_and_response",
+        "harmonium",
+        "devotional_performance",
+        "haji_ali",
+        "mahim"
+      ]
+    },
+    {
+      "id": "art_bollywood_studio_tour",
+      "name": "Film City Studio Production and Tours",
+      "location": "Dadasaheb Phalke Chitranagari, Goregaon East",
+      "visual_description": "Stages, built sets and access roads support film and television production. Individual tours and sets depend on the operator and production schedule.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "curiosity": 0.95,
+        "excitement": 0.88,
+        "admiration": 0.87
+      },
+      "keywords": [
+        "film_city",
+        "bollywood",
+        "studio_stage",
+        "set_building",
+        "production_tour",
+        "goregaon_east"
+      ]
+    },
+    {
+      "id": "art_chor_bazaar_antiques",
+      "name": "Chor Bazaar Antiques and Salvage",
+      "location": "Mutton Street, Bhendi Bazaar",
+      "visual_description": "Collectibles, signs, metalware and old fittings circulate through repair and resale. Objects retain traces of previous Mumbai interiors and workshops.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.82,
+        "evening": 0.55,
+        "night": 0.13
+      },
+      "emotions": {
+        "curiosity": 0.94,
+        "admiration": 0.84,
+        "surprise": 0.77
+      },
+      "keywords": [
+        "antiques",
+        "architectural_salvage",
+        "repair_economy",
+        "collectibles",
+        "mutton_street",
+        "bhendi_bazaar"
+      ]
+    },
+    {
+      "id": "art_dindi_warkari",
+      "name": "Warkari Dindi in Mumbai Context",
+      "location": "Community gatherings and occasional public routes in Mumbai",
+      "visual_description": "Group movement, devotional singing and hand cymbals shape a Warkari gathering. A regular Mumbai route is unconfirmed.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "gratitude": 0.9,
+        "admiration": 0.85,
+        "pride": 0.78
+      },
+      "keywords": [
+        "warkari",
+        "dindi",
+        "abhang",
+        "hand_cymbals",
+        "devotional_procession"
+      ]
+    },
+    {
+      "id": "art_mumbai_local_graffiti",
+      "name": "Art and Murals at Mumbai Rail Sites",
+      "location": "Mumbai stations with documented art programmes",
+      "visual_description": "Murals and temporary station artwork can occupy walls and other circulation spaces. Individual examples in the old record need location checks.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.85,
+        "admiration": 0.78,
+        "surprise": 0.75
+      },
+      "keywords": [
+        "station_mural",
+        "public_art",
+        "commuter_space",
+        "painted_wall"
+      ]
+    },
+    {
+      "id": "art_kathak_performance",
+      "name": "Kathak Recitals in Mumbai",
+      "location": "Booked stages and academy events in Mumbai",
+      "visual_description": "Footwork, turns, narrative gesture and live rhythmic accompaniment shape a classical recital. Specific lineups depend on the venue programme.",
+      "time_of_day": {
+        "morning": 0.19,
+        "afternoon": 0.62,
+        "evening": 0.95,
+        "night": 0.82
+      },
+      "emotions": {
+        "admiration": 0.94,
+        "curiosity": 0.86,
+        "joy": 0.78
+      },
+      "keywords": [
+        "kathak",
+        "ghungroo",
+        "footwork",
+        "classical_dance",
+        "recital",
+        "nariman_point"
+      ]
+    },
+    {
+      "id": "art_regal_cinema_art_deco",
+      "name": "Regal Cinema and Colaba Art Deco",
+      "location": "Regal Circle, Colaba",
+      "visual_description": "The cinema’s massing and streamlined detailing show how Art Deco appears on a building designed for a public film audience.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.93,
+        "curiosity": 0.9,
+        "pride": 0.78
+      },
+      "keywords": [
+        "art_deco",
+        "regal_cinema",
+        "heritage_cinema",
+        "street_facade",
+        "cinema_architecture",
+        "colaba"
+      ]
+    },
+    {
+      "id": "art_banganga_classical_festival",
+      "name": "Banganga Classical Music Festival (Archival)",
+      "location": "Banganga Tank, Walkeshwar",
+      "visual_description": "Classical performances historically used the tank’s stepped enclosure. A current festival calendar is unconfirmed.",
+      "time_of_day": {
+        "morning": 0.19,
+        "afternoon": 0.62,
+        "evening": 0.95,
+        "night": 0.82
+      },
+      "emotions": {
+        "admiration": 0.9,
+        "curiosity": 0.82,
+        "relief": 0.72
+      },
+      "keywords": [
+        "banganga_tank",
+        "classical_music",
+        "archival_festival",
+        "stepped_tank",
+        "walkeshwar",
+        "malabar_hill"
+      ]
+    },
+    {
+      "id": "art_kolhapuri_chappal",
+      "name": "Kolhapuri Chappals in Mumbai Trade",
+      "location": "Footwear workshops and markets in Mumbai",
+      "visual_description": "Handworked leather footwear appears in Mumbai’s retail and repair economy. Specific local producers of this style are unconfirmed.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.86,
+        "curiosity": 0.83,
+        "pride": 0.75
+      },
+      "keywords": [
+        "kolhapuri_chappal",
+        "leather_craft",
+        "footwear_trade",
+        "handwork",
+        "repair",
+        "dharavi",
+        "fort"
+      ]
+    },
+    {
+      "id": "art_mumbai_local_musicians",
+      "name": "Informal Musicians Around Mumbai Local Trains",
+      "location": "Legacy accounts across the suburban railway network",
+      "visual_description": "Mobile singers and musicians can appear around suburban rail travel. Their locations and schedules vary.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "curiosity": 0.87,
+        "admiration": 0.81,
+        "joy": 0.72
+      },
+      "keywords": [
+        "street_music",
+        "suburban_railway",
+        "informal_performance",
+        "commuter_encounter"
+      ]
+    },
+    {
+      "id": "art_worli_fishing_net_art",
+      "name": "Worli Waterfront Installations (Legacy Lead)",
+      "location": "Worli waterfront",
+      "visual_description": "Temporary waterfront installations can draw on fishing imagery. The presence of specific works is unconfirmed.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.84,
+        "admiration": 0.78
+      },
+      "keywords": [
+        "waterfront_art",
+        "fishing_net_imagery",
+        "temporary_installation",
+        "worli"
+      ]
+    },
+    {
+      "id": "art_bhau_daji_lad_museum",
+      "name": "Bhau Daji Lad Museum Collections",
+      "location": "Rani Baug, Byculla",
+      "visual_description": "Objects, models and decorative arts illustrate Mumbai’s everyday material, industrial and social history within a restored museum interior.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "curiosity": 0.95,
+        "admiration": 0.93,
+        "pride": 0.83
+      },
+      "keywords": [
+        "city_museum",
+        "decorative_arts",
+        "miniature_models",
+        "material_history",
+        "restored_interior",
+        "byculla"
+      ]
+    },
+    {
+      "id": "art_navrasa_dance_drama",
+      "name": "Navarasa in Mumbai Dance and Theatre",
+      "location": "Mumbai performance venues and event programmes",
+      "visual_description": "Contemporary and classical performances can use gesture and expression to evoke navarasa, the vocabulary of aesthetic moods. Venues vary by programme.",
+      "time_of_day": {
+        "morning": 0.19,
+        "afternoon": 0.62,
+        "evening": 0.95,
+        "night": 0.82
+      },
+      "emotions": {
+        "curiosity": 0.89,
+        "admiration": 0.86,
+        "realization": 0.74
+      },
+      "keywords": [
+        "navarasa",
+        "dance_drama",
+        "expressive_gesture",
+        "performance_aesthetics"
+      ]
+    },
+    {
+      "id": "art_rangoli_diwali",
+      "name": "Rangoli & Kolam Art — Festival Doorsteps",
+      "location": "Doorsteps and shared landings across Mumbai",
+      "visual_description": "Coloured powder or flowers create patterns beside lamps and entrances, with designs varying by household and community.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "admiration": 0.88,
+        "joy": 0.88,
+        "love": 0.81
+      },
+      "keywords": [
+        "rangoli",
+        "diwali",
+        "doorstep_art",
+        "coloured_powder",
+        "diyas",
+        "dadar_west",
+        "girgaon"
+      ]
+    },
+    {
+      "id": "art_csmvs_objects",
+      "name": "CSMVS Collections and Exhibitions",
+      "location": "Kala Ghoda, Fort",
+      "visual_description": "Sculpture, painting and decorative objects provide scene details for the museum’s galleries and changing exhibitions.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "curiosity": 0.96,
+        "admiration": 0.92,
+        "pride": 0.83
+      },
+      "keywords": [
+        "csmvs",
+        "sculpture",
+        "decorative_arts",
+        "curated_exhibition",
+        "museum_gallery",
+        "kala_ghoda",
+        "fort"
+      ]
+    },
+    {
+      "id": "art_fort_deco_walk",
+      "name": "Fort and Oval Maidan Design Walk",
+      "location": "Fort and Churchgate",
+      "visual_description": "A walk across the Oval precinct reveals differences in façade rhythm, materials and ornament between Gothic civic buildings and Art Deco apartment blocks.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.95,
+        "curiosity": 0.94,
+        "pride": 0.82
+      },
+      "keywords": [
+        "victorian_gothic",
+        "art_deco",
+        "oval_maidan",
+        "facade_geometry",
+        "heritage_walk",
+        "fort",
+        "churchgate"
+      ]
+    },
+    {
+      "id": "art_nmac_performance",
+      "name": "Nita Mukesh Ambani Cultural Centre Programme",
+      "location": "Bandra Kurla Complex, Bandra East",
+      "visual_description": "A large contemporary venue stages performing and visual arts. Galleries and attendance depend on the booked programme.",
+      "time_of_day": {
+        "morning": 0.19,
+        "afternoon": 0.62,
+        "evening": 0.95,
+        "night": 0.82
+      },
+      "emotions": {
+        "admiration": 0.91,
+        "curiosity": 0.88,
+        "excitement": 0.86
+      },
+      "keywords": [
+        "nmacc",
+        "bkc",
+        "contemporary_venue",
+        "multidisciplinary_arts",
+        "performance_programme",
+        "bandra_east"
+      ]
+    },
+    {
+      "id": "art_mumbai_2026",
+      "name": "ART MUMBAI 2026 (Documented Programme)",
+      "location": "Mumbai event programme",
+      "visual_description": "KNMA’s programme documents a presentation around women, nature and power at ART MUMBAI 2026. Treat the record as edition-specific.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "curiosity": 0.93,
+        "admiration": 0.9,
+        "caring": 0.76
+      },
+      "keywords": [
+        "art_mumbai",
+        "contemporary_art",
+        "2026_exhibition",
+        "knma",
+        "curatorial_programme"
+      ]
+    },
+    {
+      "id": "art_ncpa_open_air",
+      "name": "Open-air Performing Arts in Mumbai Parks",
+      "location": "NCPA@thePark and programmed city venues",
+      "visual_description": "Portable stages and public seating bring live performance into parks. The setting shifts with each venue and scheduled show.",
+      "time_of_day": {
+        "morning": 0.19,
+        "afternoon": 0.62,
+        "evening": 0.95,
+        "night": 0.82
+      },
+      "emotions": {
+        "joy": 0.89,
+        "admiration": 0.86,
+        "curiosity": 0.82
+      },
+      "keywords": [
+        "outdoor_stage",
+        "park_concert",
+        "live_music",
+        "public_performance"
+      ]
+    }
+  ]
+}

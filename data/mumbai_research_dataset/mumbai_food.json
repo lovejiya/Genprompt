@@ -1,0 +1,1747 @@
+{
+  "meta": {
+    "version": "2.0",
+    "city": "mumbai",
+    "category": "food",
+    "total": 66,
+    "format": "goemotions_sparse"
+  },
+  "entries": [
+    {
+      "id": "food_vada_pav_general",
+      "name": "Vada Pav",
+      "location": "Street stalls across Mumbai, including near stations and colleges",
+      "visual_description": "Spiced potato fritter tucked into pav, usually with dry garlic chutney or green chutney. Some stalls add fried crumbs or a green chilli.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.95,
+        "pride": 0.9,
+        "joy": 0.8
+      },
+      "keywords": [
+        "vada_pav",
+        "batata_vada",
+        "pav_roll",
+        "dry_garlic_chutney",
+        "green_chilli",
+        "commuter_snack",
+        "budget_street_food",
+        "prabhadevi",
+        "fort",
+        "byculla",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "food_pav_bhaji",
+      "name": "Pav Bhaji",
+      "location": "Street counters and cafés across Mumbai",
+      "visual_description": "Spiced crushed vegetables mashed on a tawa, served with butter-toasted pav, raw onion and lemon.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.95,
+        "joy": 0.85,
+        "pride": 0.75
+      },
+      "keywords": [
+        "pav_bhaji",
+        "tawa_bhaji",
+        "buttered_pav",
+        "vegetable_mash",
+        "chopped_onion",
+        "lemon_wedge",
+        "vegetarian_street_food",
+        "tardeo",
+        "ghatkopar_east",
+        "girgaon",
+        "juhu"
+      ]
+    },
+    {
+      "id": "food_bhel_puri_chowpatty",
+      "name": "Bhel Puri",
+      "location": "Beachfront and street chaat counters",
+      "visual_description": "Puffed rice, sev and crisp pieces are mixed with vegetables and sweet and sharp chutneys just before serving.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.9,
+        "joy": 0.85,
+        "amusement": 0.65
+      },
+      "keywords": [
+        "bhel_puri",
+        "chaat",
+        "puffed_rice",
+        "sev",
+        "tamarind_chutney",
+        "beach_snack",
+        "crunchy_texture",
+        "girgaon",
+        "juhu"
+      ]
+    },
+    {
+      "id": "food_cutting_chai",
+      "name": "Cutting Chai",
+      "location": "Tea stalls by markets, work districts and railway approaches",
+      "visual_description": "A small serving of strong sweet milk tea, often poured into a glass and taken standing at a tapri.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.85,
+        "relief": 0.85,
+        "love": 0.82
+      },
+      "keywords": [
+        "cutting_chai",
+        "tea_tapri",
+        "half_glass",
+        "milk_tea",
+        "tea_break",
+        "station_snack",
+        "monsoon_snack"
+      ]
+    },
+    {
+      "id": "food_mumbai_sandwich",
+      "name": "Bombay Street Sandwich",
+      "location": "Mobile sandwich stalls and fixed counters across Mumbai",
+      "visual_description": "White bread layered with green chutney and vegetables such as potato, beetroot and cucumber. Many stalls offer a buttered grilled version.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.9,
+        "joy": 0.8,
+        "curiosity": 0.6
+      },
+      "keywords": [
+        "bombay_sandwich",
+        "green_chutney",
+        "sliced_beetroot",
+        "white_bread",
+        "grilled_toast",
+        "street_counter"
+      ]
+    },
+    {
+      "id": "food_frankie_roll",
+      "name": "Mumbai Frankie",
+      "location": "Roll counters and takeaway stalls across Mumbai",
+      "visual_description": "A flatbread roll holding spiced chicken, mutton, potato or another filling. Onion, tangy seasoning and sometimes egg are part of the familiar street format.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.9,
+        "joy": 0.8,
+        "curiosity": 0.65
+      },
+      "keywords": [
+        "mumbai_frankie",
+        "flatbread_roll",
+        "street_counter",
+        "spiced_filling",
+        "egg_coated_wrap",
+        "tangy_masala"
+      ]
+    },
+    {
+      "id": "food_gola_ice",
+      "name": "Ice Gola",
+      "location": "Beach carts and seasonal snack stalls",
+      "visual_description": "Shaved ice is packed around a stick and flavoured with a bright syrup such as kala khatta.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "joy": 0.9,
+        "amusement": 0.82,
+        "desire": 0.8
+      },
+      "keywords": [
+        "ice_gola",
+        "shaved_ice",
+        "kala_khatta",
+        "beach_cart",
+        "summer_treat",
+        "syrup",
+        "girgaon",
+        "juhu",
+        "ghatkopar_east"
+      ]
+    },
+    {
+      "id": "food_batata_vada",
+      "name": "Batata Vada",
+      "location": "Maharashtrian snack counters and street stalls",
+      "visual_description": "A ball of spiced mashed potato coated in gram-flour batter and fried. Served on its own or used in vada pav.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.9,
+        "joy": 0.8,
+        "pride": 0.65
+      },
+      "keywords": [
+        "batata_vada",
+        "potato_fritter",
+        "gram_flour_batter",
+        "dry_garlic_chutney",
+        "vegetarian_snack",
+        "dadar_west",
+        "prabhadevi"
+      ]
+    },
+    {
+      "id": "food_kanda_bhajiya",
+      "name": "Kanda Bhajiya",
+      "location": "Snack stalls and home kitchens, especially in the rains",
+      "visual_description": "Thin sliced onion is tangled in besan batter and fried into crisp clusters. Strong tea is a common pairing.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.9,
+        "joy": 0.8,
+        "relief": 0.8
+      },
+      "keywords": [
+        "kanda_bhajiya",
+        "onion_fritter",
+        "besan",
+        "monsoon_snack",
+        "cutting_chai",
+        "crisp_edges",
+        "girgaon",
+        "byculla"
+      ]
+    },
+    {
+      "id": "food_misal_pav",
+      "name": "Misal Pav",
+      "location": "Maharashtrian cafés and snack rooms",
+      "visual_description": "A spiced pulse preparation topped with crunchy farsan and raw onion, served with pav. A separate tarri can add heat and richness.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "desire": 0.93,
+        "joy": 0.78,
+        "pride": 0.75
+      },
+      "keywords": [
+        "misal_pav",
+        "matki",
+        "farsan",
+        "misal_tarri",
+        "maharashtrian_breakfast",
+        "pav_roll",
+        "dadar_west",
+        "girgaon"
+      ]
+    },
+    {
+      "id": "food_kanda_poha",
+      "name": "Kanda Poha",
+      "location": "Homes, office breakfast counters and Maharashtrian eateries",
+      "visual_description": "Flattened rice softened and tempered with onion, mustard seed and turmeric. A squeeze of lemon finishes many servings.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "relief": 0.8,
+        "joy": 0.75,
+        "love": 0.7
+      },
+      "keywords": [
+        "kanda_poha",
+        "flattened_rice",
+        "onion_tempering",
+        "lemon_wedge",
+        "maharashtrian_breakfast",
+        "dadar_west",
+        "fort"
+      ]
+    },
+    {
+      "id": "food_thalipeeth",
+      "name": "Thalipeeth",
+      "location": "Maharashtrian snack rooms and home kitchens",
+      "visual_description": "A savoury multigrain pancake cooked flat on a griddle, commonly served with a dairy accompaniment or chutney.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "desire": 0.85,
+        "pride": 0.75,
+        "joy": 0.72
+      },
+      "keywords": [
+        "thalipeeth",
+        "bhajani_flour",
+        "savoury_pancake",
+        "tawa",
+        "maharashtrian_breakfast",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "food_sabudana_vada",
+      "name": "Sabudana Vada",
+      "location": "Maharashtrian snack counters and homes",
+      "visual_description": "A crisp fried fritter of sabudana, potato and peanut, linked to fasting food and everyday tea-time service.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.88,
+        "joy": 0.78,
+        "love": 0.63
+      },
+      "keywords": [
+        "sabudana_vada",
+        "tapioca_pearls",
+        "crushed_peanuts",
+        "fasting_food",
+        "potato_fritter",
+        "dadar_west",
+        "girgaon"
+      ]
+    },
+    {
+      "id": "food_sabudana_khichdi",
+      "name": "Sabudana Khichdi",
+      "location": "Home kitchens and Maharashtrian breakfast counters",
+      "visual_description": "Soft tapioca pearls tossed with peanut, potato and chilli. It often appears on fasting menus.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "relief": 0.8,
+        "joy": 0.72,
+        "love": 0.65
+      },
+      "keywords": [
+        "sabudana_khichdi",
+        "tapioca_pearls",
+        "crushed_peanuts",
+        "fasting_food",
+        "breakfast_plate",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "food_pani_puri",
+      "name": "Pani Puri",
+      "location": "Chaat counters, including Bandra and beach precincts",
+      "visual_description": "A hollow puri filled with potato or pulses and seasoned water. The shell is served individually so it stays crisp until the bite.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.9,
+        "joy": 0.9,
+        "excitement": 0.8
+      },
+      "keywords": [
+        "pani_puri",
+        "chaat",
+        "hollow_puri",
+        "spiced_water",
+        "tamarind",
+        "one_bite_snack",
+        "bandra_west",
+        "juhu",
+        "chembur"
+      ]
+    },
+    {
+      "id": "food_sev_puri",
+      "name": "Sev Puri",
+      "location": "Street chaat counters and beach food lanes",
+      "visual_description": "Flat puris topped with potato, onion, chutneys and a nest of fine sev.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.88,
+        "joy": 0.85
+      },
+      "keywords": [
+        "sev_puri",
+        "chaat",
+        "flat_puri",
+        "sev",
+        "chopped_onion",
+        "tamarind_chutney",
+        "girgaon",
+        "juhu",
+        "bhuleshwar"
+      ]
+    },
+    {
+      "id": "food_ragda_pattice",
+      "name": "Ragda Pattice",
+      "location": "Chaat shops and snack stalls across Mumbai",
+      "visual_description": "Potato patties served with soft white-pea gravy and finished with chutney, onion or sev.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.9,
+        "joy": 0.8
+      },
+      "keywords": [
+        "ragda_pattice",
+        "chaat",
+        "white_pea_gravy",
+        "potato_patties",
+        "sev",
+        "tamarind_chutney"
+      ]
+    },
+    {
+      "id": "food_keema_pav",
+      "name": "Keema Pav",
+      "location": "Irani cafés and meat-snack counters",
+      "visual_description": "Spiced minced meat served with soft pav to scoop up the mince and gravy.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "desire": 0.92,
+        "joy": 0.78,
+        "curiosity": 0.7
+      },
+      "keywords": [
+        "keema_pav",
+        "minced_meat",
+        "pav_roll",
+        "irani_cafe_breakfast",
+        "mughlai_snack",
+        "fort",
+        "marine_lines",
+        "bhendi_bazaar"
+      ]
+    },
+    {
+      "id": "food_bun_maska",
+      "name": "Bun Maska",
+      "location": "Irani cafés and bakeries",
+      "visual_description": "A soft bun split and spread with butter, commonly taken with café tea and sometimes dipped into it.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "love": 0.86,
+        "desire": 0.85,
+        "relief": 0.8
+      },
+      "keywords": [
+        "bun_maska",
+        "buttered_bun",
+        "irani_cafe_breakfast",
+        "tea_dunking",
+        "bakery_counter",
+        "fort",
+        "marine_lines",
+        "matunga_east"
+      ]
+    },
+    {
+      "id": "food_irani_chai",
+      "name": "Irani Café Chai",
+      "location": "Irani cafés, especially Fort, Marine Lines and Matunga",
+      "visual_description": "A sweet milk tea associated with café table service and often taken alongside bun maska or bakery biscuits.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "relief": 0.86,
+        "love": 0.82,
+        "joy": 0.75
+      },
+      "keywords": [
+        "irani_chai",
+        "milk_tea",
+        "irani_cafe_breakfast",
+        "tea_dunking",
+        "cup_and_saucer",
+        "fort",
+        "marine_lines",
+        "matunga_east"
+      ]
+    },
+    {
+      "id": "food_berry_pulao",
+      "name": "Parsi Berry Pulao",
+      "location": "Parsi restaurant menus, especially Ballard Estate",
+      "visual_description": "Spiced rice served with tart berries and other toppings. At the Ballard Estate restaurant it is a signature Parsi dining plate.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.96,
+        "evening": 0.76,
+        "night": 0.4
+      },
+      "emotions": {
+        "desire": 0.9,
+        "curiosity": 0.85,
+        "pride": 0.7
+      },
+      "keywords": [
+        "berry_pulao",
+        "parsi_food",
+        "barberries",
+        "spiced_rice",
+        "ballard_estate",
+        "sweet_sour"
+      ]
+    },
+    {
+      "id": "food_dhansak",
+      "name": "Parsi Dhansak",
+      "location": "Parsi kitchens and Mumbai Parsi restaurants",
+      "visual_description": "A thick lentil-and-vegetable preparation, often cooked with mutton and served with seasoned rice.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.96,
+        "evening": 0.76,
+        "night": 0.4
+      },
+      "emotions": {
+        "desire": 0.88,
+        "love": 0.82,
+        "pride": 0.75
+      },
+      "keywords": [
+        "dhansak",
+        "parsi_food",
+        "lentil_stew",
+        "brown_rice",
+        "mutton",
+        "home_cooking",
+        "fort",
+        "dadar_east"
+      ]
+    },
+    {
+      "id": "food_patra_ni_machhi",
+      "name": "Patra ni Machhi",
+      "location": "Parsi kitchens and festive restaurant menus",
+      "visual_description": "Fish coated in green chutney, wrapped in banana leaf and steamed. Opening the parcel reveals the bright herb coating.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.96,
+        "evening": 0.76,
+        "night": 0.4
+      },
+      "emotions": {
+        "desire": 0.9,
+        "curiosity": 0.82,
+        "admiration": 0.7
+      },
+      "keywords": [
+        "patra_ni_machhi",
+        "parsi_food",
+        "banana_leaf",
+        "green_chutney",
+        "steamed_fish",
+        "pomfret",
+        "fort",
+        "dadar_east"
+      ]
+    },
+    {
+      "id": "food_akuri",
+      "name": "Akuri",
+      "location": "Parsi breakfasts and café menus",
+      "visual_description": "Soft scrambled eggs cooked with aromatics and spices, served with toast or bread.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "desire": 0.85,
+        "joy": 0.78,
+        "curiosity": 0.65
+      },
+      "keywords": [
+        "akuri",
+        "parsi_food",
+        "soft_scrambled_egg",
+        "breakfast_plate",
+        "toast",
+        "fort",
+        "matunga_east"
+      ]
+    },
+    {
+      "id": "food_bombil_fry",
+      "name": "Bombil Fry",
+      "location": "Seafood restaurants and Koli or coastal home kitchens",
+      "visual_description": "Bombay duck fish coated and fried so the exterior crisps while the flesh stays soft. It commonly appears alongside rice, curry or a coastal thali.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.96,
+        "evening": 0.76,
+        "night": 0.4
+      },
+      "emotions": {
+        "desire": 0.95,
+        "pride": 0.8,
+        "curiosity": 0.72
+      },
+      "keywords": [
+        "bombil_fry",
+        "bombay_duck",
+        "semolina_crust",
+        "koli_food",
+        "fish_thali",
+        "coastal_cuisine",
+        "vile_parle_east",
+        "dadar_west",
+        "worli_koliwada"
+      ]
+    },
+    {
+      "id": "food_malvani_fish_curry",
+      "name": "Malvani Fish Curry",
+      "location": "Malvani and Konkan-style Mumbai eateries",
+      "visual_description": "Fish simmered in seasoned coastal gravy, often with coconut and a sour element such as kokum.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.96,
+        "evening": 0.76,
+        "night": 0.4
+      },
+      "emotions": {
+        "desire": 0.92,
+        "love": 0.8,
+        "pride": 0.7
+      },
+      "keywords": [
+        "malvani_fish_curry",
+        "malvani_food",
+        "coconut_gravy",
+        "kokum",
+        "fish_thali",
+        "konkan_cuisine",
+        "dadar_west",
+        "chembur"
+      ]
+    },
+    {
+      "id": "food_sol_kadhi",
+      "name": "Sol Kadhi",
+      "location": "Coastal thali restaurants and Konkan-style kitchens",
+      "visual_description": "A pale pink drink made from sour kokum and coconut milk, served alongside a coastal meal or at its end.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.96,
+        "evening": 0.76,
+        "night": 0.4
+      },
+      "emotions": {
+        "relief": 0.9,
+        "desire": 0.78,
+        "curiosity": 0.7
+      },
+      "keywords": [
+        "sol_kadhi",
+        "kokum",
+        "coconut_milk",
+        "pink_drink",
+        "fish_thali",
+        "konkan_cuisine",
+        "dadar_west",
+        "vile_parle_east"
+      ]
+    },
+    {
+      "id": "food_prawns_koliwada",
+      "name": "Prawns Koliwada",
+      "location": "Mumbai fish restaurants and bar menus",
+      "visual_description": "Spiced battered prawns fried until crisp, served as a snack or starter. The item is strongly associated with Mumbai restaurant menus.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.9,
+        "joy": 0.8,
+        "curiosity": 0.75
+      },
+      "keywords": [
+        "prawns_koliwada",
+        "fried_prawns",
+        "seafood_starter",
+        "spiced_batter",
+        "sion_koliwada",
+        "sion",
+        "vile_parle_east"
+      ]
+    },
+    {
+      "id": "food_kombdi_vade",
+      "name": "Kombdi Vade",
+      "location": "Malvani-style kitchens and Mumbai coastal eateries",
+      "visual_description": "Chicken curry served with fried grain-flour vade, which are used to scoop the gravy.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.96,
+        "evening": 0.76,
+        "night": 0.4
+      },
+      "emotions": {
+        "desire": 0.9,
+        "love": 0.8,
+        "pride": 0.75
+      },
+      "keywords": [
+        "kombdi_vade",
+        "malvani_food",
+        "chicken_curry",
+        "fried_vade",
+        "konkan_cuisine",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "food_east_indian_mutton_khudi",
+      "name": "East Indian Mutton Khudi",
+      "location": "Mumbai East Indian home and community tables",
+      "visual_description": "A meat curry linked to Mumbai’s East Indian foodways, built around the community’s bottle masala.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.96,
+        "evening": 0.76,
+        "night": 0.4
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "admiration": 0.8,
+        "desire": 0.78
+      },
+      "keywords": [
+        "east_indian_mutton_khudi",
+        "east_indian_heritage",
+        "bottle_masala",
+        "mutton_curry",
+        "home_cooking",
+        "bandra_west",
+        "mazgaon"
+      ]
+    },
+    {
+      "id": "food_nihari",
+      "name": "Nihari",
+      "location": "Meat restaurants and Ramadan food lanes",
+      "visual_description": "A long-cooked meat stew with rich gravy, served with bread and often finished with fresh garnish.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.94,
+        "curiosity": 0.8,
+        "love": 0.72
+      },
+      "keywords": [
+        "nihari",
+        "mughlai_food",
+        "slow_cooked_stew",
+        "ramadan_iftar",
+        "mutton",
+        "naan",
+        "bhendi_bazaar",
+        "dongri"
+      ]
+    },
+    {
+      "id": "food_baida_roti",
+      "name": "Baida Roti",
+      "location": "Mumbai grill counters and Ramadan street-food lanes",
+      "visual_description": "A folded flatbread parcel griddled around spiced filling with egg. It is often cut into squares for takeaway.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.9,
+        "curiosity": 0.78,
+        "joy": 0.75
+      },
+      "keywords": [
+        "baida_roti",
+        "egg_flatbread",
+        "griddled_parcel",
+        "minced_meat",
+        "ramadan_iftar",
+        "bhendi_bazaar",
+        "colaba"
+      ]
+    },
+    {
+      "id": "food_seekh_kebab",
+      "name": "Seekh Kebab",
+      "location": "Mumbai night grills and Ramadan food lanes",
+      "visual_description": "Spiced mince shaped along skewers and grilled, served with chutney, onions or flatbread.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.95,
+        "excitement": 0.78,
+        "joy": 0.75
+      },
+      "keywords": [
+        "seekh_kebab",
+        "charcoal_grill",
+        "seekh_skewer",
+        "minced_meat",
+        "ramadan_iftar",
+        "late_night_food",
+        "colaba",
+        "mahim",
+        "bhendi_bazaar"
+      ]
+    },
+    {
+      "id": "food_keema_samosa",
+      "name": "Keema Samosa",
+      "location": "Mumbai Muslim bakery and iftar counters",
+      "visual_description": "A small fried pastry containing seasoned minced meat. Often served as part of a mixed iftar snack plate.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.9,
+        "curiosity": 0.77,
+        "joy": 0.73
+      },
+      "keywords": [
+        "keema_samosa",
+        "minced_meat",
+        "fried_pastry",
+        "iftar_snack",
+        "bohri_mohalla",
+        "bhendi_bazaar",
+        "dongri"
+      ]
+    },
+    {
+      "id": "food_biryani",
+      "name": "Mumbai Restaurant Biryani",
+      "location": "Mughlai restaurants and food streets",
+      "visual_description": "Layered spiced rice and meat, served as a shared meal or portion from a restaurant counter.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.95,
+        "joy": 0.83,
+        "love": 0.75
+      },
+      "keywords": [
+        "biryani",
+        "layered_rice",
+        "mughlai_food",
+        "spiced_meat",
+        "shared_meal",
+        "ramadan_iftar",
+        "bhendi_bazaar",
+        "dongri"
+      ]
+    },
+    {
+      "id": "food_haleem",
+      "name": "Haleem",
+      "location": "Ramadan food stalls, including the Mohammed Ali Road area",
+      "visual_description": "Slow-cooked wheat, lentils and meat worked into a thick, spoonable preparation, finished at the counter with garnish.",
+      "time_of_day": {
+        "morning": 0.43,
+        "afternoon": 0.6,
+        "evening": 0.96,
+        "night": 0.86
+      },
+      "emotions": {
+        "desire": 0.89,
+        "curiosity": 0.83,
+        "joy": 0.7
+      },
+      "keywords": [
+        "haleem",
+        "slow_cooked_stew",
+        "wheat_and_lentils",
+        "ramadan_iftar",
+        "garnish",
+        "bhendi_bazaar"
+      ]
+    },
+    {
+      "id": "food_malpua_rabdi",
+      "name": "Malpua with Rabdi",
+      "location": "Ramadan sweets counters around Mohammed Ali Road",
+      "visual_description": "A sweet fried pancake soaked in syrup and served with reduced milk. It stands out on Mumbai’s Ramadan dessert counters.",
+      "time_of_day": {
+        "morning": 0.43,
+        "afternoon": 0.6,
+        "evening": 0.96,
+        "night": 0.86
+      },
+      "emotions": {
+        "desire": 0.95,
+        "joy": 0.89,
+        "excitement": 0.74
+      },
+      "keywords": [
+        "malpua_rabdi",
+        "rabdi",
+        "syrup_dessert",
+        "fried_pancake",
+        "ramadan_mithai",
+        "minara_masjid",
+        "bhendi_bazaar",
+        "masjid_bunder"
+      ]
+    },
+    {
+      "id": "food_phirni",
+      "name": "Phirni",
+      "location": "Mithai shops and Ramadan food lanes",
+      "visual_description": "A chilled ground-rice and milk pudding often set in a shallow earthen bowl.",
+      "time_of_day": {
+        "morning": 0.43,
+        "afternoon": 0.6,
+        "evening": 0.96,
+        "night": 0.86
+      },
+      "emotions": {
+        "desire": 0.9,
+        "joy": 0.8,
+        "relief": 0.78
+      },
+      "keywords": [
+        "phirni",
+        "rice_pudding",
+        "earthen_bowl",
+        "chilled_dessert",
+        "ramadan_mithai",
+        "bhendi_bazaar",
+        "masjid_bunder"
+      ]
+    },
+    {
+      "id": "food_aflatoon",
+      "name": "Aflatoon",
+      "location": "Mumbai mithai counters, especially Mohammed Ali Road",
+      "visual_description": "A rich baked sweet that appears in the dense array of milk-based and baked mithai on the Ramadan trail.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.9,
+        "curiosity": 0.82,
+        "joy": 0.76
+      },
+      "keywords": [
+        "aflatoon",
+        "mithai",
+        "ramadan_mithai",
+        "sweet_shop",
+        "baked_dessert",
+        "bhendi_bazaar"
+      ]
+    },
+    {
+      "id": "food_masala_milk",
+      "name": "Masala Doodh",
+      "location": "Milk and sweets centres and festival stalls",
+      "visual_description": "Sweet milk scented with spices and often finished with nuts. Regional versions may be served hot or chilled.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.86,
+        "relief": 0.83,
+        "joy": 0.75
+      },
+      "keywords": [
+        "masala_milk",
+        "spiced_milk",
+        "nut_garnish",
+        "milk_counter",
+        "festival_drink",
+        "bhendi_bazaar",
+        "masjid_bunder"
+      ]
+    },
+    {
+      "id": "food_mohabbat_sharbat",
+      "name": "Mohabbat ka Sharbat",
+      "location": "Seasonal Ramadan drink counters",
+      "visual_description": "The Mohammed Ali Road version of this chilled pink drink combines milk, rose-flavoured syrup and watermelon pieces.",
+      "time_of_day": {
+        "morning": 0.43,
+        "afternoon": 0.6,
+        "evening": 0.96,
+        "night": 0.86
+      },
+      "emotions": {
+        "relief": 0.88,
+        "desire": 0.86,
+        "joy": 0.83
+      },
+      "keywords": [
+        "mohabbat_sharbat",
+        "watermelon",
+        "rose_syrup",
+        "chilled_milk",
+        "ramadan_iftar",
+        "ice",
+        "bhendi_bazaar",
+        "masjid_bunder"
+      ]
+    },
+    {
+      "id": "food_sancha_ice_cream",
+      "name": "Sancha Ice Cream",
+      "location": "Hand-churned ice cream shops and Mumbai dessert trails",
+      "visual_description": "Ice cream churned in a traditional vessel and scooped out in dense servings. Fruit flavours can change seasonally.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.92,
+        "curiosity": 0.85,
+        "joy": 0.8
+      },
+      "keywords": [
+        "sancha_ice_cream",
+        "hand_churning",
+        "ice_cream_vessel",
+        "seasonal_fruit",
+        "bohri_mohalla",
+        "bhendi_bazaar"
+      ]
+    },
+    {
+      "id": "food_wafer_ice_cream",
+      "name": "Wafer Ice Cream Sandwich",
+      "location": "Churchgate ice cream counters",
+      "visual_description": "A slab of ice cream pressed between two wafer sheets and eaten handheld.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.9,
+        "joy": 0.9,
+        "amusement": 0.72
+      },
+      "keywords": [
+        "wafer_ice_cream",
+        "wafer_sandwich",
+        "ice_cream_slab",
+        "handheld_dessert",
+        "churchgate"
+      ]
+    },
+    {
+      "id": "food_sitaphal_ice_cream",
+      "name": "Sitaphal Ice Cream",
+      "location": "Fruit ice cream shops across Mumbai",
+      "visual_description": "Custard apple lends a grainy, fragrant pulp to the ice cream. Availability and intensity can vary with the fruit season.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.92,
+        "joy": 0.85,
+        "curiosity": 0.73
+      },
+      "keywords": [
+        "sitaphal_ice_cream",
+        "custard_apple",
+        "seasonal_fruit",
+        "fruit_pulp",
+        "fruit_ice_cream",
+        "juhu"
+      ]
+    },
+    {
+      "id": "food_fruit_cream",
+      "name": "Fruit Cream",
+      "location": "Juice centres and dessert counters",
+      "visual_description": "Seasonal fruit folded into chilled cream or layered into a thick takeaway dessert.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.9,
+        "relief": 0.8,
+        "joy": 0.78
+      },
+      "keywords": [
+        "fruit_cream",
+        "chilled_cream",
+        "sitaphal",
+        "mango",
+        "juice_counter",
+        "seasonal_fruit",
+        "haji_ali",
+        "girgaon"
+      ]
+    },
+    {
+      "id": "food_ukadiche_modak",
+      "name": "Ukadiche Modak",
+      "location": "Home kitchens and sweet shops around Ganesh Chaturthi",
+      "visual_description": "Pleated steamed rice-flour dumplings hold a filling of coconut and jaggery. They are also made for festival offerings.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "gratitude": 0.9,
+        "love": 0.86,
+        "desire": 0.84
+      },
+      "keywords": [
+        "ukadiche_modak",
+        "steamed_dumpling",
+        "coconut_jaggery",
+        "ganesh_chaturthi",
+        "festival_offering",
+        "rice_flour",
+        "dadar_west",
+        "lalbaug",
+        "girgaon"
+      ]
+    },
+    {
+      "id": "food_puran_poli",
+      "name": "Puran Poli",
+      "location": "Maharashtrian homes and festive snack shops",
+      "visual_description": "A flatbread enclosing sweet chana dal and jaggery, often served warm with ghee at festive meals.",
+      "time_of_day": {
+        "morning": 0.88,
+        "afternoon": 0.73,
+        "evening": 0.88,
+        "night": 0.46
+      },
+      "emotions": {
+        "love": 0.9,
+        "desire": 0.88,
+        "gratitude": 0.75
+      },
+      "keywords": [
+        "puran_poli",
+        "sweet_flatbread",
+        "chana_dal",
+        "jaggery",
+        "ghee",
+        "festival_food",
+        "dadar_west",
+        "girgaon"
+      ]
+    },
+    {
+      "id": "food_piyush",
+      "name": "Piyush",
+      "location": "Maharashtrian snack rooms",
+      "visual_description": "A thick, sweet cultured dairy drink linked to the Maharashtrian snack-room menu. Nutmeg is a familiar aromatic note.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.88,
+        "relief": 0.88,
+        "joy": 0.75
+      },
+      "keywords": [
+        "piyush",
+        "shrikhand",
+        "buttermilk",
+        "nutmeg",
+        "chilled_dairy",
+        "maharashtrian_snacks",
+        "dadar_west",
+        "girgaon"
+      ]
+    },
+    {
+      "id": "food_dal_pakwan",
+      "name": "Dal Pakwan",
+      "location": "Sindhi breakfast shops in Chembur Camp",
+      "visual_description": "Crisp fried flatbread served with seasoned chana dal, with chopped onion or chutney added at service.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "desire": 0.94,
+        "joy": 0.8,
+        "pride": 0.8
+      },
+      "keywords": [
+        "dal_pakwan",
+        "sindhi_breakfast",
+        "crisp_flatbread",
+        "chana_dal",
+        "chembur_camp",
+        "partition_foodways",
+        "chembur"
+      ]
+    },
+    {
+      "id": "food_sindhi_kadhi",
+      "name": "Sindhi Kadhi",
+      "location": "Sindhi home kitchens and restaurants",
+      "visual_description": "A tangy besan-based vegetable gravy often served with rice during a Sindhi meal.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.96,
+        "evening": 0.76,
+        "night": 0.4
+      },
+      "emotions": {
+        "desire": 0.85,
+        "love": 0.82,
+        "pride": 0.77
+      },
+      "keywords": [
+        "sindhi_kadhi",
+        "sindhi_food",
+        "gram_flour_gravy",
+        "tamarind",
+        "seasonal_vegetables",
+        "rice_plate",
+        "chembur"
+      ]
+    },
+    {
+      "id": "food_gulab_jamun",
+      "name": "Gulab Jamun",
+      "location": "Mithai shops across Mumbai, including Chembur Camp",
+      "visual_description": "Fried milk-solid dumplings soaked in syrup, served warm or at room temperature from sweet counters.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.92,
+        "joy": 0.88,
+        "love": 0.76
+      },
+      "keywords": [
+        "gulab_jamun",
+        "milk_solids",
+        "syrup_dessert",
+        "sindhi_sweet_shop",
+        "mithai",
+        "chembur"
+      ]
+    },
+    {
+      "id": "food_dabeli",
+      "name": "Dabeli",
+      "location": "Gujarati and Kutchi snack lanes, including Ghatkopar East",
+      "visual_description": "A spiced potato bun finished with crunchy and sweet-sour toppings such as peanuts, chutney and sev.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.88,
+        "joy": 0.81,
+        "curiosity": 0.74
+      },
+      "keywords": [
+        "dabeli",
+        "kutchi_snack",
+        "pav_roll",
+        "spiced_potato",
+        "crushed_peanuts",
+        "sev",
+        "ghatkopar_east"
+      ]
+    },
+    {
+      "id": "food_khichu",
+      "name": "Khichu",
+      "location": "Gujarati snack counters in Ghatkopar East",
+      "visual_description": "A soft seasoned rice-flour snack served steaming, often with oil and a spicy topping.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "curiosity": 0.84,
+        "desire": 0.83,
+        "relief": 0.66
+      },
+      "keywords": [
+        "khichu",
+        "gujarati_snack",
+        "rice_flour",
+        "steamed_dough",
+        "methi_masala",
+        "khau_galli",
+        "ghatkopar_east"
+      ]
+    },
+    {
+      "id": "food_ghatkopar_cheese_dosa",
+      "name": "Mumbai Street-Style Cheese Dosa",
+      "location": "Griddle stalls, notably Ghatkopar East Khau Galli",
+      "visual_description": "A crisp dosa spread with a filling that may include vegetables, cheese and sauces, then cut or rolled for street service.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.91,
+        "curiosity": 0.85,
+        "joy": 0.79
+      },
+      "keywords": [
+        "ghatkopar_cheese_dosa",
+        "fusion_dosa",
+        "grated_cheese",
+        "tawa_cooking",
+        "vegetarian_food_lane",
+        "ghatkopar_east"
+      ]
+    },
+    {
+      "id": "food_idli_sambar",
+      "name": "Idli with Sambar",
+      "location": "South Indian tiffin cafés and breakfast counters",
+      "visual_description": "Soft steamed rice-and-lentil cakes served with sambar and chutney, especially visible in Matunga’s breakfast cafés.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "desire": 0.84,
+        "joy": 0.83,
+        "relief": 0.82
+      },
+      "keywords": [
+        "idli_sambar",
+        "fermented_batter",
+        "idli",
+        "sambar",
+        "coconut_chutney",
+        "south_indian_tiffin",
+        "matunga_east",
+        "sion"
+      ]
+    },
+    {
+      "id": "food_filter_coffee",
+      "name": "South Indian Filter Coffee",
+      "location": "Matunga tiffin cafés and South Indian eateries",
+      "visual_description": "Strong filtered coffee mixed with hot milk and served in a small tumbler, often frothed by pouring between vessels.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "relief": 0.9,
+        "desire": 0.86,
+        "love": 0.76
+      },
+      "keywords": [
+        "filter_coffee",
+        "coffee_decoction",
+        "steel_tumbler",
+        "dabara",
+        "south_indian_tiffin",
+        "morning_routine",
+        "matunga_east"
+      ]
+    },
+    {
+      "id": "food_shawarma",
+      "name": "Street Shawarma",
+      "location": "Takeaway counters and night food strips",
+      "visual_description": "Sliced spit-roasted meat wrapped in flatbread with sauces and vegetables in a street-counter format.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.9,
+        "joy": 0.77,
+        "curiosity": 0.69
+      },
+      "keywords": [
+        "shawarma",
+        "rotisserie",
+        "flatbread_roll",
+        "takeaway_counter",
+        "night_food",
+        "bandra_west",
+        "bhendi_bazaar"
+      ]
+    },
+    {
+      "id": "food_tawa_pulao",
+      "name": "Tawa Pulao",
+      "location": "Pav bhaji and late-night griddle stalls",
+      "visual_description": "Cooked rice tossed on a flat griddle with vegetables, butter and a masala associated with pav bhaji.",
+      "time_of_day": {
+        "morning": 0.2,
+        "afternoon": 0.63,
+        "evening": 0.94,
+        "night": 0.85
+      },
+      "emotions": {
+        "desire": 0.9,
+        "joy": 0.81,
+        "curiosity": 0.74
+      },
+      "keywords": [
+        "tawa_pulao",
+        "spiced_rice",
+        "tawa_cooking",
+        "pav_bhaji_masala",
+        "street_counter"
+      ]
+    },
+    {
+      "id": "food_kokum_sharbat",
+      "name": "Kokum Sharbat",
+      "location": "Coastal kitchens and Mumbai summer drinks counters",
+      "visual_description": "A cold, tart drink made with kokum concentrate or soaked fruit and sweetened to balance the sourness.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "relief": 0.93,
+        "desire": 0.82,
+        "curiosity": 0.72
+      },
+      "keywords": [
+        "kokum_sharbat",
+        "kokum",
+        "sour_drink",
+        "summer_cooler",
+        "konkan_cuisine"
+      ]
+    },
+    {
+      "id": "food_bhutta",
+      "name": "Roasted Bhutta",
+      "location": "Monsoon street carts and seaside promenades",
+      "visual_description": "Corn roasted directly over coals and rubbed with lime and chilli salt, often eaten during a rain break or seaside walk.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.87,
+        "joy": 0.85,
+        "love": 0.78
+      },
+      "keywords": [
+        "bhutta",
+        "charcoal_roasted_corn",
+        "chilli_salt",
+        "lime",
+        "monsoon_snack",
+        "seafront_cart",
+        "girgaon",
+        "juhu",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "food_ice_halwa",
+      "name": "Mahim Ice Halwa",
+      "location": "Mumbai mithai counters, linked to Mahim by name",
+      "visual_description": "Thin translucent sheets of soft halwa topped with nuts, stacked and separated for takeaway.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.88,
+        "curiosity": 0.82,
+        "joy": 0.8
+      },
+      "keywords": [
+        "ice_halwa",
+        "thin_halwa",
+        "mithai",
+        "nut_garnish",
+        "mahim_food",
+        "mahim"
+      ]
+    },
+    {
+      "id": "food_imam_special_sharbat",
+      "name": "Bohri Mohalla Watermelon Milk Sharbat",
+      "location": "Bohri Mohalla drink counters",
+      "visual_description": "A chilled milk-based sharbat with watermelon and crushed ice. A local account of Imam’s version identifies pineapple ice cream as a distinguishing ingredient.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "relief": 0.9,
+        "desire": 0.87,
+        "curiosity": 0.83
+      },
+      "keywords": [
+        "imam_special_sharbat",
+        "bohri_mohalla",
+        "watermelon",
+        "chilled_milk",
+        "pineapple_ice_cream",
+        "crushed_ice",
+        "bhendi_bazaar"
+      ]
+    },
+    {
+      "id": "food_lucky_black_tea",
+      "name": "Bandra Irani-Style Black Tea",
+      "location": "Legacy documented breakfast service at Lucky in Bandra West",
+      "visual_description": "Black tea served with fresh mint, lime and sugar in the Bandra breakfast setting.",
+      "time_of_day": {
+        "morning": 0.96,
+        "afternoon": 0.6,
+        "evening": 0.48,
+        "night": 0.25
+      },
+      "emotions": {
+        "curiosity": 0.88,
+        "relief": 0.88,
+        "love": 0.69
+      },
+      "keywords": [
+        "lucky_black_tea",
+        "black_tea",
+        "mint",
+        "lime",
+        "tea_service",
+        "irani_breakfast",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "food_samosa_chhole",
+      "name": "Samosa Chhole",
+      "location": "Punjabi snack shops, including Bandra West",
+      "visual_description": "A fried samosa served with a spoonable chickpea preparation and garnishes.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.92,
+        "joy": 0.82,
+        "curiosity": 0.73
+      },
+      "keywords": [
+        "samosa_chhole",
+        "punjabi_snack",
+        "fried_samosa",
+        "spiced_chickpeas",
+        "chaat",
+        "partition_foodways",
+        "bandra_west",
+        "chembur"
+      ]
+    },
+    {
+      "id": "food_aamras_puri",
+      "name": "Aamras Puri",
+      "location": "Seasonal Mumbai home and restaurant menus",
+      "visual_description": "Sweet mango pulp served with hot fried puris. Temperature and texture are part of the serving contrast.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.96,
+        "evening": 0.76,
+        "night": 0.4
+      },
+      "emotions": {
+        "desire": 0.94,
+        "joy": 0.91,
+        "love": 0.86
+      },
+      "keywords": [
+        "aamras_puri",
+        "mango_pulp",
+        "hot_puri",
+        "seasonal_food",
+        "summer_mango",
+        "shared_meal",
+        "bandra_west",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "food_mutton_potato_chop",
+      "name": "Mutton Potato Chop",
+      "location": "Bandra café counters and Goan Catholic food contexts",
+      "visual_description": "A savoury potato chop filled with minced mutton, served as part of a bakery or café snack spread.",
+      "time_of_day": {
+        "morning": 0.6,
+        "afternoon": 0.85,
+        "evening": 0.94,
+        "night": 0.55
+      },
+      "emotions": {
+        "desire": 0.89,
+        "curiosity": 0.82,
+        "joy": 0.73
+      },
+      "keywords": [
+        "mutton_potato_chop",
+        "potato_chop",
+        "minced_mutton",
+        "goan_catholic_food",
+        "bakery_snack",
+        "bandra_west"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,745 @@
+{
+  "meta": {
+    "version": "2.0",
+    "city": "mumbai",
+    "category": "transport_and_movement",
+    "total": 28,
+    "format": "goemotions_sparse"
+  },
+  "entries": [
+    {
+      "id": "transport_local_train_peak",
+      "name": "Mumbai Local Train at Peak Hours",
+      "location": "Western, Central and Harbour suburban lines",
+      "visual_description": "Peak commuter flows fill platforms and compartments in the busy direction. Arrival boards, queues and interchange corridors give each station a distinctive rush pattern.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "nervousness": 0.85,
+        "admiration": 0.65,
+        "annoyance": 0.62
+      },
+      "keywords": [
+        "suburban_railway",
+        "commuter_peak",
+        "dadar_interchange",
+        "western_line",
+        "central_line",
+        "harbour_line",
+        "dadar_west",
+        "dadar_east",
+        "kurla"
+      ]
+    },
+    {
+      "id": "transport_local_train_offpeak",
+      "name": "Mumbai Local Train Off-Peak",
+      "location": "Mumbai suburban lines",
+      "visual_description": "Outside the main commuting peaks, some compartments allow a clearer view of the carriage and passing neighbourhoods. Crowds still vary by service.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "relief": 0.83,
+        "curiosity": 0.77,
+        "love": 0.66
+      },
+      "keywords": [
+        "suburban_railway",
+        "off_peak",
+        "carriage_window",
+        "city_cross_section",
+        "station_platform",
+        "churchgate",
+        "dadar_west",
+        "kurla"
+      ]
+    },
+    {
+      "id": "transport_ladies_compartment",
+      "name": "Women’s Compartments on Mumbai Locals",
+      "location": "Mumbai suburban rail routes",
+      "visual_description": "Designated coaches and services are identified by markings and timetable notes. Layout depends on the rake and service.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "relief": 0.8,
+        "caring": 0.77,
+        "curiosity": 0.66
+      },
+      "keywords": [
+        "ladies_compartment",
+        "coach_markings",
+        "suburban_railway",
+        "commuter_service",
+        "dadar_west",
+        "kurla"
+      ]
+    },
+    {
+      "id": "transport_cst_station",
+      "name": "Chhatrapati Shivaji Maharaj Terminus (CSMT)",
+      "location": "Fort, south Mumbai",
+      "visual_description": "Suburban and long-distance passengers use separate movements around the historic terminal. The transport scene centres on circulation, platform signs and interchange links.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "admiration": 0.87,
+        "pride": 0.8,
+        "excitement": 0.72
+      },
+      "keywords": [
+        "csmt",
+        "railway_terminus",
+        "suburban_railway",
+        "central_railway",
+        "platform_circulation",
+        "fort"
+      ]
+    },
+    {
+      "id": "transport_churchgate_station",
+      "name": "Churchgate Station",
+      "location": "Maharshi Karve Road, Churchgate",
+      "visual_description": "The Western suburban terminus feeds office and institutional streets around Churchgate. Forecourt movement changes with train arrivals and working hours.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "curiosity": 0.78,
+        "admiration": 0.69,
+        "excitement": 0.61
+      },
+      "keywords": [
+        "western_railway",
+        "railway_terminus",
+        "station_forecourt",
+        "office_commute",
+        "churchgate"
+      ]
+    },
+    {
+      "id": "transport_best_double_decker",
+      "name": "BEST Double-Decker Bus",
+      "location": "Mumbai routes and archival scenes",
+      "visual_description": "The old non-AC double-deckers belong to the historical street scene. Electric double-deckers are a distinct fleet format with route-specific operation.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "admiration": 0.86,
+        "pride": 0.83,
+        "joy": 0.77
+      },
+      "keywords": [
+        "best_bus",
+        "double_decker",
+        "heritage_fleet",
+        "electric_bus",
+        "upper_deck",
+        "colaba",
+        "fort"
+      ]
+    },
+    {
+      "id": "transport_best_bus_regular",
+      "name": "BEST City Bus",
+      "location": "Mumbai arterial roads and neighbourhood routes",
+      "visual_description": "Bus stops, route displays and boarding queues link neighbourhoods to railway and metro stations. Fleet types vary by route.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "relief": 0.72,
+        "curiosity": 0.68,
+        "pride": 0.64
+      },
+      "keywords": [
+        "best_bus",
+        "city_bus",
+        "route_display",
+        "bus_stop",
+        "last_mile"
+      ]
+    },
+    {
+      "id": "transport_kaali_peeli_taxi",
+      "name": "Kaali-Peeli Taxi",
+      "location": "Street ranks and pickups across Mumbai",
+      "visual_description": "Black-and-yellow taxis carry passengers from stands, rail approaches and street pickups. Vehicle models vary across the fleet.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "love": 0.78,
+        "pride": 0.76,
+        "curiosity": 0.7
+      },
+      "keywords": [
+        "kaali_peeli",
+        "black_yellow_taxi",
+        "taxi_rank",
+        "metered_taxi",
+        "street_pickup",
+        "fort",
+        "colaba",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "transport_auto_rickshaw",
+      "name": "Auto Rickshaw",
+      "location": "Mumbai suburbs, including Andheri, Bandra and Ghatkopar",
+      "visual_description": "Three-wheelers wait at suburban station approaches and carry passengers through the local street network. Jurisdiction and sharing arrangements vary.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "relief": 0.78,
+        "curiosity": 0.66,
+        "amusement": 0.65
+      },
+      "keywords": [
+        "auto_rickshaw",
+        "three_wheeler",
+        "suburban_station",
+        "last_mile",
+        "shared_auto",
+        "andheri_west",
+        "bandra_west",
+        "ghatkopar_east"
+      ]
+    },
+    {
+      "id": "transport_bandra_worli_sealink",
+      "name": "Bandra-Worli Sea Link",
+      "location": "Between the Bandra and Worli approaches",
+      "visual_description": "Vehicles cross the cable-stayed link between the western suburbs and the island-city shore. From the road the cables and sea create an open sequence of views.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "admiration": 0.88,
+        "pride": 0.85,
+        "relief": 0.68
+      },
+      "keywords": [
+        "cable_stayed_bridge",
+        "mahim_bay",
+        "road_link",
+        "western_corridor",
+        "sea_view",
+        "bandra_west",
+        "worli"
+      ]
+    },
+    {
+      "id": "transport_atal_setu",
+      "name": "Mumbai Trans Harbour Link (Atal Setu)",
+      "location": "Sewri approach, crossing the harbour toward the mainland",
+      "visual_description": "The link leaves Mumbai at Sewri and crosses the harbour on an extended deck. Its mainland end appears as journey context for Mumbai trips.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "admiration": 0.9,
+        "pride": 0.86,
+        "relief": 0.7
+      },
+      "keywords": [
+        "atal_setu",
+        "trans_harbour_link",
+        "sewri_interchange",
+        "eastern_waterfront",
+        "commuter_bridge",
+        "sewri",
+        "mumbai_harbour"
+      ]
+    },
+    {
+      "id": "transport_coastal_road",
+      "name": "Mumbai Coastal Road, south section",
+      "location": "Western waterfront corridor between south Mumbai and Worli",
+      "visual_description": "A coast-facing road corridor uses tunnels, connector roads and reclaimed infrastructure. Open sections and access arrangements depend on the phase.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "curiosity": 0.8,
+        "admiration": 0.79,
+        "nervousness": 0.58
+      },
+      "keywords": [
+        "coastal_road",
+        "marine_drive_tunnel",
+        "coastal_infrastructure",
+        "worli_connector",
+        "reclamation",
+        "marine_lines",
+        "worli"
+      ]
+    },
+    {
+      "id": "transport_metro_line1",
+      "name": "Mumbai Metro Line 1",
+      "location": "Versova–Andheri–Ghatkopar corridor",
+      "visual_description": "An elevated east-west line connects Versova, Andheri and Ghatkopar. Railway interchanges at the major stations shape the busiest flows.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "relief": 0.9,
+        "curiosity": 0.72,
+        "pride": 0.72
+      },
+      "keywords": [
+        "metro_line_1",
+        "east_west_corridor",
+        "ghatkopar_interchange",
+        "andheri_interchange",
+        "elevated_metro",
+        "versova",
+        "andheri_east",
+        "andheri_west",
+        "ghatkopar_west"
+      ]
+    },
+    {
+      "id": "transport_ferry_elephanta",
+      "name": "Gateway of India to Elephanta Ferry",
+      "location": "Gateway of India jetty to Gharapuri, Mumbai Harbour",
+      "visual_description": "Passenger boats set out from the Gateway area for the island route. Sailings depend on operator and marine conditions.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "curiosity": 0.85,
+        "excitement": 0.85,
+        "admiration": 0.78
+      },
+      "keywords": [
+        "elephanta_ferry",
+        "gharapuri",
+        "harbour_crossing",
+        "passenger_boat",
+        "jetty",
+        "colaba",
+        "mumbai_harbour"
+      ]
+    },
+    {
+      "id": "transport_ferry_mandwa",
+      "name": "Mumbai–Mandwa Ferry Connections",
+      "location": "Mumbai embarkation at Ferry Wharf or another operator-specific jetty",
+      "visual_description": "Different operators and vessels connect Mumbai with Mandwa. The M2M vehicle-ferry record pertains to Ferry Wharf on the Mumbai side.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "excitement": 0.83,
+        "relief": 0.77,
+        "curiosity": 0.72
+      },
+      "keywords": [
+        "ferry_wharf",
+        "bhaucha_dhakka",
+        "ro_pax",
+        "mumbai_harbour",
+        "vehicle_ferry",
+        "mazgaon",
+        "colaba"
+      ]
+    },
+    {
+      "id": "transport_monorail",
+      "name": "Mumbai Monorail",
+      "location": "Chembur–Wadala–Sant Gadge Maharaj Chowk corridor",
+      "visual_description": "The elevated guideway remains a recognisable part of the eastern corridor. A 19 November 2026 report said services remained suspended pending safety work.",
+      "time_of_day": {
+        "morning": 0,
+        "afternoon": 0,
+        "evening": 0,
+        "night": 0
+      },
+      "emotions": {
+        "curiosity": 0.82,
+        "disappointment": 0.75,
+        "admiration": 0.6
+      },
+      "keywords": [
+        "monorail",
+        "elevated_guideway",
+        "service_suspension",
+        "chembur_wadala",
+        "safety_review",
+        "chembur",
+        "wadala",
+        "byculla"
+      ]
+    },
+    {
+      "id": "transport_hand_cart",
+      "name": "Hand-Pulled Cart (Haath-Gaadi)",
+      "location": "Wholesale streets around Crawford Market, Masjid Bunder and Dadar",
+      "visual_description": "Handcarts and stacked bundles move goods between loading points and narrow market lanes.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.82,
+        "evening": 0.55,
+        "night": 0.13
+      },
+      "emotions": {
+        "curiosity": 0.79,
+        "admiration": 0.75,
+        "caring": 0.62
+      },
+      "keywords": [
+        "haath_gaadi",
+        "market_logistics",
+        "wholesale",
+        "bundle_transport",
+        "lane_loading",
+        "fort",
+        "masjid_bunder",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "transport_dabba_delivery",
+      "name": "Dabbawala Tiffin Delivery System",
+      "location": "Suburban stations to offices across Mumbai",
+      "visual_description": "Collected lunch boxes are sorted, transferred between modes and distributed along local delivery routes. Markings help workers keep batches together.",
+      "time_of_day": {
+        "morning": 0.33,
+        "afternoon": 0.96,
+        "evening": 0.76,
+        "night": 0.4
+      },
+      "emotions": {
+        "admiration": 0.95,
+        "pride": 0.84,
+        "curiosity": 0.82
+      },
+      "keywords": [
+        "dabbawala",
+        "tiffin_delivery",
+        "batch_sorting",
+        "rail_transfer",
+        "last_mile",
+        "bicycle",
+        "churchgate",
+        "dadar_west",
+        "fort"
+      ]
+    },
+    {
+      "id": "transport_local_train_monsoon",
+      "name": "Mumbai Local Train During Monsoon",
+      "location": "Mumbai suburban railway network",
+      "visual_description": "Rain changes platform movement and track conditions, and severe waterlogging can interrupt parts of the network. Operational decisions vary with the event.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "nervousness": 0.9,
+        "caring": 0.77,
+        "relief": 0.58
+      },
+      "keywords": [
+        "suburban_railway",
+        "waterlogging",
+        "monsoon_disruption",
+        "commuter_alert",
+        "track_drainage",
+        "sion",
+        "kurla",
+        "dadar_east"
+      ]
+    },
+    {
+      "id": "transport_uber_ola",
+      "name": "App-Based Cab Ride",
+      "location": "Mumbai city and suburbs",
+      "visual_description": "A ride matched through an app often starts at an agreed pickup point. Pickup zones can be specific to airports or rail hubs.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "relief": 0.75,
+        "curiosity": 0.59,
+        "annoyance": 0.4
+      },
+      "keywords": [
+        "app_cab",
+        "ride_hailing",
+        "pickup_zone",
+        "last_mile",
+        "street_pickup"
+      ]
+    },
+    {
+      "id": "transport_csmia_airport",
+      "name": "Chhatrapati Shivaji Maharaj International Airport",
+      "location": "Vile Parle and Sahar terminals",
+      "visual_description": "Terminal forecourts, security halls and pickup zones give the airport distinct passenger scenes. Terminal assignments vary by airline and flight.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "excitement": 0.88,
+        "nervousness": 0.7,
+        "admiration": 0.69
+      },
+      "keywords": [
+        "bom_airport",
+        "terminal_1",
+        "terminal_2",
+        "sahar",
+        "airport_pickup",
+        "air_travel",
+        "vile_parle_east",
+        "andheri_east"
+      ]
+    },
+    {
+      "id": "transport_versova_madh_ferry",
+      "name": "Versova to Madh Island Ferry",
+      "location": "Versova Creek, between Versova and Madh",
+      "visual_description": "A short creek crossing links neighbourhoods across the inlet. Actual departures are operator- and condition-dependent.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "curiosity": 0.85,
+        "relief": 0.76,
+        "joy": 0.7
+      },
+      "keywords": [
+        "creek_ferry",
+        "versova_creek",
+        "madh_island",
+        "short_crossing",
+        "last_mile",
+        "versova",
+        "madh"
+      ]
+    },
+    {
+      "id": "transport_metro_aqua_line",
+      "name": "Mumbai Metro Line 3 (Aqua Line)",
+      "location": "Aarey JVLR–Cuffe Parade via BKC and the island city",
+      "visual_description": "The route uses underground stations across dense employment and heritage districts. Weekday services increased in November 2026.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "relief": 0.93,
+        "curiosity": 0.86,
+        "pride": 0.84
+      },
+      "keywords": [
+        "aqua_line",
+        "metro_line_3",
+        "underground_metro",
+        "bkc",
+        "csmt_interchange",
+        "cuffe_parade",
+        "aarey",
+        "bandra_east",
+        "fort"
+      ]
+    },
+    {
+      "id": "transport_metro_line2a",
+      "name": "Mumbai Metro Line 2A",
+      "location": "Western suburbs, Dahisar East to D. N. Nagar",
+      "visual_description": "An elevated corridor threads the western suburbs and connects with the wider metro network. Station and interchange specifics follow operator maps.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "relief": 0.87,
+        "curiosity": 0.75,
+        "pride": 0.68
+      },
+      "keywords": [
+        "yellow_line",
+        "metro_line_2a",
+        "elevated_metro",
+        "western_suburbs",
+        "link_road",
+        "dahisar",
+        "kandivali_west",
+        "malad_west",
+        "andheri_west"
+      ]
+    },
+    {
+      "id": "transport_metro_line7",
+      "name": "Mumbai Metro Line 7",
+      "location": "Western Express Highway corridor in Mumbai’s western suburbs",
+      "visual_description": "Elevated stations along the highway give commuters an alternative to the road corridor. The record concerns Line 7 within Mumbai.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "relief": 0.86,
+        "curiosity": 0.73,
+        "pride": 0.67
+      },
+      "keywords": [
+        "red_line",
+        "metro_line_7",
+        "western_express_highway",
+        "elevated_metro",
+        "dahisar",
+        "goregaon_east",
+        "andheri_east"
+      ]
+    },
+    {
+      "id": "transport_integrated_ticketing",
+      "name": "Mumbai One Integrated Ticketing",
+      "location": "Participating public transport services in Mumbai",
+      "visual_description": "A digital travel interface brings supported modes into one ticketing and information workflow. Participation and ticket coverage are provider-specific.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "relief": 0.86,
+        "curiosity": 0.79,
+        "approval": 0.65
+      },
+      "keywords": [
+        "mumbai_one",
+        "multimodal_transport",
+        "digital_ticketing",
+        "interchange",
+        "journey_planning"
+      ]
+    },
+    {
+      "id": "transport_dadar_interchange",
+      "name": "Dadar Railway Interchange",
+      "location": "Dadar East and West station approaches",
+      "visual_description": "Passengers transfer between Central and Western services while market and commuter traffic mix outside the station on both sides.",
+      "time_of_day": {
+        "morning": 0.93,
+        "afternoon": 0.62,
+        "evening": 0.93,
+        "night": 0.41
+      },
+      "emotions": {
+        "nervousness": 0.78,
+        "curiosity": 0.76,
+        "admiration": 0.67
+      },
+      "keywords": [
+        "dadar_interchange",
+        "central_railway",
+        "western_railway",
+        "station_bridge",
+        "market_access",
+        "dadar_east",
+        "dadar_west"
+      ]
+    },
+    {
+      "id": "transport_bhaucha_dhakka",
+      "name": "Ferry Wharf at Bhaucha Dhakka",
+      "location": "Mazgaon waterfront",
+      "visual_description": "Ferry activities are reached through the port-side approach. The wharf is a Mumbai embarkation point for the Mandwa vehicle ferry.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "curiosity": 0.88,
+        "excitement": 0.73,
+        "admiration": 0.68
+      },
+      "keywords": [
+        "ferry_wharf",
+        "bhaucha_dhakka",
+        "ro_pax",
+        "mazgaon",
+        "port_approach",
+        "mumbai_harbour"
+      ]
+    }
+  ]
+}

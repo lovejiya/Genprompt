@@ -1,3 +1,4 @@
+#vercel start#
 import base64
 import json
 import os
@@ -122,10 +123,8 @@ def configured(*, log_missing=False):
 
 # Deployment, branch and GitHub token -> approval checks -> blocker message or empty string
 def publishing_blocker():
-    #vercel start#
     if BRANCH == 'main' and os.getenv('VERCEL') and os.getenv('VERCEL_ENV') != 'production':
         return 'Open the production site to approve prompt changes.'
-    #vercel end#
     if not os.getenv('VIBZEE_GITHUB_TOKEN'):
         return 'Approval is unavailable because the GitHub publishing token is missing.'
     return ''
@@ -292,7 +291,6 @@ def publication_status(run):
 
 # Reviewed draft and saved snapshot -> Redis lock, branch checks and GitHub commit -> publication status
 # GitHub compares the branch head, and the saved publish ID identifies a commit after a lost response.
-# The branch ID from GitHub identifies the commit target even when the repository has been renamed.
 def publish(key, original, run):
     if run.get('approval', {}).get('commit'):
         return publication_status(run)
@@ -357,7 +355,7 @@ def publish(key, original, run):
                   createCommitOnBranch(input: $input) { commit { oid } }
                 }
             """, {'input': {
-                'branch': {'id': branch_id},
+                'branch': {'repositoryNameWithOwner': REPOSITORY, 'branchName': BRANCH},
                 'expectedHeadOid': head['oid'], 'message': {'headline': title},
                 'fileChanges': {'additions': changes},
             }})
@@ -398,9 +396,7 @@ def feedback_action(run_id, action):
     if action == 'status':
         return publication_status(run), 200, headers
 
-    #vercel start#
     ip = request.headers.get('X-Forwarded-For', '') if os.getenv('VERCEL') else request.remote_addr or ''
-    #vercel end#
     ip_key = sha256((current_app.secret_key + ip).encode()).hexdigest()
     if not redis('EVAL', RATE_LIMIT, 2, f'{PREFIX}{action}:session:{owner}', f'{PREFIX}{action}:ip:{ip_key}', 15, 60):
         raise FeedbackError('Too many feedback requests. Please try again later.', 429)
@@ -502,3 +498,4 @@ def feedback_action(run_id, action):
         if before != after
     )
     return {'prompt': prompt, 'diff': diff, 'revision': run['revision']}, 200, headers
+#vercel end#

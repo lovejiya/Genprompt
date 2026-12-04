@@ -1,0 +1,693 @@
+{
+  "meta": {
+    "version": "2.0",
+    "city": "mumbai",
+    "category": "flora_and_nature",
+    "total": 27,
+    "format": "goemotions_sparse"
+  },
+  "entries": [
+    {
+      "id": "flora_sewri_flamingos",
+      "name": "Sewri Mudflats and Flamingos",
+      "location": "Sewri, eastern Mumbai waterfront",
+      "visual_description": "Exposed sediment and shallow tidal water offer feeding habitat for waders. Flamingo presence varies with the season, tide and site conditions.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "admiration": 0.92,
+        "curiosity": 0.86,
+        "surprise": 0.77
+      },
+      "keywords": [
+        "sewri_mudflats",
+        "flamingo",
+        "tidal_feeding",
+        "eastern_waterfront",
+        "wetland_bird",
+        "sewri"
+      ]
+    },
+    {
+      "id": "flora_sgnp_forest",
+      "name": "Sanjay Gandhi National Park — Forest Canopy",
+      "location": "Sanjay Gandhi National Park, Mumbai entry at Borivali",
+      "visual_description": "Wooded ridges and seasonal streams sit behind the dense northern suburbs. The canopy and understorey change visibly with the rains.",
+      "time_of_day": {
+        "morning": 0.95,
+        "afternoon": 0.53,
+        "evening": 0.45,
+        "night": 0.08
+      },
+      "emotions": {
+        "admiration": 0.93,
+        "relief": 0.84,
+        "curiosity": 0.83
+      },
+      "keywords": [
+        "urban_forest",
+        "forest_canopy",
+        "wooded_ridge",
+        "monsoon_leaf_growth",
+        "protected_area",
+        "borivali_east"
+      ]
+    },
+    {
+      "id": "flora_sgnp_leopards",
+      "name": "SGNP Leopards — Mumbai's Urban Big Cats",
+      "location": "Sanjay Gandhi National Park and urban fringe",
+      "visual_description": "Camera-trap studies and coexistence programmes document leopards near the forest-city edge. Habitat and coexistence are the relevant scene cues.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "curiosity": 0.92,
+        "admiration": 0.91,
+        "nervousness": 0.74
+      },
+      "keywords": [
+        "leopard",
+        "forest_edge",
+        "camera_trap",
+        "urban_wildlife",
+        "human_wildlife_coexistence",
+        "borivali_east",
+        "aarey"
+      ]
+    },
+    {
+      "id": "flora_aarey_forest",
+      "name": "Aarey’s Wooded Landscape",
+      "location": "Aarey Milk Colony, Goregaon East",
+      "visual_description": "Wooded tracts, settlement areas and roads meet near the national park. The landscape also features in debates about urban green cover and infrastructure.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "caring": 0.9,
+        "admiration": 0.8,
+        "curiosity": 0.77
+      },
+      "keywords": [
+        "aarey",
+        "forest_edge",
+        "green_cover",
+        "urban_ecology",
+        "land_use",
+        "goregaon_east"
+      ]
+    },
+    {
+      "id": "flora_mangroves_gorai",
+      "name": "Gorai Creek Mangroves",
+      "location": "Gorai Creek, near Borivali West",
+      "visual_description": "Mangrove margins and muddy channels change with the tide. The creek connects local travel and a coastal habitat where bird activity can vary.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "admiration": 0.88,
+        "curiosity": 0.86,
+        "caring": 0.8
+      },
+      "keywords": [
+        "mangroves",
+        "tidal_creek",
+        "aerial_roots",
+        "shorebirds",
+        "gorai",
+        "borivali_west"
+      ]
+    },
+    {
+      "id": "flora_mangroves_thane_creek",
+      "name": "Thane Creek Flamingo Sanctuary",
+      "location": "Thane Creek, including the Mumbai-facing wetland landscape",
+      "visual_description": "Intertidal mudflat and mangrove habitat supports migratory birds. The sanctuary spans a creek landscape beyond the municipal edge, with access points governed by the relevant authority.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "admiration": 0.94,
+        "caring": 0.85,
+        "surprise": 0.82
+      },
+      "keywords": [
+        "ramsar_wetland",
+        "flamingo",
+        "mangroves",
+        "mudflat",
+        "tidal_feeding",
+        "migratory_birds",
+        "vikhroli",
+        "bhandup"
+      ]
+    },
+    {
+      "id": "flora_mahim_nature_park",
+      "name": "Mahim Nature Park",
+      "location": "Dharavi edge of Mahim Creek",
+      "visual_description": "Planted woodland, paths and environmental education occupy a former waste-disposal site in the urban creek landscape.",
+      "time_of_day": {
+        "morning": 0.95,
+        "afternoon": 0.53,
+        "evening": 0.45,
+        "night": 0.08
+      },
+      "emotions": {
+        "admiration": 0.84,
+        "relief": 0.83,
+        "caring": 0.82
+      },
+      "keywords": [
+        "urban_regreening",
+        "mahim_creek",
+        "environmental_education",
+        "tree_canopy",
+        "dharavi",
+        "mahim"
+      ]
+    },
+    {
+      "id": "flora_rain_tree_avenue",
+      "name": "Rain Tree Canopy",
+      "location": "Mature avenues and garden precincts in Mumbai",
+      "visual_description": "Broad spreading crowns can shade long sections of pavement and create dappled light along avenues.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.84,
+        "relief": 0.83,
+        "love": 0.74
+      },
+      "keywords": [
+        "rain_tree",
+        "avenue_canopy",
+        "dappled_light",
+        "street_shade",
+        "dadar_east",
+        "malabar_hill",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "flora_gulmohar_bloom",
+      "name": "Gulmohar Bloom",
+      "location": "Streets, campuses and gardens in Mumbai",
+      "visual_description": "Orange-red flower clusters brighten some tree-lined streets during hot-season bloom. Timing differs by tree and year.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.9,
+        "joy": 0.85,
+        "surprise": 0.72
+      },
+      "keywords": [
+        "gulmohar",
+        "orange_red_blossom",
+        "seasonal_bloom",
+        "street_trees",
+        "powai",
+        "malabar_hill"
+      ]
+    },
+    {
+      "id": "flora_coconut_palms",
+      "name": "Coconut Palms Along Mumbai’s Coast",
+      "location": "Juhu, Versova, Marve and other coastal neighbourhoods",
+      "visual_description": "Tall trunks and feathered fronds stand against open sky at beaches and village edges. Frond movement can show the coastal wind.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.8,
+        "love": 0.78,
+        "relief": 0.72
+      },
+      "keywords": [
+        "coconut_palm",
+        "coastal_vegetation",
+        "palm_frond",
+        "shoreline_silhouette",
+        "juhu",
+        "versova",
+        "malad_west",
+        "madh"
+      ]
+    },
+    {
+      "id": "flora_banyan_tree",
+      "name": "Banyan Trees",
+      "location": "Older gardens, temple edges and residential precincts in Mumbai",
+      "visual_description": "Spreading trunks and hanging aerial roots can frame shaded gathering spaces in older precincts.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.86,
+        "curiosity": 0.83,
+        "relief": 0.75
+      },
+      "keywords": [
+        "banyan",
+        "aerial_roots",
+        "ficus",
+        "tree_shade",
+        "old_precinct",
+        "byculla"
+      ]
+    },
+    {
+      "id": "flora_powai_lake",
+      "name": "Powai Lake Ecology",
+      "location": "Powai, near IIT Bombay",
+      "visual_description": "Lake-edge vegetation and open water form habitat within a dense urban district. Sewage inflows and development pressure are local conservation concerns.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "caring": 0.91,
+        "curiosity": 0.83,
+        "admiration": 0.76
+      },
+      "keywords": [
+        "urban_lake",
+        "waterbirds",
+        "shore_vegetation",
+        "sewage_inflow",
+        "water_quality",
+        "powai"
+      ]
+    },
+    {
+      "id": "flora_hanging_gardens",
+      "name": "Hanging Gardens (Pherozeshah Mehta Gardens)",
+      "location": "Malabar Hill ridge",
+      "visual_description": "Formal planting sits beside mature tree cover around the reservoir gardens. A November 2026 proposal identified trees that could be affected by reservoir works.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.86,
+        "caring": 0.85,
+        "relief": 0.77
+      },
+      "keywords": [
+        "formal_garden",
+        "urban_canopy",
+        "reservoir_greenery",
+        "tree_transplantation",
+        "malabar_hill"
+      ]
+    },
+    {
+      "id": "flora_monsoon_green",
+      "name": "Monsoon Canopy and Regrowth",
+      "location": "Parks, ridges and roadside verges across Mumbai",
+      "visual_description": "Rain brings fresh growth to verges, tree crowns and damp rock. The green-up is most visible where hard surfaces meet planted or forested edges.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.91,
+        "joy": 0.82,
+        "relief": 0.8
+      },
+      "keywords": [
+        "monsoon_regrowth",
+        "wet_rock",
+        "roadside_verges",
+        "forest_canopy",
+        "new_leaves",
+        "aarey",
+        "borivali_east"
+      ]
+    },
+    {
+      "id": "flora_carter_road_promenade",
+      "name": "Carter Road Waterfront Ecology",
+      "location": "Carter Road, Bandra West",
+      "visual_description": "Rock and soft sediment exposed by the tide sit beneath the promenade. The waterside edge represents an intertidal habitat inside an everyday walking route.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "curiosity": 0.85,
+        "caring": 0.77,
+        "relief": 0.73
+      },
+      "keywords": [
+        "intertidal_shore",
+        "seafront_promenade",
+        "rock_exposure",
+        "shore_ecology",
+        "bandra_west",
+        "khar_west"
+      ]
+    },
+    {
+      "id": "flora_sanjay_gandhi_waterfall",
+      "name": "Seasonal Watercourses in SGNP",
+      "location": "Mumbai-side SGNP routes reached from Borivali",
+      "visual_description": "Rainwater follows rock gullies and slopes during the monsoon. Visitor access and water flow depend on weather and park rules.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "admiration": 0.88,
+        "curiosity": 0.8,
+        "nervousness": 0.64
+      },
+      "keywords": [
+        "seasonal_cascade",
+        "rock_gully",
+        "monsoon_runoff",
+        "forest_slope",
+        "borivali_east"
+      ]
+    },
+    {
+      "id": "flora_worli_seaface_rocks",
+      "name": "Worli Seaface Intertidal Rocks",
+      "location": "Worli Seaface",
+      "visual_description": "Rocky shore and shallow pools change with tide level, exposing small intertidal organisms where the conditions allow.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "curiosity": 0.92,
+        "admiration": 0.84,
+        "caring": 0.81
+      },
+      "keywords": [
+        "tidal_pool",
+        "rocky_shore",
+        "intertidal_species",
+        "shore_walk",
+        "sea_wall",
+        "worli"
+      ]
+    },
+    {
+      "id": "flora_peepal_temple_tree",
+      "name": "Peepal and Neem at Local Shrines",
+      "location": "Older compounds and neighbourhood lanes in Mumbai",
+      "visual_description": "Mature trees sometimes shade a shrine or courtyard. Leaf shapes and the furnishings below the canopy distinguish these small sites.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "caring": 0.8,
+        "curiosity": 0.78,
+        "gratitude": 0.73
+      },
+      "keywords": [
+        "peepal",
+        "neem",
+        "temple_tree",
+        "courtyard_shade",
+        "street_shrine"
+      ]
+    },
+    {
+      "id": "flora_bandra_bandstand_rocky",
+      "name": "Bandstand Rocky Shore",
+      "location": "Bandstand, Bandra West",
+      "visual_description": "The seafront opens onto rock shelves and crevices. Local marine-life documentation is a guide to the types of coastal habitat visible at low tide.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "curiosity": 0.9,
+        "admiration": 0.81,
+        "caring": 0.81
+      },
+      "keywords": [
+        "rock_platform",
+        "tidal_pool",
+        "intertidal_species",
+        "bandstand",
+        "shore_walk",
+        "bandra_west"
+      ]
+    },
+    {
+      "id": "flora_versova_beach_cleanup",
+      "name": "Versova Beach Cleanup",
+      "location": "Versova Beach, Andheri West",
+      "visual_description": "Volunteer cleanups recorded at Versova bring the coast’s plastic and debris supply into view. Participation and conditions depend on the organiser and date.",
+      "time_of_day": {
+        "morning": 0.76,
+        "afternoon": 0.84,
+        "evening": 0.72,
+        "night": 0.33
+      },
+      "emotions": {
+        "caring": 0.94,
+        "admiration": 0.87,
+        "optimism": 0.83
+      },
+      "keywords": [
+        "beach_cleanup",
+        "coastal_waste",
+        "volunteer_collective",
+        "plastic_debris",
+        "versova_beach",
+        "versova",
+        "andheri_west"
+      ]
+    },
+    {
+      "id": "flora_urban_crows_kites",
+      "name": "Crows and Black Kites",
+      "location": "Urban skies near markets and open spaces in Mumbai",
+      "visual_description": "Crows on ledges and black kites circling over open spaces are scene cues for the city’s urban bird life.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "curiosity": 0.83,
+        "admiration": 0.75
+      },
+      "keywords": [
+        "house_crow",
+        "black_kite",
+        "urban_birds",
+        "market_ecology",
+        "soaring_bird",
+        "colaba"
+      ]
+    },
+    {
+      "id": "flora_flowering_trees_cycle",
+      "name": "Seasonal Flowering Trees",
+      "location": "Mumbai garden precincts and street canopies",
+      "visual_description": "Street blossoms arrive at different times across species and neighbourhoods. Gulmohar, mango and other inventoried trees add texture to the canopy record.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "admiration": 0.9,
+        "curiosity": 0.81,
+        "joy": 0.79
+      },
+      "keywords": [
+        "flowering_trees",
+        "street_canopy",
+        "gulmohar",
+        "mango_trees",
+        "phenology",
+        "malabar_hill",
+        "byculla"
+      ]
+    },
+    {
+      "id": "flora_vikhroli_mangroves",
+      "name": "Vikhroli Mangrove Belt",
+      "location": "Vikhroli East, Thane Creek shore",
+      "visual_description": "Mangrove vegetation occupies the land-water edge beside an industrial and residential suburb. Local stewardship includes education and outreach.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "caring": 0.92,
+        "admiration": 0.88,
+        "curiosity": 0.85
+      },
+      "keywords": [
+        "vikhroli_mangroves",
+        "thane_creek",
+        "tidal_forest",
+        "coastal_stewardship",
+        "vikhroli"
+      ]
+    },
+    {
+      "id": "flora_bhandup_wetland_birds",
+      "name": "Bhandup Creek-Side Bird Habitat",
+      "location": "Bhandup East creek-side landscape",
+      "visual_description": "Wetland edges and open pools attract resident and seasonal birds. Use sanctioned access points and treat sightings as variable.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "curiosity": 0.91,
+        "admiration": 0.87,
+        "caring": 0.82
+      },
+      "keywords": [
+        "bhandup",
+        "wetland_bird",
+        "shorebirds",
+        "tidal_creek",
+        "birdwatching"
+      ]
+    },
+    {
+      "id": "flora_dahisar_charkop",
+      "name": "Dahisar and Charkop Mangrove Edges",
+      "location": "Dahisar and Charkop creek-side neighbourhoods",
+      "visual_description": "Mangrove margins run along suburban creek corridors. Citizen-led nature walks highlight the relationship between neighbourhoods and coastal ecosystems.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "caring": 0.9,
+        "curiosity": 0.85,
+        "admiration": 0.83
+      },
+      "keywords": [
+        "charkop",
+        "dahisar_creek",
+        "mangroves",
+        "citizen_nature_walk",
+        "coastal_habitat",
+        "dahisar",
+        "kandivali_west"
+      ]
+    },
+    {
+      "id": "flora_malabar_reservoir_canopy",
+      "name": "Malabar Hill Reservoir Canopy",
+      "location": "Near Hanging Gardens, Malabar Hill",
+      "visual_description": "Mature ashoka, jackfruit, coconut and other trees form part of the ridge canopy. Reservoir works proposed in November 2026 could affect some trees.",
+      "time_of_day": {
+        "morning": 0.85,
+        "afternoon": 0.9,
+        "evening": 0.64,
+        "night": 0.12
+      },
+      "emotions": {
+        "caring": 0.95,
+        "admiration": 0.8,
+        "nervousness": 0.73
+      },
+      "keywords": [
+        "reservoir_project",
+        "urban_canopy",
+        "tree_inventory",
+        "jackfruit",
+        "ashoka",
+        "tree_transplantation",
+        "malabar_hill"
+      ]
+    },
+    {
+      "id": "flora_rock_pool_citizen_science",
+      "name": "Citizen Science on Mumbai’s Rocky Shores",
+      "location": "Public shore-walk sites on Mumbai's western coast",
+      "visual_description": "Volunteer observers document small shore organisms and habitat in the intertidal zone. The activity follows exposure, tide and organiser access.",
+      "time_of_day": {
+        "morning": 0.66,
+        "afternoon": 0.66,
+        "evening": 0.66,
+        "night": 0.36
+      },
+      "emotions": {
+        "curiosity": 0.96,
+        "caring": 0.88,
+        "surprise": 0.86
+      },
+      "keywords": [
+        "citizen_science",
+        "tidal_pool",
+        "intertidal_species",
+        "shore_walk",
+        "tidal_window",
+        "bandra_west",
+        "worli",
+        "juhu"
+      ]
+    }
+  ]
+}

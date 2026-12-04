@@ -238,6 +238,15 @@
     :is(button, input, select, textarea, summary, pre):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
     details { margin-top: .7rem; }
     summary { width: fit-content; color: var(--accent); font-weight: 600; cursor: pointer; }
+    .creative-options { position: relative; margin: 0; }
+    .creative-options summary {
+      width: 100%; min-height: 2.6rem; padding: .48rem .6rem;
+      border: 1px solid #615969; border-radius: .4rem; background: var(--field); color: var(--text);
+    }
+    .creative-options-list {
+      position: absolute; inset: 100% 0 auto; z-index: 2;
+      padding: .25rem .6rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--panel);
+    }
     .run-error { margin-top: .8rem; color: var(--error); }
     #run-status, .stage-status { color: var(--muted); font-size: .86rem; }
     .stage-status { display: inline-flex; align-items: center; gap: .4rem; }
@@ -583,8 +592,13 @@
         <label>Date <input type="date" name="date" value="{{ form.date }}"></label>
         <label>Time <input type="time" name="time" value="{{ form.time }}"></label>
         {{ select_field('language', 'Quote language', languages, form.language) }}
-        <label class="check"><input type="checkbox" name="devotional"{% if form.devotional %} checked{% endif %}> Devotional</label>
-        <label class="check"><input type="checkbox" name="solid_color_background"{% if form.solid_color_background %} checked{% endif %}> Solid-color background</label>
+        <details class="creative-options">
+          <summary>Creative options</summary>
+          <div class="creative-options-list">
+            <label class="check"><input type="checkbox" name="devotional"{% if form.devotional %} checked{% endif %}> Devotional</label>
+            <label class="check"><input type="checkbox" name="solid_color_background"{% if form.solid_color_background %} checked{% endif %}> Solid-color background</label>
+          </div>
+        </details>
       </div>
       <div class="quote-grid">
         {{ select_field('preset_quote', 'Preset quote', quotes, form.preset_quote) }}
